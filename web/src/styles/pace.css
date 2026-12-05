@@ -1,0 +1,145 @@
+/* PaceBar (components/PaceBar.tsx): the Auto | Step switch and the "Table open" bar. Tokens only (light and dark come from base.css).
+   It sits inside .spec-dock, which lets clicks through; every control here takes them back. The bar is a sibling BEFORE .ag-dock, so the speech bubbles
+   can be moved down out of its way with the general sibling combinator while it is open. */
+.pace { position: absolute; inset: 0; pointer-events: none; }
+.pace button { pointer-events: auto; font-family: var(--sans); }
+.pace button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+/* the switch, top-left of the table */
+.pace-sw { position: absolute; top: 8px; left: 8px; display: flex; align-items: center; gap: 6px; padding: 3px 4px 3px 9px; background: color-mix(in srgb, var(--paper) 88%, transparent); border: 1px solid var(--line-2); border-radius: 999px; box-shadow: 0 3px 10px -4px rgba(0, 0, 0, .55); pointer-events: auto; }
+.pace-sw-k { font: 700 11px var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.pace-seg { display: inline-flex; border: 1px solid var(--line-2); border-radius: 999px; overflow: hidden; }
+.pace-seg button { min-height: 28px; padding: 0 11px; border: 0; background: var(--paper); color: var(--ink); font-weight: 600; font-size: 13px; cursor: pointer; }
+.pace-seg button + button { border-left: 1px solid var(--line-2); }
+.pace-seg button:hover:not(.on) { background: var(--paper-2); }
+.pace-seg button.on { background: var(--accent); color: var(--accent-ink); }
+.pace-cycle { display: none; min-height: 30px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 999px; background: var(--paper); color: var(--ink); font-weight: 600; font-size: 13px; cursor: pointer; }
+.pace-skip { font: 600 12px var(--sans); color: var(--accent); white-space: nowrap; padding-right: 6px; }
+
+/* the stop */
+.pace-stop { position: absolute; top: 58px; left: 8px; width: min(560px, calc(100% - 16px)); display: grid; grid-template-columns: 46px 1fr; gap: 8px 14px; align-items: start; padding: 12px 14px 12px 12px; background: var(--paper); color: var(--ink); border: 1px solid var(--line-2); border-left: 7px solid var(--fam, var(--accent)); border-radius: 8px; box-shadow: 0 10px 28px -8px rgba(0, 0, 0, .65), 0 0 0 3px color-mix(in srgb, var(--fam, var(--accent)) 28%, transparent); pointer-events: auto; animation: pace-in .22s ease-out both; }
+.pace-stop.closing { opacity: .86; }
+@keyframes pace-in { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
+.pace-who { display: flex; flex-direction: column; align-items: center; gap: 6px; padding-top: 2px; }
+.pace-badge { display: block; width: auto; height: 32px; max-width: 46px; }
+.pace-text { min-width: 0; }
+.pace-text p { margin: 0; }
+.pace-kicker { font: 700 11.5px var(--sans); letter-spacing: .09em; text-transform: uppercase; color: var(--accent); }
+.pace-phase { color: var(--muted); font-weight: 600; letter-spacing: .04em; text-transform: none; }
+.pace-head { margin-top: 2px !important; font: 700 19px/1.25 var(--serif); }
+.pace-role { margin-top: 1px !important; font: 400 13px/1.3 var(--sans); color: var(--muted); }
+.pace-status { margin-top: 6px !important; font: 400 13px/1.35 var(--sans); }
+.pace-last { margin-top: 4px !important; padding: 3px 8px; border-left: 3px solid var(--fam, var(--accent)); background: var(--paper-2); font: 400 13px/1.35 var(--sans); overflow-wrap: anywhere; display: none; }
+.pace-hint { margin-top: 3px !important; font: 400 12.5px/1.35 var(--sans); color: var(--muted); }
+.pace-new { margin-left: 4px; min-height: 24px; padding: 0 9px; border: 1px solid var(--accent); border-radius: 999px; background: color-mix(in srgb, var(--accent) 12%, var(--paper)); color: var(--accent); font-weight: 700; font-size: 12.5px; cursor: pointer; }
+.pace-new:hover { background: var(--accent); color: var(--accent-ink); }
+.pace-btns { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding-top: 4px; border-top: 1px solid var(--line); }
+.pace-go { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 48px; padding: 0 26px 0 20px; border: 2px solid var(--accent); border-radius: 8px; background: var(--accent); color: var(--accent-ink); font: 700 18px var(--serif); letter-spacing: .02em; cursor: pointer; box-shadow: inset 0 -3px 0 rgba(0, 0, 0, .22), 0 3px 8px -3px rgba(0, 0, 0, .6); }
+.pace-go:hover:not(:disabled) { background: color-mix(in srgb, var(--accent) 88%, #000); }
+.pace-go:active:not(:disabled) { transform: translateY(1px); box-shadow: inset 0 -1px 0 rgba(0, 0, 0, .22); }
+.pace-go:disabled { opacity: .55; cursor: default; }
+.pace-arrow { flex: none; display: block; }
+.pace-more { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+.pace-b { min-height: 36px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 6px; background: var(--paper-2); color: var(--ink); font-weight: 600; font-size: 13px; cursor: pointer; }
+.pace-b:hover:not(:disabled) { background: var(--paper-3); border-color: var(--accent); }
+.pace-b:disabled { opacity: .45; cursor: default; }
+
+/* wide windows: the speech bubbles keep the top-right corner and the bar stays clear of them */
+@media (min-width: 1101px) { .pace-stop { width: min(560px, calc(100% - 330px)); } }
+/* the speech bubbles (top right) stay clear of a narrow bar */
+@media (max-width: 1100px) { .pace.holding ~ .ag-dock .ag-bubbles { top: auto; bottom: 64px; right: 8px; } }
+
+@media (pointer: coarse) { .pace-seg button { min-height: 38px; } .pace-b { min-height: 42px; } .pace-go { min-height: 52px; } }
+@media (max-width: 760px) {
+  .pace-seg { display: none; }
+  .pace-sw-k { display: none; }
+  /* on a phone the strip of family chips covers the top edge of the table: the switch and the bar start below it */
+  .pace-sw { padding: 2px; top: 50px; }
+  .pace-cycle { display: inline-block; }
+  .pace-stop { top: 94px; left: 6px; width: calc(100% - 12px); grid-template-columns: 46px 1fr; gap: 6px 10px; padding: 8px 10px 8px 8px; max-height: calc(100% - 150px); overflow-y: auto; }
+  .pace-head { font-size: 16.5px; }
+  .pace-hint, .pace-role, .pace-asked { display: none; }
+  .pace-status { margin-top: 2px !important; }
+  .pace-status:not(:has(.pace-new)) { display: none; }
+  .pace-go { min-height: 46px; padding: 0 20px 0 16px; font-size: 17px; flex: 1 1 140px; }
+  /* a phone has no room beside the bar: the newest line is shown inside it instead of as a bubble */
+  .pace.holding ~ .ag-dock .ag-bubbles { display: none; }
+  .pace-last { display: block; }
+  /* the controls along the bottom edge would sit on the buttons of the bar; they come back when the stop is gone (Talk lives in the bar) */
+  .pace.holding ~ .spec-bl, .pace.holding ~ .ag-dock .ag-br { display: none; }
+  .pace-who { gap: 2px; }
+  .pace-who .pc { transform: scale(.85); transform-origin: top center; margin-bottom: -6px; }
+}
+@media (prefers-reduced-motion: reduce) { .pace-stop { animation: none; } }
+
+/* ── the playback group in the top bar (components/PaceBar.tsx PlaybackBar; the popover is in table_spectate.css) ── */
+.pb { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.pb button { font-family: var(--sans); }
+.pb-skip { font: 600 12px var(--sans); color: var(--muted); white-space: nowrap; }
+/* the stop (Step): who is about to act (one line) and, at the end of the bar, the one emphasised control: Confirm */
+.pb-stop { display: flex; align-items: center; gap: 8px; min-width: 0; margin-left: 4px; padding-left: 10px; border-left: 3px solid var(--fam, var(--accent)); animation: pace-in .2s ease-out both; }
+.pb-stop.closing { opacity: .8; }
+.pb-who { display: flex; align-items: center; gap: 7px; min-width: 0; }
+.pb-piece { flex: none; line-height: 0; }
+.pb-txt { display: flex; flex-direction: column; min-width: 0; line-height: 1.15; }
+.pb-head { font: 700 13.5px var(--serif); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 320px; }
+.pb-sub { display: flex; align-items: center; gap: 5px; font: 400 11.5px var(--sans); color: var(--muted); white-space: nowrap; }
+.pb-spin { flex: none; width: 9px; height: 9px; border: 2px solid var(--line-2); border-top-color: var(--accent); border-radius: 50%; animation: pb-rot .8s linear infinite; }
+@keyframes pb-rot { to { transform: rotate(360deg); } }
+.pb-new { flex: none; min-height: 32px; padding: 0 10px; border: 1px solid var(--accent); border-radius: 999px; background: color-mix(in srgb, var(--accent) 10%, var(--paper)); color: var(--accent); font-weight: 700; font-size: 12.5px; cursor: pointer; white-space: nowrap; }
+.pb-new:hover { background: var(--accent); color: var(--accent-ink); }
+.pb-confirm { flex: none; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 40px; min-width: 112px; padding: 0 18px 0 14px; border: 2px solid var(--accent); border-radius: 8px; background: var(--accent); color: var(--accent-ink); font: 700 16px var(--serif); letter-spacing: .02em; cursor: pointer; box-shadow: inset 0 -3px 0 rgba(0, 0, 0, .22), 0 2px 6px -2px rgba(0, 0, 0, .55); }
+.pb-confirm:hover:not(:disabled) { background: color-mix(in srgb, var(--accent) 88%, #000); }
+.pb-confirm:active:not(:disabled) { transform: translateY(1px); box-shadow: inset 0 -1px 0 rgba(0, 0, 0, .22); }
+.pb-confirm:disabled { opacity: .55; cursor: default; }
+.pb button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 1180px) { .pb-sub { display: none; } .pb-head { max-width: 220px; } }
+@media (max-width: 980px) { .pb-txt { display: none; } .pb-stop { padding-left: 6px; } }
+@media (pointer: coarse) { .pb-seg button { min-height: 38px; } .pb-confirm { min-height: 40px; } }
+@media (max-width: 760px) {
+  .pb { gap: 6px; }
+  .pb-seg button { padding: 0 9px; }
+  .pb-confirm { min-width: 0; padding: 0 12px 0 10px; font-size: 15px; }
+  .pb-piece { display: none; }
+  .pb-stop { margin-left: 0; padding-left: 6px; gap: 6px; }
+  .pb-skip { display: none; }
+}
+@media (max-width: 400px) { .pb-new { display: none; } .pb-seg button { padding: 0 7px; } }
+@media (prefers-reduced-motion: reduce) { .pb-stop, .pb-spin { animation: none; } }
+
+
+/* ── Flow: Wait, the note (a negotiation window that opened by itself) and what Wait holds (components/PaceBar.tsx) ── */
+.pb-wait { flex: none; display: inline-flex; align-items: center; gap: 7px; min-height: 32px; padding: 0 12px 0 10px; border: 1px solid var(--line-2); border-radius: 6px; background: var(--paper); color: var(--ink); font: 600 13px var(--sans); cursor: pointer; white-space: nowrap; }
+.pb-wait:hover { background: var(--paper-2); border-color: var(--ink); }
+.pb-wait.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 26%, transparent); }
+.pb-wait.on:hover { background: color-mix(in srgb, var(--accent) 88%, #000); }
+.pb-wait-i { flex: none; display: block; }
+.pb-note, .pb-frozen { animation: pace-in .2s ease-out both; }
+.pb-note .pb-who { gap: 8px; }
+.pb-frozen { border-left-style: dashed; }
+.pb-ring { flex: none; display: block; transform: rotate(-90deg); }
+.pb-ring-bg { stroke: var(--line-2); }
+.pb-ring-fg { stroke: var(--fam, var(--accent)); stroke-linecap: round; stroke-dasharray: 56.55; stroke-dashoffset: 0; animation: pb-ring var(--dur, 8s) linear forwards; }
+@keyframes pb-ring { to { stroke-dashoffset: 56.55; } }
+.pb-go { flex: none; min-height: 32px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 6px; background: var(--paper-2); color: var(--ink); font: 600 13px var(--sans); cursor: pointer; white-space: nowrap; }
+.pb-go:hover { border-color: var(--ink); background: var(--paper-3, var(--paper-2)); }
+.pb-note .pb-head, .pb-frozen .pb-head { max-width: 360px; }
+.pb-note .pb-sub { white-space: normal; max-width: 360px; }
+.pbm-hint { font: 400 12px/1.35 var(--sans); color: var(--muted); }
+@media (max-width: 1180px) { .pb-note .pb-sub, .pb-frozen .pb-sub { display: none; } .pb-note .pb-head, .pb-frozen .pb-head { max-width: 240px; } }
+@media (max-width: 980px) {
+  /* the text of a note stays (it is the point of it); the family piece and the sub line make way */
+  .pb-note .pb-txt, .pb-frozen .pb-txt { display: flex; }
+  .pb-note .pb-head, .pb-frozen .pb-head { max-width: 180px; font-size: 12.5px; }
+  .pb-note .pb-piece, .pb-frozen .pb-piece { display: none; }
+}
+@media (pointer: coarse) { .pb-wait, .pb-go { min-height: 38px; } }
+@media (max-width: 760px) {
+  .pb-wait { padding: 0 9px 0 8px; gap: 5px; }
+  .pb-wait.on span { max-width: 96px; overflow: hidden; text-overflow: ellipsis; }
+  .pb-wait-w { display: none; } /* flow_verify: "Waiting. Resume" was cut to "Waiting. Re…" on a phone; the icon + "Resume" says it */
+  .pb-note .pb-head { max-width: 120px; }
+  .pb-frozen { display: none; } /* on a phone the button itself says Waiting - Resume; the line of what is held would be a stump */
+  .pb-go { padding: 0 9px; }
+}
+@media (prefers-reduced-motion: reduce) { .pb-note, .pb-frozen { animation: none; } .pb-ring-fg { animation: none; stroke-dashoffset: 28; } }

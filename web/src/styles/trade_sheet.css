@@ -1,0 +1,81 @@
+/* The trade table at the front (TradeSheet.tsx; owner, round 12). Over the dimmed board like a front decision, no box round it: the families across
+   the top, your holdings on the left, theirs on the right, the offer between them on a leather table with a brass rule. The cards, coins and shares
+   are the printed pieces at a size you can read; pressing one moves it onto the table. Unboxing of the panel's own parts: desk.css (Trade tab). */
+
+.tshell .tsheet { position: absolute; inset: 0; z-index: 890; display: flex; align-items: stretch; justify-content: center; padding: 22px 28px calc(var(--mini-h, 48px) + 18px); pointer-events: none; }
+.tshell .tsheet-scrim { position: absolute; inset: 0; background: radial-gradient(ellipse 70% 80% at 50% 45%, rgb(11 7 4 / .96) 0%, rgb(11 7 4 / .94) 60%, rgb(11 7 4 / .91) 100%); pointer-events: auto; animation: fd-fade 220ms ease both; }
+.tshell .tsheet-sheet { position: relative; width: min(1320px, 100%); max-height: 100%; display: flex; flex-direction: column; pointer-events: auto; animation: fd-rise 320ms var(--ease-settle, cubic-bezier(.2,.7,.2,1)) both; }
+.tshell .tsheet-h { flex: none; display: flex; align-items: baseline; gap: 12px; padding: 0 4px 10px; border-bottom: 1px solid var(--line); }
+.tshell .tsheet-t { margin: 0; font: 400 30px / 1.1 var(--font-display); color: var(--text); }
+.tshell .tsheet-body { min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 4px 4px 12px; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+
+/* who you are, and the three sections, on one line under the title */
+.tshell .tsheet .panel.trade.wide .tr-as { margin-top: 12px; }
+.tshell .tsheet .panel.trade.wide .tr-as .fam-head { display: none; }
+.tshell .tsheet .panel.trade.wide .tr-as-tx { font: italic 400 15px / 1.3 var(--font-text); color: var(--text-2); }
+.tshell .tsheet .panel.trade.wide .tr-as-tx b { font: 400 16px / 1.3 var(--font-display); font-style: normal; color: var(--text); }
+
+/* the composer: the families across the top; your holdings | the table | their holdings */
+.tshell .tsheet .tr-composer { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 1fr); column-gap: 34px; align-items: start; }
+.tshell .tsheet .tr-composer > * { grid-column: 2; min-width: 0; }
+.tshell .tsheet .tr-composer > .vsection { grid-column: 1 / -1; }
+.tshell .tsheet .tr-composer > .tr-shelf.mine { grid-column: 1; grid-row: 2 / span 12; }
+.tshell .tsheet .tr-composer > .tr-shelf.theirs { grid-column: 3; grid-row: 2 / span 12; }
+.tshell .tsheet .tr-composer > .tr-rules { grid-column: 1 / -1; margin-top: 14px; }
+.tshell .tsheet .tr-people { display: flex; flex-wrap: wrap; gap: 6px 26px; }
+.tshell .tsheet .tr-person { width: auto; min-width: 170px; }
+.tshell .tsheet .tr-person .fam-head img { height: 40px; width: auto; }
+
+/* holdings: no tray, the pieces lie on the dark at a readable size */
+.tshell .tsheet .tr-shelf { padding: 0; border: 0; background: none; color: var(--text); gap: 12px; }
+.tshell .tsheet .tr-shelf-h { padding: 0 0 6px; border-bottom: 1px solid var(--line); }
+.tshell .tsheet .tr-shelf-t { font: 400 19px / 1.2 var(--font-display); letter-spacing: normal; text-transform: none; color: var(--text); }
+.tshell .tsheet .tr-purse-t { font: italic 400 14px / 1.2 var(--font-text); color: var(--text-2); }
+.tshell .tsheet .tr-purse-t .money, .tshell .tsheet .tr-cashtotal { color: var(--text); }
+.tshell .tsheet .tr-shelf-row { gap: 14px 16px; }
+.tshell .tsheet :is(.tr-shelf, .tr-table) .tp { zoom: 1.4; }
+.tshell .tsheet :is(.tr-shelf, .tr-table) :is(.tc-purse, .tc-stacks, .ts-stack) { zoom: 1.25; }
+.tshell .tsheet .tp-cap, .tshell .tsheet .tr-shelf .tp-cap, .tshell .tsheet .tr-offer .tp-cap { font: 400 8.5px / 1.2 var(--font-text); color: var(--text-2); }
+.tshell .tsheet .tr-shelf .muted, .tshell .tsheet .tr-shelf .small.muted { color: var(--text-3); font-style: italic; }
+.tshell .tsheet .tr-lnk { font: 400 13px / 1.2 var(--font-display); color: var(--text-2); text-decoration-color: var(--line-brass); }
+.tshell .tsheet .tr-lnk:hover { color: var(--brass); }
+.tshell .tsheet :is(.ts-n, .tc-n) { color: var(--text); background: none; border: 0; }
+
+/* the offer: a leather table with a brass rule, "You give" / "<name> gives" written on it */
+.tshell .tsheet .tr-offer { gap: 0; margin-top: 4px; padding: 16px 18px 12px; background: #2b1712 radial-gradient(ellipse at 30% 10%, rgb(255 255 255 / .04), transparent 60%); outline: 1px solid color-mix(in oklab, var(--brass) 55%, transparent); outline-offset: -6px; }
+.tshell .tsheet .tr-col { gap: 8px; padding: 0 10px; }
+.tshell .tsheet .tr-col + .tr-col { border-left: 1px solid var(--line); }
+.tshell .tsheet .tr-col-h { padding: 0; border: 0; font: 400 18px / 1.2 var(--font-display); letter-spacing: normal; text-transform: none; color: var(--text); }
+.tshell .tsheet .tr-col.mine .tr-col-h { color: var(--text); }
+.tshell .tsheet .tr-table { min-height: 170px; padding: 6px 0; border: 0; background: none; box-shadow: none; color: var(--text); }
+.tshell .tsheet .tr-hint { font: italic 400 14px / 1.4 var(--font-text); color: var(--text-3); }
+.tshell .tsheet .tr-swap { margin-top: 8px; font: 400 14px / 1.2 var(--font-display); letter-spacing: normal; text-transform: none; color: var(--text-3); text-decoration: underline; text-decoration-color: var(--line-brass); text-underline-offset: 4px; }
+.tshell .tsheet .tr-swap:hover { color: var(--brass); }
+
+/* what the deal does, the other side's answer, the action */
+.tshell .tsheet .tr-effects { margin-top: 14px; padding: 8px 0; border-color: var(--line); }
+.tshell .tsheet .tr-effect-who { min-width: 7em; font: 400 15px / 1.2 var(--font-display); letter-spacing: normal; text-transform: none; color: var(--text); }
+.tshell .tsheet .tr-fx { font: 400 14px / 1.2 var(--font-text); }
+.tshell .tsheet .tr-effect .muted { font-style: italic; color: var(--text-3); }
+.tshell .tsheet .tr-speech { margin-top: 14px; padding: 0 0 0 14px; border: 0; border-left: 2px solid var(--line-brass); background: none; color: var(--text); }
+.tshell .tsheet .tr-speech blockquote { margin: 0; font: italic 400 17px / 1.4 var(--font-text); color: var(--text); }
+.tshell .tsheet .tr-speech figcaption, .tshell .tsheet .tr-sub { font: italic 400 13px / 1.3 var(--font-text); color: var(--text-3); }
+.tshell .tsheet .tr-speech .btn { border: 0; border-bottom: 1px solid var(--line-brass); border-radius: 0; background: none; color: var(--text); font: 400 15px / 1.2 var(--font-display); padding: 4px 0; }
+.tshell .tsheet .tr-speech .btn.ghost { color: var(--text-3); text-decoration: none; }
+.tshell .tsheet .tr-actions { display: flex; align-items: baseline; gap: 20px; margin-top: 14px; }
+.tshell .tsheet .tr-actions .btn.ghost { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; color: var(--text-2); font: 400 16px / 1.2 var(--font-display); padding: 6px 0; }
+.tshell .tsheet .tr-ledger { border-top: 1px solid var(--line); }
+.tshell .tsheet .tr-ledger-row { border-bottom-color: var(--line); color: var(--text-2); }
+
+/* the rest of the Trade panel below the table (quick gift, asks, IOUs): full width, a hairline above each */
+.tshell .tsheet .panel.trade.wide > .vsection { margin-top: 22px; padding-top: 4px; border-top: 1px solid var(--line); }
+.tshell .tsheet .panel.trade.wide .tr-adv { margin-top: 22px; }
+
+@media (prefers-reduced-motion: reduce) { .tshell .tsheet-scrim, .tshell .tsheet-sheet { animation: none; } }
+
+/* Round 13 (owner: "bit more spacing for families part"): the families to deal with get room to breathe, and the rows below sit clear of them */
+.tshell .tsheet .tr-people { gap: 14px 52px; padding: 4px 0 18px; margin-bottom: 10px; }
+.tshell .tsheet .tr-person { min-width: 210px; padding-bottom: 8px; }
+.tshell .tsheet .tr-person .tr-person-line { display: flex; justify-content: space-between; gap: 18px; margin-top: 8px; }
+/* the trade table covers the screen: a decision put down in the corner waits under it, not over your holdings */
+.tshell-stage:has(.tsheet) :is(.lc-parked, .fd-back) { visibility: hidden; }

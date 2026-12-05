@@ -1,0 +1,30 @@
+/* Final standings: printed podium + ledger. */
+.gameover { position: relative; display: flex; gap: 12px; padding: 14px 14px 14px 10px; border-radius: 3px; box-shadow: none; border-top: 4px solid var(--accent); }
+.gameover .go-plate { width: 44px; }
+.go-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.go-kicker { font: 600 10.5px var(--sans); text-transform: uppercase; letter-spacing: .22em; color: var(--muted); }
+.gameover h2.go-title { font: 600 22px/1.15 var(--serif); color: var(--accent); text-transform: none; letter-spacing: 0; margin: 0; }
+.go-lede { margin: 0; font: 14px/1.45 var(--serif); }
+.go-podium { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.go-row { display: grid; grid-template-columns: 26px minmax(110px, 150px) 1fr auto; align-items: center; gap: 8px; padding: 3px 0; border-bottom: 1px solid var(--line); }
+.go-row.won { background: color-mix(in srgb, var(--brass) 10%, transparent); box-shadow: -6px 0 0 color-mix(in srgb, var(--brass) 10%, transparent), 6px 0 0 color-mix(in srgb, var(--brass) 10%, transparent); }
+.go-rank { font: 600 17px var(--serif); text-align: right; color: var(--muted); }
+.go-row.won .go-rank { color: var(--accent); }
+.go-who { display: flex; flex-direction: column; min-width: 0; line-height: 1.2; }
+.go-who b { font: 700 14px var(--serif); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.go-who i { font: 12px var(--sans); font-style: normal; color: var(--muted); display: inline-flex; align-items: center; gap: 4px; }
+.go-row.won .go-who i { color: var(--accent); font-weight: 600; }
+.go-vp { display: flex; align-items: baseline; gap: 3px; } .go-vp b { font: 700 24px var(--serif); font-variant-numeric: tabular-nums; } .go-vp i { font: 600 10px var(--sans); font-style: normal; letter-spacing: .1em; color: var(--muted); }
+.gameover h3.go-sub { font: 700 10.5px var(--sans); text-transform: uppercase; letter-spacing: .14em; color: var(--muted); margin: 8px 0 0; border-bottom: 1px solid var(--line-2); padding-bottom: 2px; }
+.go-ledger-wrap { overflow-x: auto; }
+.go-ledger { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.go-ledger th, .go-ledger td { padding: 3px 3px; border-bottom: 1px dotted var(--line-2); }
+.go-ledger thead th { font: 700 9.5px var(--sans); text-transform: uppercase; letter-spacing: .02em; text-align: right; color: var(--ink); border-bottom: 1px solid var(--line-2); border-top: 3px solid var(--pc); white-space: nowrap; }
+.go-ledger tbody th { text-align: left; font-weight: 400; color: var(--ink); }
+.go-ledger td { text-align: right; font-variant-numeric: tabular-nums; }
+.go-ledger td.nil { color: var(--muted); } .go-ledger td.neg { color: var(--bad); }
+.go-ledger tfoot th, .go-ledger tfoot td { border-top: 3px double var(--ink); border-bottom: 0; font: 700 14px var(--serif); text-align: right; } .go-ledger tfoot th { text-align: left; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.go-note { margin: 0; }
+.gameover .btn.primary { align-self: flex-start; border-radius: 3px; }
+@media (max-width: 420px) { .gameover .go-plate { display: none; } .go-row { grid-template-columns: 22px minmax(90px, 120px) 1fr auto; } }

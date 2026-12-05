@@ -1,0 +1,110 @@
+=== PAGE 1 ===
+[132,62] RESOLVE
+[146,86] CRISIS
+[210,155] +0
+[141,205] Imperial Ambitions?
+[158,229] Top of Stack
+[160,240] Invade or Rebel?
+[159,219] OTHERWISE
+[132,305] RESOLVE
+[146,329] CRISIS
+[210,398] +3
+[141,449] Imperial Ambitions?
+[158,473] Top of Stack
+[160,484] Invade or Rebel?
+[159,463] OTHERWISE
+[124,561] WINDFALL
+[126,681] Gain for writers here and
+[139,693] in adjacent regions.
+[220,642] £1
+[12,22] Ganjifa Tiles (Backs)
+[13,500] Small circle  | indicates front  | pair for each  | back.
+[376,62] RESOLVE
+[390,86] CRISIS
+[456,155] -1
+[385,205] Imperial Ambitions?
+[402,229] Top of Stack
+[403,240] Invade or Rebel?
+[403,219] OTHERWISE
+[376,305] RESOLVE
+[390,329] CRISIS
+[454,398] +1
+[385,449] Imperial Ambitions?
+[402,473] Top of Stack
+[403,484] Invade or Rebel?
+[403,463] OTHERWISE
+[376,549] RESOLVE
+[390,573] CRISIS
+[454,642] +1
+[385,692] Imperial Ambitions?
+[402,717] Top of Stack
+[403,728] Invade or Rebel?
+[403,706] OTHERWISE
+=== PAGE 2 ===
+[132,62] RESOLVE
+[146,86] CRISIS
+[210,155] +2
+[141,205] Imperial Ambitions?
+[158,229] Top of Stack
+[160,240] Invade or Rebel?
+[159,219] OTHERWISE
+[129,317] TURMOIL
+[102,423] Close northernmost open order.  | If all are closed, perform Cascade  | (close orders in connected regions).
+[129,561] TURMOIL
+[102,666] Close northernmost open order.  | If all are closed, perform Cascade  | (close orders in connected regions).
+[12,22] Ganjifa Tiles (Backs)
+[368,74] WINDFALL
+[370,194] Gain for writers here and
+[383,206] in adjacent regions.
+[464,155] £1
+[373,317] TURMOIL
+[346,423] Close northernmost open order.  | If all are closed, perform Cascade  | (close orders in connected regions).
+[373,561] TURMOIL
+[346,666] Close northernmost open order.  | If all are closed, perform Cascade  | (close orders in connected regions).
+[13,500] Small circle  | indicates front  | pair for each  | back.
+=== PAGE 3 ===
+[138,74] LEADER
+[200,182] Rebellion if
+[111,182] dominated. | Strengthen if
+[117,194] sovereign.
+[212,132] +4
+[147,317] PEACE
+[105,412] If the Elephant is fully in a  | Company-controlled region, clear  | unrest and open all orders instead.
+[161,460] Top of Stack
+[163,471] Invade or Rebel?
+[132,561] SHUFFLE
+[110,661] Shuﬄ  e this tile in with the deck.
+[117,673] en shuﬄ  e the discards and
+[141,685] place them on top.
+[157,600] Top of Stack | Invade or Rebel?
+[12,22] Ganjifa Tiles (Backs)
+[382,74] LEADER
+[444,182] Rebellion if
+[354,182] dominated. | Strengthen if
+[361,194] sovereign.
+[456,132] +2
+[391,317] PEACE
+[348,412] If the Elephant is fully in a  | Company-controlled region, clear  | unrest and open all orders instead.
+[405,460] Top of Stack
+[406,471] Invade or Rebel?
+[372,549] FOREIGN  | INVASION
+[333,645] Roll storm die and resolve an Invasion in
+[332,657] each region linked to a storm. (If none,  | use top event card.) For each, roll a die to
+[339,681] determine strength. If this region falls,
+[350,693] close every order there  and set its
+[368,705] strength  to half of the die
+[385,717] roll (round down).
+[13,500] Small circle  | indicates front  | pair for each  | back.
+=== PAGE 4 ===
+[138,74] LEADER
+[200,182] Rebellion if
+[111,182] dominated. | Strengthen if
+[117,194] sovereign.
+[212,132] +3
+[12,22] Ganjifa Tiles (Backs)
+[382,74] LEADER
+[444,182] Rebellion if
+[354,182] dominated. | Strengthen if
+[361,194] sovereign.
+[456,132] +2
+[156,302] Small circle indicates front pair for each back.

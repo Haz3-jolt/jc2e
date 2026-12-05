@@ -1,0 +1,284 @@
+/* Board: the India map, tooltips, region strip, map key, event stack, armies panel, region dialog. Owner: map_tokens.
+   The map is the printed board with live pieces on it: real punch-out tokens and printed icons where the print has them, single-colour
+   ink engravings (hatched) for the pieces that have no print art (towers, the Elephant, flags). Pieces drawn ON the map use fixed colours
+   (printed art does not change with the theme); the panels around it use tokens, and art that is light sits on parchment in both themes. */
+.board h2 { margin-bottom: 4px; }
+.board-wrap { position: relative; }
+.board .map { width: 100%; height: auto; display: block; border-radius: 2px; border: 1px solid var(--rule); background: #e9dfc4; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.board .map [role="button"] { cursor: pointer; }
+.board .map :focus { outline: none; }
+.board .map .order:focus-visible .o-token, .board .map .zone:focus-visible .z-tray { stroke: var(--accent); stroke-width: 4; }
+.board .map .rg:focus-visible { stroke: var(--accent); stroke-width: 5; fill: color-mix(in srgb, var(--accent) 16%, transparent); }
+
+/* hint banner: a printed instruction strip, not a pill */
+.board .board-hint { position: absolute; z-index: 4; top: 8px; left: 50%; transform: translateX(-50%); margin: 0; max-width: calc(100% - 16px); padding: 4px 14px; border-radius: 2px; background: #8c1d18; color: #fff6ec; border: 1px solid #2a2118; font: 600 13px/1.3 var(--serif); letter-spacing: .03em; pointer-events: none; text-align: center; }
+@keyframes jc-pulse { 50% { stroke-opacity: .5; fill-opacity: .65; } }
+@keyframes jc-halo { 50% { opacity: .35; transform: scale(1.12); } }
+@keyframes jc-pop { from { transform: scale(.2); opacity: 0; } 70% { transform: scale(1.18); } }
+@keyframes jc-drop { from { transform: translateY(-14px); opacity: 0; } }
+@keyframes jc-blink { 50% { opacity: .25; } }
+@media (prefers-reduced-motion: reduce) { .board *, .board *::before { animation: none !important; } }
+
+/* region outlines */
+.board .rg { fill: transparent; stroke: transparent; stroke-width: 3; stroke-linejoin: round; transition: fill .2s, stroke .2s; }
+.board .rg.rg-wash { fill: color-mix(in srgb, var(--wash) 26%, transparent); stroke: var(--wash); stroke-width: 4; stroke-opacity: .9; }
+.board .rg.rg-next { stroke-dasharray: 2 8; stroke-linecap: round; stroke: #7a5a00; stroke-width: 4.5; }
+.board .rg.rg-wash.rg-next { stroke: var(--wash); }
+.board .rg:hover, .board .rg.rg-hover { fill: rgba(255, 255, 255, .22); stroke: rgba(255, 255, 255, .95); stroke-width: 4; stroke-dasharray: none; }
+.board .rg.rg-target { fill: color-mix(in srgb, var(--accent) 14%, transparent); stroke: var(--accent); stroke-width: 4.5; stroke-dasharray: 11 7; animation: jc-pulse 1.4s ease-in-out infinite; }
+.board .rg.rg-target:hover, .board .rg.rg-target.rg-hover { fill: color-mix(in srgb, var(--accent) 30%, transparent); animation: none; stroke-opacity: 1; }
+.board .emp-link { stroke-width: 5; stroke-dasharray: 1 10; stroke-linecap: round; opacity: .95; }
+
+/* target ring (orders, domes, zones) */
+.board .tgt-ring { fill: none; stroke: #8c1d18; stroke-width: 4.5; stroke-dasharray: 7 5; animation: jc-pulse 1.1s ease-in-out infinite; pointer-events: none; filter: drop-shadow(0 0 2px #fff); }
+.board .order.is-target .o-token { stroke: #8c1d18; stroke-width: 3.4; }
+.board .order:hover .o-token { stroke: #8c1d18; stroke-width: 3; }
+.board .order.is-target:hover .tgt-ring { animation: none; }
+.board .zone.is-target .z-tray { stroke: #8c1d18; }
+.board .zone:hover .z-tray { fill: rgba(250, 244, 226, .97); }
+.board .tgt-halo { fill: #8c1d18; opacity: .26; pointer-events: none; animation: jc-halo 1.1s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+
+/* orders: the printed oval is the open order; closed / filled orders carry the real token (the ellipse is just the hit area) */
+.board .o-token { fill: transparent; stroke: transparent; stroke-width: 2.4; }
+.board .o-art { filter: drop-shadow(0 1px 1px rgba(40, 25, 5, .55)); }
+.board .o-drawn .o-fb { fill: #fbf5e4; stroke: #2a2118; stroke-width: 2.2; }
+.board .o-drawn .o-inner { fill: #efe3c1; stroke: #2a2118; stroke-width: 1.2; }
+.board .o-drawn .o-value { font: 600 22px var(--serif); text-anchor: middle; fill: #2a2118; }
+.board .o-drawn .o-strike { stroke: #8c1d18; stroke-width: 3.2; stroke-linecap: round; }
+.board .ord-writer, .board .o-port { animation: jc-pop .35s ease-out both; }
+.board .ord-writer circle { fill: #efe6cc; stroke-width: 3.6; filter: drop-shadow(0 1px 1px rgba(40, 25, 5, .55)); }
+.board .ord-writer text { fill: #2a2118; font: 700 13px var(--serif); text-anchor: middle; pointer-events: none; }
+.board .o-port circle { fill: #efe6cc; stroke: var(--pc); stroke-width: 2.8; filter: drop-shadow(0 1px 1px rgba(40, 25, 5, .5)); }
+.board .o-port text { font-size: 12px; text-anchor: middle; fill: #2a2118; }
+
+/* domes */
+.board .dome { transition: opacity .3s; }
+.board .oct-open { fill: #f1e8cc; stroke: #2a2118; stroke-width: 2.2; stroke-linejoin: round; }
+.board .oct-company { fill: none; stroke-width: 4.5; stroke-linejoin: round; }
+.board .eic-txt { font: 700 15px var(--serif); fill: #8c1d18; text-anchor: middle; letter-spacing: .06em; }
+.board .pres-tab rect { stroke: #2a2118; stroke-width: 1; }
+.board .pres-tab text { font: 700 8px var(--serif); fill: #fff; text-anchor: middle; letter-spacing: .1em; }
+.board .tower-stack > g { animation: jc-drop .3s ease-out both; }
+.tower-stack .tw-level, .tower-stack .tw-merlon { fill: #f4ecd6; stroke: #2a2118; stroke-width: .8; stroke-linejoin: round; }
+.tower-stack .tw-shade { fill: url(#jc-hatch); stroke: none; }
+.tower-stack .tw-door { fill: #2a2118; stroke: none; }
+.tower-stack .tw-win { fill: #2a2118; stroke: none; }
+.tower-stack .tw-none { stroke: #2a2118; stroke-width: 1.6; stroke-dasharray: 3 3; fill: none; }
+.board .tw-badge circle { fill: #f4ecd6; stroke: #2a2118; stroke-width: 1.4; }
+.board .tw-badge text { fill: #2a2118; font: 700 11.5px var(--serif); text-anchor: middle; }
+.pennant .pole { stroke: #2a2118; stroke-width: 2.4; stroke-linecap: round; }
+.pennant .flag { stroke: #2a2118; stroke-width: 1.3; stroke-linejoin: round; }
+.pennant .flag-star { fill: #fff; stroke: #2a2118; stroke-width: .5; }
+.pennant .flag-letter { fill: #fff; font: 700 11px var(--serif); text-anchor: middle; paint-order: stroke; stroke: #2a2118; stroke-width: 2px; }
+.board .cube { fill: #8a5a2e; stroke: #2a2118; stroke-width: 1.3; }
+.board .unrest-more { font: 700 11px var(--serif); fill: #7a1810; paint-order: stroke; stroke: #fff; stroke-width: 3px; }
+.board .loot-plinth { fill: #f4ecd6; stroke: #2a2118; stroke-width: 1; }
+.board .loot-token.loot-spent .loot-plinth { fill-opacity: .6; stroke-opacity: .5; stroke-dasharray: 2 2; }
+.board .loot-token image { filter: drop-shadow(0 1px 1px rgba(40, 25, 5, .55)); }
+.board .loot-token.loot-spent image { opacity: .55; filter: grayscale(.9) drop-shadow(0 1px 1px rgba(40, 25, 5, .4)); }
+.board .loot-coin { fill: #e6bb3a; stroke: #6f5200; stroke-width: 1.6; }
+.board .loot-rim { fill: none; stroke: #6f5200; stroke-opacity: .5; stroke-width: 1; stroke-dasharray: 2 2; }
+.board .loot-txt { font: 700 11px var(--serif); text-anchor: middle; fill: #3b2a00; }
+.board .loot-controlled .loot-coin { fill: #d3e4d0; stroke: #2f6b3a; }
+.board .loot-spent .loot-coin { fill: #d4ccb8; stroke: #8a8068; stroke-dasharray: 3 2; }
+.board .building image { filter: drop-shadow(0 1px 1px rgba(40, 25, 5, .5)); }
+.board .building .ship-hull, .board .building .ship-sail, .board .building .ship-mast { stroke: #2a2118; stroke-width: 1.3; fill: rgba(255, 255, 255, .6); }
+.board .building-txt { font: 700 12px var(--serif); text-anchor: middle; fill: #2a2118; paint-order: stroke; stroke: #f7efdc; stroke-width: 3px; }
+.board .next-tile .nt-ring { fill: #f4ecd6; stroke: #96721f; stroke-width: 2.6; }
+.board .next-tile .nt-fb { fill: #e9c96b; stroke: #2a2118; stroke-width: 1.2; }
+.board .next-tile image { filter: drop-shadow(0 1px 1px rgba(40, 25, 5, .5)); }
+.board .next-tile rect { fill: #2a2118; }
+.board .next-tile text { font: 700 7.5px var(--serif); text-anchor: middle; fill: #f7efdc; letter-spacing: .16em; }
+.board .gov-chip rect { fill: #f4ecd6; stroke-width: 2; }
+.board .gov-chip text { font: 600 11.5px var(--serif); fill: #2a2118; }
+.board .gov-chip text.vac { font-style: italic; fill: #7a6c55; }
+.board .gov-chip circle { stroke: #2a2118; stroke-width: 1; }
+.board .gov-chip .gov-vacant { stroke: #7a6c55; stroke-dasharray: 2 2; }
+
+/* ships & zones: the real ship tokens in a parchment tray */
+.board .z-tray { fill: rgba(244, 236, 214, .9); stroke: #2a2118; stroke-opacity: .7; stroke-width: 1.2; transition: fill .2s; }
+.board .zone.is-storm .z-tray { stroke: #8c1d18; stroke-opacity: 1; stroke-width: 2.8; }
+.board .z-title { font: 600 11px var(--serif); fill: #3a2f20; letter-spacing: .12em; }
+.board .z-rule { stroke: #2a2118; stroke-opacity: .4; stroke-width: .8; fill: none; }
+.board .z-more, .board .z-empty { font: 600 12px var(--serif); fill: #6b5d44; }
+.board .z-empty { font-style: italic; font-weight: 400; }
+.board .ship-tok image { filter: drop-shadow(0 1px 1px rgba(40, 25, 5, .5)); }
+.board .ship-owner { stroke: #f7efdc; stroke-width: 1.5; }
+.board .ship-china { stroke: #96721f; stroke-width: 2.2; stroke-linecap: round; }
+.board .ship-hull { stroke: #2a2118; stroke-width: 1; stroke-linejoin: round; }
+.board .ship-sail { stroke: #2a2118; stroke-width: .8; stroke-linejoin: round; }
+.board .ship-mast { stroke: #2a2118; stroke-width: 1; }
+.board .ship.dashed .ship-hull, .board .ship.dashed .ship-sail { stroke-dasharray: 2.4 1.6; }
+.board .ship.fatigued { opacity: .72; }
+.board .storm-glow { fill: rgba(244, 236, 214, .92); stroke: #8c1d18; stroke-width: 2.6; stroke-dasharray: 6 4; animation: jc-pulse 1.8s ease-in-out infinite; }
+.board .bolt { fill: #2a2118; stroke: #2a2118; stroke-width: 1; stroke-linejoin: round; }
+
+/* the Elephant: an engraved ink piece (hatched), the march arrow is an oxblood arrow with an ink outline */
+.elephant-icon { stroke-linecap: round; stroke-linejoin: round; }
+.elephant-icon .eh-far { fill: #cdbf9c; stroke: #2a2118; stroke-width: .8; }
+.elephant-icon .eh-far-h { fill: url(#jc-hatch2); stroke: none; }
+.elephant-icon .eh-body { fill: #f4ecd6; stroke: #2a2118; stroke-width: .8; }
+.elephant-icon .eh-hatch { fill: url(#jc-hatch); stroke: none; }
+.elephant-icon .eh-hatch2 { fill: url(#jc-hatch2); stroke: none; opacity: .55; }
+.elephant-icon .eh-belly { fill: #2a2118; stroke: none; opacity: .85; }
+.elephant-icon .eh-cloth { fill: #8c1d18; stroke: #2a2118; stroke-width: .6; }
+.elephant-icon .eh-lace { fill: none; stroke: #e8c96a; stroke-width: .5; stroke-dasharray: 1 .8; }
+.elephant-icon .eh-ear { fill: #e9dfc4; stroke: #2a2118; stroke-width: .8; }
+.elephant-icon .eh-line { fill: none; stroke: #2a2118; stroke-width: .35; }
+.elephant-icon .eh-tusk-o { fill: none; stroke: #2a2118; stroke-width: 1.9; }
+.elephant-icon .eh-tusk { fill: none; stroke: #f7efdc; stroke-width: .8; }
+.elephant-icon .eh-eye { fill: #2a2118; }
+.elephant-icon .eh-tail { fill: none; stroke: #2a2118; stroke-width: .8; }
+.board .el-shaft { stroke: #8c1d18; stroke-width: 6; stroke-linecap: round; }
+.board .el-shaft-halo { stroke: #2a2118; stroke-width: 10; stroke-linecap: round; }
+.board .el-head { fill: #8c1d18; }
+.board .el-head-halo { fill: #2a2118; stroke: #2a2118; stroke-width: 5; stroke-linejoin: round; }
+.board .el-ring { fill: rgba(244, 236, 214, .4); stroke: #8c1d18; stroke-width: 3; stroke-dasharray: 8 6; animation: jc-pulse 2.4s ease-in-out infinite; }
+.board .el-warn circle { fill: #8c1d18; stroke: #f7efdc; stroke-width: 2; }
+.board .el-warn text { fill: #f7efdc; font: 700 13px var(--serif); text-anchor: middle; }
+.board .layer-elephant, .board .el-arrow { transition: opacity .3s; }
+
+/* tooltip: a small printed label on parchment, in both themes */
+.map-tip { position: absolute; z-index: 6; width: max-content; max-width: min(320px, 70%); --paper: var(--plate); --paper-2: var(--plate); --ink: var(--plate-ink); --muted: var(--plate-muted); --line: var(--plate-line); --line-2: var(--plate-line); --accent: #8c1d18; --bad: #a3231c; --warn: #96600a; --ok: #2f6b3a;
+  background: var(--plate); color: var(--plate-ink); border: 1px solid var(--plate-ink); border-radius: 2px; padding: 7px 10px; box-shadow: 0 1px 0 rgba(0, 0, 0, .25), 2px 2px 0 rgba(42, 33, 24, .18); font-size: 12.5px; line-height: 1.38; pointer-events: none; }
+.tip-h { display: flex; align-items: center; gap: 7px; font: 600 15px var(--serif); margin-bottom: 3px; }
+.tip-foot { margin-top: 4px; border-top: 1px solid var(--line); padding-top: 3px; }
+.map-tip .facts { gap: 2px; }
+
+/* facts (shared by tooltip and dialog) */
+.facts { display: flex; flex-direction: column; gap: 4px; }
+.facts svg { vertical-align: middle; }
+.facts img.art { vertical-align: middle; }
+.facts .sw, .chip .sw { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; border: 1px solid rgba(0, 0, 0, .35); }
+.sw.big { width: 16px; height: 16px; vertical-align: -1px; }
+.fam { display: inline-flex; align-items: center; gap: 4px; }
+.fam-dot { display: inline-grid; place-items: center; width: 17px; height: 17px; border-radius: 50%; background: var(--pc); color: #fff; font: 700 10px var(--sans); font-style: normal; }
+.fact-orders { display: flex; flex-wrap: wrap; gap: 4px; }
+.ord { display: inline-flex; align-items: center; gap: 4px; padding: 0 6px; border: 1px solid var(--line-2); border-radius: 2px; background: transparent; font-size: 12px; }
+.ord.ord-closed { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.ord.ord-filled { border-color: var(--brass); }
+.fact-loot, .fact-ship, .fact-unrest, .fact-next, .fact-storm { display: flex; align-items: center; gap: 6px; }
+.fact-next { color: var(--warn); font-weight: 600; }
+.fact-ele { display: flex; align-items: center; gap: 6px; }
+.fact-help { margin: 4px 0 0; }
+img.art.tired { filter: grayscale(.85) opacity(.55); }
+
+/* round region paintings */
+img.art.emblem { border-radius: 50%; filter: var(--lift-sm); flex: none; display: inline-block; }
+.emblem-fb { display: inline-block; border-radius: 50%; background: var(--line-2); flex: none; }
+
+/* region strip: a ruled list, one line per region with its round painting */
+.region-strip { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 4px; }
+.rs { width: 100%; display: flex; align-items: center; gap: 7px; padding: 3px 7px 3px 5px; background: var(--paper); border: 1px solid var(--line-2); border-left: 4px solid var(--rc); border-radius: 2px; cursor: pointer; text-align: left; transition: border-color .12s, background .12s; }
+.rs:hover, .rs.on { border-color: var(--accent); background: var(--paper-2); border-left-color: var(--rc); }
+.rs.is-target { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); animation: jc-blink 1.4s ease-in-out infinite; }
+.rs-name { flex: 1; font: 600 13px var(--serif); }
+.rs-meta { display: inline-flex; align-items: center; gap: 6px; font: 12px var(--serif); color: var(--muted); font-variant-numeric: tabular-nums; }
+.rs-unrest { display: inline-flex; align-items: center; gap: 2px; color: var(--bad); font-weight: 700; }
+.rs-next { font: 600 9.5px var(--serif); letter-spacing: .12em; text-transform: uppercase; color: var(--warn); }
+.rs-eic { color: var(--accent); font-size: 11px; letter-spacing: .04em; }
+
+/* note under the map, with the Events stack */
+.map-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin-top: 8px; }
+.map-note { flex: 1 1 260px; display: flex; align-items: center; gap: 8px; margin: 0; font-size: 12.5px; color: var(--muted); }
+.map-note svg { flex: none; background: #e9dfc4; border: 1px solid var(--line-2); border-radius: 2px; }
+.evstack { display: flex; gap: 14px; flex: none; }
+.ev-fig { margin: 0; display: flex; align-items: center; gap: 8px; }
+.ev-fig figcaption { display: flex; flex-direction: column; line-height: 1.25; font-size: 12px; }
+.ev-fig figcaption b { font: 600 10px var(--serif); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.ev-pile { position: relative; width: 52px; height: 52px; flex: none; }
+.ev-pile::before, .ev-pile::after { content: ''; position: absolute; top: 0; left: 0; width: 52px; height: 52px; border-radius: 50%; background: #d8cba6; border: 1px solid #2a2118; opacity: 0; }
+.ev-pile.mid::before, .ev-pile.deep::before { opacity: 1; transform: translate(3px, 2px); }
+.ev-pile.deep::after { opacity: 1; transform: translate(6px, 4px); }
+.ev-pile > img, .ev-pile > .ev-blank { position: relative; z-index: 1; }
+.ev-pile img.art { border-radius: 50%; }
+.ev-last { width: 52px; height: 52px; flex: none; }
+.ev-last .zoomable { padding: 0; margin: 0; border: 0; background: none; line-height: 0; border-radius: 50%; }
+.ev-last img.art { border-radius: 50%; }
+.ev-blank { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; border: 1px dashed var(--line-2); color: var(--muted); font: 16px var(--serif); }
+
+/* map key: the legend uses the same real tokens, on parchment */
+.map-key { margin: 0 0 6px; }
+.map-key > summary { cursor: pointer; display: inline-block; color: var(--muted); font: 600 11px var(--serif); letter-spacing: .16em; text-transform: uppercase; padding: 1px 0; border-bottom: 1px solid var(--line-2); list-style: none; }
+.map-key > summary::-webkit-details-marker { display: none; }
+.map-key[open] > summary { color: var(--ink); }
+.key-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 6px 14px; margin: 8px 0; }
+.key-item { display: flex; align-items: center; gap: 8px; font-size: 12px; line-height: 1.3; }
+.key-svg, .key-fig { flex: none; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-width: 46px; height: 46px; padding: 2px 4px; background: var(--plate); border: 1px solid var(--plate-line); border-radius: 2px; }
+.key-svg { width: 46px; padding: 0; }
+.key-row { min-width: 96px; }
+.key-fig > img.art, .key-item > img.art { display: block; }
+.key-item > img.key-tok { padding: 3px 5px; background: var(--plate); border: 1px solid var(--plate-line); border-radius: 2px; box-sizing: content-box; }
+.key-svg .k-oval { fill: #fbf5e4; stroke: #2a2118; stroke-width: 2.2; }
+.key-svg .k-oval-in { fill: none; stroke: #2a2118; stroke-opacity: .5; stroke-width: 1; }
+.key-svg .k-oval-txt { font: 600 22px var(--serif); text-anchor: middle; fill: #2a2118; }
+.key-svg .oct-open { fill: #f1e8cc; stroke: #2a2118; stroke-width: 2.2; stroke-linejoin: round; }
+.key-svg .oct-company { fill: none; stroke-width: 4.5; stroke-linejoin: round; }
+.key-pres { margin: 6px 0 0; }
+
+/* armies: the engraved Army banner from the board, then ledger rows of real tokens */
+.armies { margin-top: 12px; container-type: inline-size; }
+.armies-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 8px; }
+.army { display: flex; flex-direction: column; background: var(--paper); border: 1px solid var(--line-2); border-radius: 2px; min-width: 0; overflow: hidden; }
+.army-side { display: flex; flex-direction: column; gap: 6px; }
+.army-body { display: flex; flex-direction: column; gap: 5px; padding: 6px 10px 8px; min-width: 0; }
+.army-banner { width: 100%; aspect-ratio: 700 / 187; background-size: 100% auto; background-position: 50% 50%; background-repeat: no-repeat; border-bottom: 1px solid var(--line-2); background-color: #ece3cd; }
+.army-h { font: 600 14px var(--serif); padding: 7px 10px 0; }
+.army-str-row { display: flex; align-items: baseline; gap: 8px; padding: 0 10px; }
+.army-str-row .lbl { color: var(--muted); font: 600 10px var(--serif); letter-spacing: .14em; text-transform: uppercase; }
+.army-str { font: 600 22px var(--serif); font-variant-numeric: tabular-nums; color: var(--ink); line-height: 1; }
+.army-row { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; font-size: 12.5px; min-height: 28px; }
+.army-row .lbl { flex: 0 0 82px; color: var(--muted); font: 600 10px var(--serif); letter-spacing: .14em; text-transform: uppercase; }
+.army-officers, .army-regs, .army-writers, .army-trophies, .army-cmd, .allies { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 3px; }
+.army-cmd { gap: 4px 12px; }
+.army-officers { padding-right: 8px; }
+.army-trophies b { font: 700 12px var(--serif); }
+.army-note { margin: -2px 0 0; }
+.pc-name { margin-left: 3px; font-size: 12px; color: var(--muted); }
+@container (min-width: 540px) {
+  .armies-grid { grid-template-columns: 1fr; }
+  .army { display: grid; grid-template-columns: 200px 1fr; }
+  .army-side { padding: 10px 0 8px 10px; align-self: start; }
+  .army-banner { border: 1px solid var(--line-2); border-radius: 2px; }
+  .army-str-row { padding: 0 2px; }
+  .army-body { padding: 8px 10px 8px 14px; }
+}
+img.art.tok { display: block; flex: none; }
+img.art.tok.tired { filter: grayscale(.85) opacity(.5); }
+.tok-fb { font-size: 11px; padding: 1px 5px; border: 1px solid var(--line-2); border-radius: 2px; }
+.tok-fb.tired { opacity: .5; border-style: dashed; }
+.allies { gap: 4px; }
+.armies-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; margin-top: 8px; font-size: 12.5px; color: var(--ink); }
+.foot-item { display: inline-flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+
+/* army pieces inside the Deploy / defence views: the real token above its label */
+.piece .pi, .pr-piece .pi { display: flex; align-items: center; justify-content: flex-start; min-height: 40px; margin-bottom: 2px; line-height: 0; }
+.piece:disabled .pi, .pr-piece.spent .pi { opacity: .6; }
+.pr-piece.spent .pi img.art, .piece:disabled .pi img.art { filter: grayscale(.85); }
+
+.pr-card-tok { display: inline-flex; align-items: center; margin-right: 8px; line-height: 0; }
+.pr-card-head:has(.pr-card-tok) { align-items: center; }
+
+/* region dialog */
+.region-modal { display: flex; flex-direction: column; gap: 4px; }
+.rm-title { font-size: 24px; display: flex; align-items: center; gap: 12px; margin-right: 28px; }
+.rm-title .zoomable { padding: 0; border: 0; background: none; line-height: 0; border-radius: 50%; flex: none; }
+.rm-title img.art { border-radius: 50%; }
+.rm-crates { margin: 0; display: flex; gap: 4px; }
+.rm-sub { font: 600 11px var(--serif); text-transform: uppercase; letter-spacing: .16em; color: var(--muted); margin: 12px 0 4px; padding-bottom: 2px; border-bottom: 1px solid var(--line-2); }
+.rm-orders { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 3px; }
+.rm-orders li { display: flex; align-items: center; gap: 10px; padding: 4px 9px; border: 1px solid var(--line); border-radius: 2px; background: var(--paper); }
+.rm-orders li.o-closed { background: color-mix(in srgb, var(--ink) 12%, var(--paper)); }
+.rm-tok { display: inline-flex; width: 22px; justify-content: center; flex: none; }
+.rm-val { font: 600 17px var(--serif); min-width: 34px; }
+.rm-borders { display: flex; flex-wrap: wrap; gap: 6px; }
+.rm-borders .chip { cursor: pointer; border-radius: 2px; }
+.rm-borders .chip:hover { border-color: var(--accent); }
+
+@media (max-width: 560px) {
+  .board .board-hint { font-size: 12px; padding: 3px 10px; top: 4px; }
+  .army-row .lbl { flex-basis: 74px; }
+  .region-strip { grid-template-columns: repeat(auto-fit, minmax(132px, 1fr)); }
+  .map-tip { max-width: 78%; font-size: 12px; }
+  .evstack { gap: 10px; }
+}

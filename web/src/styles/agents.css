@@ -1,0 +1,93 @@
+/* LLM agents (components/AgentBits.tsx, AgentSetup.tsx): thinking dots, speech bubbles, the error banner, the talk box, the cost meter, the Setup picker and the Debrief.
+   Tokens only (light and dark come from base.css). The dock sits inside .spec-dock, which lets clicks through; every control here takes them back. */
+
+/* ── thinking dot on a family chip ── */
+.spec-chip .ag-dot { position: absolute; right: 0; top: 0; }
+.ag-dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; background: var(--line-2); border: 2px solid var(--paper); box-sizing: border-box; vertical-align: middle; }
+.ag-dot.on { background: var(--accent); animation: ag-pulse 1s ease-in-out infinite; }
+.ag-dot.fb { background: var(--warn); }
+@keyframes ag-pulse { 0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 60%, transparent); } 50% { box-shadow: 0 0 0 6px transparent; } }
+@media (prefers-reduced-motion: reduce) { .ag-dot.on { animation: none; } }
+
+/* ── the dock ── */
+.ag-dock { position: absolute; inset: 0; pointer-events: none; }
+.ag-top button, .ag-dock button, .ag-dock input, .ag-dock select, .ag-dock .ag-log, .ag-dock .ag-banner, .ag-dock .ag-note { pointer-events: auto; }
+.ag-status { position: absolute; top: 58px; left: 50%; transform: translateX(-50%); display: none; align-items: center; gap: 6px; padding: 2px 10px; background: color-mix(in srgb, var(--paper) 90%, transparent); border: 1px solid var(--line-2); border-radius: 999px; font: 600 12.5px var(--sans); color: var(--ink); white-space: nowrap; max-width: calc(100% - 16px); overflow: hidden; text-overflow: ellipsis; }
+.ag-status.on { display: inline-flex; }
+/* fixed: the error banner must never end up under a family mat or a sheet */
+.ag-top { position: fixed; z-index: 2000; top: calc(var(--topbar-h, 62px) + 6px); left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; gap: 6px; align-items: center; width: min(560px, calc(100% - 16px)); }
+.ag-bubbles { position: absolute; top: 8px; right: 8px; display: flex; flex-direction: column; gap: 6px; align-items: flex-end; width: min(300px, 38%); }
+.ag-bubble { margin: 0; padding: 6px 10px; background: var(--paper); color: var(--ink); border: 1px solid var(--line-2); border-right: 5px solid var(--fam, var(--line-2)); border-radius: 8px 8px 2px 8px; box-shadow: 0 4px 12px -5px rgba(0, 0, 0, .6); font: 400 13.5px/1.35 var(--serif); animation: ag-in .25s ease-out both, ag-out 1.4s ease-in 9.6s forwards; }
+.ag-bubble cite { display: block; font: 700 11px var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-style: normal; margin-bottom: 1px; }
+.ag-bubble.whisper { border-style: dashed; background: var(--paper-2); }
+@keyframes ag-in { from { opacity: 0; transform: translateY(-6px); } to { transform: none; } }
+@keyframes ag-out { to { opacity: 0; } }
+
+/* ── the error banner ── */
+.ag-banner { display: flex; flex-direction: column; gap: 4px; width: 100%; padding: 8px 12px; background: var(--paper); color: var(--ink); border: 2px solid var(--bad); border-radius: 6px; box-shadow: 0 6px 18px -6px rgba(0, 0, 0, .6); font: 400 13px/1.35 var(--sans); }
+.ag-banner b { font: 700 14px var(--serif); color: var(--bad); }
+.ag-banner-msg { color: var(--ink); overflow-wrap: anywhere; }
+.ag-banner-btns { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+.ag-notes { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; width: 100%; }
+.ag-note { display: flex; gap: 8px; align-items: flex-start; justify-content: space-between; padding: 4px 8px; background: var(--paper-2); border: 1px solid var(--warn); border-radius: 5px; font: 400 12.5px/1.3 var(--sans); }
+.ag-x { border: 0; background: transparent; color: var(--muted); font-size: 16px; line-height: 1; cursor: pointer; padding: 0 4px; }
+
+/* ── buttons, segmented control ── */
+.ag-btn { min-height: 30px; padding: 0 10px; border: 1px solid var(--line-2); border-radius: 4px; background: var(--paper); color: var(--ink); font: 600 13px var(--sans); cursor: pointer; }
+.ag-btn:hover:not(:disabled) { background: var(--paper-2); }
+.ag-btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.ag-btn:disabled { opacity: .45; cursor: default; }
+.ag-btn:focus-visible, .ag-seg button:focus-visible, .ag-x:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.ag-seg { display: inline-flex; border: 1px solid var(--line-2); border-radius: 4px; overflow: hidden; }
+.ag-seg button { min-height: 30px; padding: 0 12px; border: 0; background: var(--paper); color: var(--ink); font: 600 13px var(--sans); cursor: pointer; }
+.ag-seg button + button { border-left: 1px solid var(--line-2); }
+.ag-seg button.on { background: var(--accent); color: var(--accent-ink); }
+@media (pointer: coarse) { .ag-btn, .ag-seg button { min-height: 40px; } }
+
+/* ── bottom right: talk + cost ── */
+.ag-br { position: absolute; right: 8px; bottom: 8px; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; max-width: calc(100% - 16px); }
+.ag-talk { display: flex; justify-content: flex-end; }
+.ag-talkbox { display: flex; flex-direction: column; gap: 6px; width: min(380px, calc(100vw - 32px)); padding: 8px; background: var(--paper); border: 1px solid var(--line-2); border-radius: 6px; box-shadow: 0 6px 18px -6px rgba(0, 0, 0, .6); }
+.ag-log { list-style: none; margin: 0; padding: 0; max-height: 180px; overflow-y: auto; font: 400 13px/1.4 var(--sans); color: var(--ink); }
+.ag-log li { padding: 2px 0; overflow-wrap: anywhere; }
+.ag-log li.whisper { font-style: italic; color: var(--muted); }
+.ag-empty { color: var(--muted); }
+.ag-talkrow { display: flex; flex-wrap: wrap; gap: 6px; }
+.ag-talkrow input { flex: 1 1 140px; min-width: 0; min-height: 30px; padding: 0 8px; background: var(--paper-2); color: var(--ink); border: 1px solid var(--line-2); border-radius: 4px; font: 400 14px var(--sans); }
+.ag-talkrow select { min-height: 30px; max-width: 150px; background: var(--paper-2); color: var(--ink); border: 1px solid var(--line-2); border-radius: 4px; }
+.ag-cost { padding: 2px 8px; background: color-mix(in srgb, var(--paper) 88%, transparent); border: 1px solid var(--line-2); border-radius: 999px; font: 600 12px var(--sans); color: var(--muted); font-variant-numeric: tabular-nums; }
+.ag-cost.soft { color: var(--warn); border-color: var(--warn); }
+.ag-cost.hard { color: var(--bad); border-color: var(--bad); }
+@media (max-width: 760px) { .ag-bubbles { width: min(260px, 60%); top: 54px; } .ag-top { top: 56px; } .ag-br { bottom: 56px; } }
+
+/* ── menu ── */
+.ag-menu { display: flex; flex-direction: column; gap: 8px; padding: 8px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.ag-hint { margin: 0; }
+.ag-warn { color: var(--bad); margin: 0; }
+.ag-costline { font-variant-numeric: tabular-nums; }
+.ag-seatcost { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 3px; font-size: 13px; }
+.ag-seatcost li { display: flex; gap: 10px; align-items: center; justify-content: space-between; }
+.ag-api { font: 400 13px/1.35 var(--sans); color: var(--muted); }
+.ag-api.ok { color: var(--ok); }
+.ag-api.bad { color: var(--bad); }
+
+/* ── Setup: the agent seat picker ── */
+.ag-seatpick { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; padding-top: 6px; }
+.ag-seatpick label { display: inline-flex; gap: 6px; align-items: center; font: 400 13px var(--sans); color: var(--muted); }
+.ag-seatpick select { min-height: 30px; max-width: 100%; background: var(--paper-2); color: var(--ink); border: 1px solid var(--line-2); border-radius: 4px; font: 400 14px var(--sans); }
+.ag-tag { flex-basis: 100%; margin: 0; font: italic 400 13px/1.35 var(--serif); color: var(--muted); }
+.ag-setup { display: flex; flex-direction: column; gap: 8px; }
+.ag-setup .row { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; }
+
+/* ── Debrief ── */
+.ag-debrief { margin-top: 18px; }
+.ag-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.ag-card { padding: 10px 12px; background: var(--paper-2); border: 1px solid var(--line-2); border-left: 6px solid var(--fam, var(--line-2)); border-radius: 6px; font: 400 14px/1.4 var(--sans); color: var(--ink); }
+.ag-card header { display: flex; flex-wrap: wrap; gap: 2px 8px; align-items: baseline; }
+.ag-model { margin-left: auto; font: 600 11.5px var(--sans); color: var(--muted); }
+.ag-profile { margin: 6px 0; font-family: var(--serif); }
+.ag-traits { margin: 4px 0 8px; padding-left: 18px; color: var(--muted); font-size: 13px; }
+.ag-notebook { white-space: pre-wrap; overflow-wrap: anywhere; margin: 6px 0 0; padding: 8px; background: var(--paper); border: 1px solid var(--line); border-radius: 4px; font: 400 12.5px/1.45 ui-monospace, Menlo, monospace; max-height: 260px; overflow-y: auto; }
+.ag-ledger, .ag-whispers ul { margin: 6px 0 0; padding-left: 18px; font-size: 13px; }
+.ag-ledger i { color: var(--muted); }
+.ag-whispers { margin-top: 12px; font-size: 14px; }

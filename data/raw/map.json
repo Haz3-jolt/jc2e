@@ -1,0 +1,175 @@
+{
+  "source": "Board image map_all.png / map_north.png / map_south.png; rules text for loot, storms and Elephant placement",
+  "notes": [
+    "Region order below is north to south by region centre only for readability; use neighbors_clockwise for geometry.",
+    "export_icon on each order is false because the board prints export (crate) icons beside each region's Company icon, not on an order circle. Region-level fields export_icons (count) and company_icon carry that data.",
+    "borders[].shape is the white marker (circle, triangle, square) printed INSIDE this region next to the named neighbour. Per the Elephant rule, a sovereign region's event tile shape selects the border on which the Elephant is placed with its tail in the acting region. A neighbour can have two entries (two markers on the same border) or shape null (no marker for that neighbour on this region's side). Every region has exactly one marker of each of the three shapes.",
+    "Dotted links that cross region borders are listed in order_links; each link has a region-pair in order_links_detail.",
+    "Sea zone positions are in map_all.png pixel coordinates (1866 px wide)."
+  ],
+  "regions": [
+    {
+      "id": "punjab", "name": "Punjab", "home_presidency": null,
+      "company_icon": true, "export_icons": 0,
+      "orders": [
+        {"id": "punjab_1", "value": 7, "small_value": 3, "home_port": false, "north_rank": 1, "export_icon": false}
+      ],
+      "loot_value": null,
+      "neighbors_clockwise": ["delhi", "bombay"],
+      "borders": [
+        {"with": "delhi", "shape": "square"},
+        {"with": "bombay", "shape": "circle"},
+        {"with": "bombay", "shape": "triangle"}
+      ]
+    },
+    {
+      "id": "delhi", "name": "Delhi", "home_presidency": null,
+      "company_icon": true, "export_icons": 1,
+      "orders": [
+        {"id": "delhi_1", "value": 5, "small_value": 2, "home_port": false, "north_rank": 1, "export_icon": false},
+        {"id": "delhi_2", "value": 5, "small_value": 2, "home_port": false, "north_rank": 2, "export_icon": false},
+        {"id": "delhi_3", "value": 3, "small_value": 1, "home_port": false, "north_rank": 3, "export_icon": false}
+      ],
+      "loot_value": null,
+      "neighbors_clockwise": ["bengal", "maratha", "bombay", "punjab"],
+      "borders": [
+        {"with": "bengal", "shape": "triangle"},
+        {"with": "maratha", "shape": "circle"},
+        {"with": "bombay", "shape": null},
+        {"with": "punjab", "shape": "square"}
+      ]
+    },
+    {
+      "id": "bengal", "name": "Bengal", "home_presidency": "bengal",
+      "company_icon": true, "export_icons": 2,
+      "orders": [
+        {"id": "bengal_1", "value": 5, "small_value": 2, "home_port": false, "north_rank": 1, "export_icon": false},
+        {"id": "bengal_2", "value": 6, "small_value": 3, "home_port": true, "north_rank": 2, "export_icon": false}
+      ],
+      "loot_value": null,
+      "neighbors_clockwise": ["maratha", "delhi"],
+      "borders": [
+        {"with": "maratha", "shape": "circle"},
+        {"with": "delhi", "shape": "square"},
+        {"with": "delhi", "shape": "triangle"}
+      ]
+    },
+    {
+      "id": "maratha", "name": "Maratha", "home_presidency": null,
+      "company_icon": true, "export_icons": 0,
+      "orders": [
+        {"id": "maratha_1", "value": 4, "small_value": 2, "home_port": false, "north_rank": 1, "export_icon": false},
+        {"id": "maratha_2", "value": 3, "small_value": 1, "home_port": false, "north_rank": 2, "export_icon": false},
+        {"id": "maratha_3", "value": 2, "small_value": 1, "home_port": false, "north_rank": 3, "export_icon": false}
+      ],
+      "loot_value": null,
+      "neighbors_clockwise": ["delhi", "bengal", "hyderabad", "bombay"],
+      "borders": [
+        {"with": "delhi", "shape": "square"},
+        {"with": "bengal", "shape": "triangle"},
+        {"with": "hyderabad", "shape": null},
+        {"with": "bombay", "shape": "circle"}
+      ]
+    },
+    {
+      "id": "bombay", "name": "Bombay", "home_presidency": "bombay",
+      "company_icon": true, "export_icons": 0,
+      "orders": [
+        {"id": "bombay_1", "value": 3, "small_value": 1, "home_port": false, "north_rank": 1, "export_icon": false},
+        {"id": "bombay_2", "value": 3, "small_value": 1, "home_port": false, "north_rank": 2, "export_icon": false},
+        {"id": "bombay_3", "value": 4, "small_value": 2, "home_port": true, "north_rank": 3, "export_icon": false}
+      ],
+      "loot_value": null,
+      "neighbors_clockwise": ["delhi", "maratha", "hyderabad", "mysore", "punjab"],
+      "borders": [
+        {"with": "delhi", "shape": null},
+        {"with": "maratha", "shape": "circle"},
+        {"with": "hyderabad", "shape": "square"},
+        {"with": "mysore", "shape": null},
+        {"with": "punjab", "shape": "triangle"}
+      ]
+    },
+    {
+      "id": "hyderabad", "name": "Hyderabad", "home_presidency": null,
+      "company_icon": true, "export_icons": 1,
+      "orders": [
+        {"id": "hyderabad_1", "value": 7, "small_value": 3, "home_port": false, "north_rank": 1, "export_icon": false}
+      ],
+      "loot_value": 7,
+      "neighbors_clockwise": ["maratha", "madras", "mysore", "bombay"],
+      "borders": [
+        {"with": "maratha", "shape": "triangle"},
+        {"with": "madras", "shape": "circle"},
+        {"with": "mysore", "shape": null},
+        {"with": "bombay", "shape": "square"}
+      ]
+    },
+    {
+      "id": "mysore", "name": "Mysore", "home_presidency": null,
+      "company_icon": true, "export_icons": 0,
+      "orders": [
+        {"id": "mysore_1", "value": 3, "small_value": 1, "home_port": false, "north_rank": 1, "export_icon": false},
+        {"id": "mysore_2", "value": 6, "small_value": 3, "home_port": false, "north_rank": 2, "export_icon": false}
+      ],
+      "loot_value": null,
+      "neighbors_clockwise": ["hyderabad", "madras", "bombay"],
+      "borders": [
+        {"with": "hyderabad", "shape": "triangle"},
+        {"with": "madras", "shape": "square"},
+        {"with": "bombay", "shape": "circle"}
+      ]
+    },
+    {
+      "id": "madras", "name": "Madras", "home_presidency": "madras",
+      "company_icon": true, "export_icons": 1,
+      "orders": [
+        {"id": "madras_1", "value": 5, "small_value": 2, "home_port": true, "north_rank": 1, "export_icon": false},
+        {"id": "madras_2", "value": 4, "small_value": 2, "home_port": false, "north_rank": 2, "export_icon": false}
+      ],
+      "loot_value": null,
+      "neighbors_clockwise": ["hyderabad", "mysore"],
+      "borders": [
+        {"with": "hyderabad", "shape": "circle"},
+        {"with": "mysore", "shape": "triangle"},
+        {"with": "mysore", "shape": "square"}
+      ]
+    }
+  ],
+  "order_links": [
+    ["punjab_1", "delhi_1"],
+    ["punjab_1", "bombay_1"],
+    ["delhi_1", "delhi_3"],
+    ["delhi_3", "delhi_2"],
+    ["delhi_3", "bombay_1"],
+    ["delhi_2", "maratha_1"],
+    ["maratha_1", "bengal_1"],
+    ["bengal_1", "bengal_2"],
+    ["bengal_1", "maratha_3"],
+    ["maratha_2", "bombay_2"],
+    ["maratha_2", "maratha_3"],
+    ["maratha_3", "hyderabad_1"],
+    ["bombay_1", "bombay_3"],
+    ["bombay_2", "bombay_3"],
+    ["bombay_3", "mysore_1"],
+    ["hyderabad_1", "mysore_2"],
+    ["hyderabad_1", "madras_1"],
+    ["mysore_1", "mysore_2"],
+    ["mysore_2", "madras_2"],
+    ["madras_1", "madras_2"]
+  ],
+  "storm_links": {"W": "bombay", "S": "madras", "E": "bengal"},
+  "sea_zones": {
+    "W": {"name": "West Indian", "position": "Arabian Sea, west of Bombay/Mysore coast", "map_all_px": [150, 1180]},
+    "S": {"name": "South Indian", "position": "Indian Ocean, south-east of Madras coast", "map_all_px": [1120, 1320]},
+    "E": {"name": "East Indian", "position": "Bay of Bengal, east of Hyderabad/Maratha coast, south of Bengal", "map_all_px": [1390, 960]}
+  },
+  "uncertain": [
+    "loot_value: loot/control tokens are punchboard pieces, not printed on the map, and their printed values are not in any text dump or rendered image provided. Only Hyderabad = 7 is stated in the rules text (GBP 15 = 2 tower levels x 4 + 7 for the loot token). All other regions are null. The rules page-22 example implies Mysore token = 5 (GBP 9 with 1 tower level) but that is an inference and not recorded.",
+    "export_icon per order: the board prints export crate icons beside each region's Company icon, not on individual orders, so order-level export_icon is false everywhere; region-level export_icons gives Delhi 1, Bengal 2, Hyderabad 1, Madras 1 (total 5). Which order an export icon belongs to, if any, is not shown.",
+    "Bengal's second marker on the Delhi border: Bengal has a square and a triangle both sitting at the Delhi/Maratha/Bengal junction next to the Delhi border. Both are assigned to Delhi; the triangle could conceivably be intended for Maratha (the Bengal-Maratha border has its own circle marker for Bengal).",
+    "Marker interpretation: shapes are read as being owned by the region whose territory they lie in (marker on the acting region's side of the border). The rules say only that the Elephant goes on the border matching the tile shape; the placement convention (marker side = acting region) is inferred from every region having exactly one of each shape.",
+    "neighbors_clockwise is derived from the compass direction of each shared border relative to the region centre in the image; for regions with long irregular borders (Bombay, Hyderabad, Maratha) the relative order of nearly collinear neighbours was judged by eye.",
+    "Tower levels (region strength) are not on the printed map and are not captured here.",
+    "Bombay-Delhi, Bombay-Mysore, Mysore-Hyderabad (Hyderabad side) and Maratha-Hyderabad (Maratha side) have no printed marker on the stated region's side (shape null)."
+  ]
+}

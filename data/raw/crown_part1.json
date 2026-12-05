@@ -1,0 +1,339 @@
+{
+  "climates": [
+    {"id": "bull", "order": 1, "icon": "bull (charging bull in heptagon)", "color": "dark crimson/maroon", "family_board_marker_circle": 1},
+    {"id": "stag", "order": 2, "icon": "stag (leaping deer in heptagon)", "color": "gold/yellow", "family_board_marker_circle": 2},
+    {"id": "lion", "order": 3, "icon": "lion (walking lion in heptagon)", "color": "bright red", "family_board_marker_circle": 3},
+    {"id": "bear", "order": 4, "icon": "bear (walking bear in heptagon)", "color": "coral/salmon red", "family_board_marker_circle": 4},
+    {"id": "peacock", "order": 5, "icon": "peacock (peacock in heptagon)", "color": "lavender/purple", "family_board_marker_circle": 5}
+  ],
+  "climate_marker": {
+    "description": "The Crown family board (punch_front_7) has the 5 climate heptagons left to right (bull, stag, lion, bear, peacock) with an empty circle under each; a marker sits in the circle of the current climate. The climate is set by flipping a new AI card and reading its climate chart (one condition table per card, mapping a game-state value to a climate icon) and moving the marker to that climate. The marker is not stepped incrementally; it jumps to whichever climate the card's chart gives.",
+    "when_player_is_chairman": "After the Chairman player has finished acting, flip a new AI card and set the climate (handbook p4).",
+    "when_crown_is_chairman": "Before the Crown acts, flip a new AI card and set the climate (handbook p5)."
+  },
+  "ai_cards": {
+    "source_images": ["bridge_front_10.png (cards 1-7)", "bridge_front_11.png (cards 8-10)"],
+    "card_layout_notes": "Each AI card has: (a) a top row of three slots with one slot shaded blue = the London Season prestige card position (left/middle/right) used for Prestige Cards selection; (b) a left strip with a black '1st' arrow, a white '2nd' arrow (each in one of three vertical slots: top, middle, bottom) and a black pointing hand (in the upper gap for cards 1-5, lower gap for cards 6-10); (c) a climate chart table; (d) a bottom strip of 8 coloured region icons in a card-specific order (region priority). Rules text only says: arrows break Presidency ties ('black arrow' first), 'Presidency priority on AI card', the AI card gives a clockwise/counterclockwise direction for Director/Governor General selection, and the card gives the first priority region for Special Envoy. The exact mapping of the three vertical slots to specific Presidencies, of the hand to clockwise/counterclockwise, and of the 8 icons to named regions is not stated in any text dump.",
+    "region_icon_ids": ["tortoise", "lion_mask", "fish", "turban", "crossed_shields_spears", "crossed_sabres", "hookah", "tiger"],
+    "cards": [
+      {"card": 1, "london_season_shaded_slot": "left", "arrow_first": "top", "arrow_second": "bottom", "hand_position": "upper (between top and middle slot)", "chart_title": "Company Expectations", "chart": [{"condition": "£4", "climate": "peacock"}, {"condition": "£6", "climate": "lion"}, {"condition": "£8+", "climate": "bull"}], "region_priority": ["tortoise", "lion_mask", "fish", "turban", "crossed_shields_spears", "crossed_sabres", "hookah", "tiger"]},
+      {"card": 2, "london_season_shaded_slot": "middle", "arrow_first": "top", "arrow_second": "middle", "hand_position": "upper", "chart_title": "Presidencies with Control of a Region", "chart": [{"condition": "0-1", "climate": "peacock"}, {"condition": "2", "climate": "bear"}, {"condition": "3", "climate": "bull"}], "region_priority": ["lion_mask", "fish", "turban", "tiger", "crossed_shields_spears", "crossed_sabres", "hookah", "tortoise"]},
+      {"card": 3, "london_season_shaded_slot": "right", "arrow_first": "top", "arrow_second": "bottom", "hand_position": "upper", "chart_title": "Company Debt", "chart": [{"condition": "0", "climate": "stag"}, {"condition": "1-4", "climate": "bull"}, {"condition": "5+", "climate": "peacock"}], "region_priority": ["fish", "turban", "crossed_shields_spears", "hookah", "crossed_sabres", "tiger", "tortoise", "lion_mask"]},
+      {"card": 4, "london_season_shaded_slot": "left", "arrow_first": "bottom", "arrow_second": "middle", "hand_position": "upper", "chart_title": "Company Expectations", "chart": [{"condition": "£4 or £6", "climate": "bear"}, {"condition": "£8", "climate": "stag"}, {"condition": "£10+", "climate": "bull"}], "region_priority": ["turban", "crossed_sabres", "crossed_shields_spears", "hookah", "tiger", "tortoise", "lion_mask", "fish"]},
+      {"card": 5, "london_season_shaded_slot": "middle", "arrow_first": "middle", "arrow_second": "top", "hand_position": "upper", "chart_title": "Seas with >=2 Ships", "chart": [{"condition": "0-1", "climate": "lion"}, {"condition": "2", "climate": "stag"}, {"condition": "3", "climate": "bull"}], "region_priority": ["turban", "hookah", "crossed_sabres", "tiger", "tortoise", "lion_mask", "fish", "crossed_shields_spears"]},
+      {"card": 6, "london_season_shaded_slot": "right", "arrow_first": "middle", "arrow_second": "bottom", "hand_position": "lower (between middle and bottom slot)", "chart_title": "Total Company Shares", "chart": [{"condition": "0-6", "climate": "bull"}, {"condition": "0-6 (Deregulation)", "climate": "peacock"}, {"condition": "7-8", "climate": "bear"}, {"condition": "9+", "climate": "lion"}], "region_priority": ["hookah", "crossed_shields_spears", "tiger", "tortoise", "lion_mask", "fish", "crossed_sabres", "turban"]},
+      {"card": 7, "london_season_shaded_slot": "left", "arrow_first": "middle", "arrow_second": "top", "hand_position": "lower", "chart_title": "Crown Treasury", "chart": [{"condition": "£0-7", "climate": "bear"}, {"condition": "£8-16", "climate": "peacock"}, {"condition": "£17+", "climate": "stag"}], "region_priority": ["crossed_sabres", "tiger", "tortoise", "lion_mask", "fish", "crossed_shields_spears", "turban", "hookah"]},
+      {"card": 8, "london_season_shaded_slot": "middle", "arrow_first": "bottom", "arrow_second": "middle", "hand_position": "lower", "chart_title": "Presidencies with >=2 Crown Writers", "chart": [{"condition": "0", "climate": "peacock"}, {"condition": "1-2", "climate": "stag"}, {"condition": "3", "climate": "lion"}], "region_priority": ["tiger", "tortoise", "lion_mask", "fish", "hookah", "turban", "crossed_sabres", "crossed_shields_spears"]},
+      {"card": 9, "london_season_shaded_slot": "right", "arrow_first": "bottom", "arrow_second": "top", "hand_position": "lower", "chart_title": "Crown Commanders", "chart": [{"condition": "0", "climate": "lion"}, {"condition": "1-2", "climate": "bear"}, {"condition": "3", "climate": "peacock"}], "region_priority": ["crossed_shields_spears", "tiger", "fish", "tortoise", "lion_mask", "turban", "hookah", "crossed_sabres"]},
+      {"card": 10, "london_season_shaded_slot": "middle", "arrow_first": "bottom", "arrow_second": "middle", "hand_position": "lower", "chart_title": "Fitted Ships", "chart": [{"condition": "0-5", "climate": "lion"}, {"condition": "6-8", "climate": "stag"}, {"condition": "9+", "climate": "bear"}], "region_priority": ["hookah", "fish", "turban", "lion_mask", "crossed_sabres", "crossed_shields_spears", "tiger", "tortoise"]}
+    ]
+  },
+  "tables": [
+    {
+      "id": "vote_to_deregulate_spend", "page": 2, "title": "Vote to Deregulate: max Crown spend (once) to move Votes marker to a failing position",
+      "columns": ["climate", "max_spend_gbp"],
+      "rows": [{"climate": "bull", "max_spend_gbp": 6}, {"climate": "stag", "max_spend_gbp": 5}, {"climate": "lion", "max_spend_gbp": 4}, {"climate": "bear", "max_spend_gbp": 3}, {"climate": "peacock", "max_spend_gbp": 2}],
+      "notes": "Crown never initiates the vote as Prime Minister unless it must; always votes last and against."
+    },
+    {
+      "id": "london_season_retirements_text", "page": 2, "title": "London Season / Retirements / Special Retirements / Prestige Cards (no climate table)",
+      "columns": ["rule"],
+      "rows": [
+        {"rule": "Retire pensioners one at a time, each time choosing the highest VP prize spending no more than half (rounded up) of remaining family treasury."},
+        {"rule": "Only retire to the £2 space if it entitles the Crown to a London Season card."},
+        {"rule": "[HARD/EXPERT ONLY] During Final Retirement the Crown spends as much as possible on pensioners."},
+        {"rule": "Under Deregulation the Crown takes the single highest-VP special retirement it can afford."},
+        {"rule": "Prestige card pick: the card in the London Season row at the position of the shaded slot at the top of the faceup AI card; if unavailable the next card to the right, wrapping to the leftmost."},
+        {"rule": "Crown ignores text effects on Spouse cards but gets retirement discounts and VP; Crown blackmail cards kept facedown; enterprise cards awarded faceup and effective for the Crown; Crown never uses 'may' effects; Crown never gives permission/consent required by a card."}
+      ],
+      "notes": "No icons/climate columns in these sections; included for completeness. Favors for London Season are in the favors list."
+    },
+    {
+      "id": "family_action_chart", "page": 2, "title": "Family action chart per climate (Crown takes 2 actions per turn, left to right; skip non-viable/unaffordable; [2P] one action)",
+      "columns": ["climate", "priority_1", "priority_2", "priority_3", "priority_4", "priority_5"],
+      "rows": [
+        {"climate": "bull", "actions": ["seek_shares", "purchase_shipyard", "enlist_writer", "enlist_writer", "enlist_officer"]},
+        {"climate": "stag", "actions": ["seek_shares", "enlist_writer", "purchase_shipyard", "enlist_writer", "enlist_officer"]},
+        {"climate": "lion", "actions": ["purchase_shipyard", "enlist_officer", "enlist_writer", "enlist_officer"]},
+        {"climate": "bear", "actions": ["enlist_officer", "purchase_luxury", "purchase_workshop", "enlist_officer", "enlist_writer"]},
+        {"climate": "peacock", "actions": ["purchase_workshop", "purchase_luxury", "enlist_officer", "enlist_officer", "enlist_writer"]}
+      ],
+      "notes": "Icon key: EIC crest in heart shape = Seek Shares (captioned on handbook p2 and matches red opportunity marker on punchboard); quill hand = Enlist Writer (captioned 'When Enlisting Writers'); anchor = Purchase Shipyard (blue anchor opportunity marker on punchboard, shipping enterprise); top hat = Purchase Luxury (pink top-hat marker, social enterprise); gear/cog = Purchase Workshop (yellow marker, manufacturing); fort with musket = Enlist Officer (not captioned; the only remaining family action in the rules, Officers-in-Training). Anchor/hat/gear identification is by matching punchboard markers; officer is by elimination. The lion row has only 4 actions. Extra action: if the most recently passed extra action is one the Crown chooses from this chart, it is treated as an extra action (solo may total 3); after its actions the Crown attempts the most recently passed extra action if not already done."
+    },
+    {
+      "id": "family_free_writer_enlistment", "page": 2, "title": "Free Writer Enlistment (no climate table)",
+      "columns": ["rule"],
+      "rows": [
+        {"rule": "If four or more vacant offices, Crown first Enlists Writer as a free action."},
+        {"rule": "Then, if a Presidential vacancy with no Crown writer exists, use a free action to Enlist Writer in that Presidency."}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "seeking_shares_and_enlisting_writers_priorities", "page": 2, "title": "Seeking Shares / Enlisting Writers priorities (same for all climates)",
+      "columns": ["rule"],
+      "rows": [
+        {"rule": "Seeking Shares: place on the cheapest space (rightmost of the £3 spots if £3 is the cheapest)."},
+        {"rule": "Enlisting Writers priority 1: Vacant Presidencies with no Crown writers."},
+        {"rule": "Enlisting Writers priority 2: Crown Presidencies with the fewest Crown writers."},
+        {"rule": "Enlisting Writers priority 3: Presidencies with the fewest Crown writers."},
+        {"rule": "Enlisting Writers priority 4: Presidency priority on AI card."}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "firms_phase_investment", "page": 3, "title": "Firms phase: Crown investment in a firm (only once all players finished investing, if Crown holds majority of Company shares)",
+      "columns": ["climate", "behaviour", "favor"],
+      "rows": [
+        {"climate": "bull", "behaviour": "Will not invest.", "favor": {"text": "Will invest in your firm for one investment.", "cubes": -2}},
+        {"climate": "stag", "behaviour": "Will not invest.", "favor": {"text": "Will invest in your firm for one investment.", "cubes": -2}},
+        {"climate": "lion", "behaviour": "Will seek one investment in a firm.", "favor": {"text": "[SOLO ONLY] Deny the Crown's investment. X = value of firm.", "cubes": "-X"}},
+        {"climate": "bear", "behaviour": "Will seek one investment in a firm.", "favor": {"text": "[SOLO ONLY] Deny the Crown's investment. X = value of firm.", "cubes": "-X"}},
+        {"climate": "peacock", "behaviour": "Will seek one investment in a firm.", "favor": {"text": "[SOLO ONLY] Deny the Crown's investment. X = value of firm.", "cubes": "-X"}}
+      ],
+      "notes": "Crown invests using Company shares (unless weak), then workshops; never invests if it would give the Crown the majority of shares in that firm. Column grouping read from divider: bull+stag share one cell, lion+bear+peacock share the other. Crown never creates a private firm and always consents to dissolution and merging of firms. [2P ONLY] Crown initiates each investment according to the Player Button, switching after each."
+    },
+    {
+      "id": "hiring_share_trade", "page": 3, "title": "Hiring: shares between player and Crown (after New Company Shares step)",
+      "columns": ["climate", "take_share_from_crown_cubes", "give_share_to_crown_cubes"],
+      "rows": [
+        {"climate": "bull", "take_share_from_crown_cubes": -6, "give_share_to_crown_cubes": 2},
+        {"climate": "stag", "take_share_from_crown_cubes": -4, "give_share_to_crown_cubes": -3},
+        {"climate": "lion", "take_share_from_crown_cubes": -4, "give_share_to_crown_cubes": -3},
+        {"climate": "bear", "take_share_from_crown_cubes": -3, "give_share_to_crown_cubes": -4},
+        {"climate": "peacock", "take_share_from_crown_cubes": -3, "give_share_to_crown_cubes": -4}
+      ],
+      "notes": "Cell groupings read from dividers: take-share is bull | stag+lion | bear+peacock (-6 | -4 | -3); give-share is bull | stag+lion | bear+peacock (+2 | -3 | -4)."
+    },
+    {
+      "id": "hiring_and_chairman_election_fixed", "page": 3, "title": "Chairman election and hiring rules (not climate-dependent)",
+      "columns": ["rule"],
+      "rows": [
+        {"rule": "If Crown has majority of shares (or equality and is former Chairman) it elects itself Chairman."},
+        {"rule": "Crown always hires its own family if able."},
+        {"rule": "Director of Trade / Governor General selection: Crown hires the first eligible officeholder, clockwise or counterclockwise as indicated by the AI card, along the Company Operation ribbon starting at Chairman."},
+        {"rule": "Candidate priority: writers, then officers, then Governors; AI card breaks ties."}
+      ],
+      "notes": "Favors for these are in the favors list."
+    },
+    {
+      "id": "chairman_seek_debt_player_chairman", "page": 4, "title": "If you are Chairman: Seek Debt consent from Crown shares for the first additional advancement above 3 Debt Marker advances",
+      "columns": ["climate", "cubes"],
+      "rows": [{"climate": "bull", "cubes": -1}, {"climate": "stag", "cubes": -2}, {"climate": "lion", "cubes": -3}, {"climate": "bear", "cubes": -4}, {"climate": "peacock", "cubes": -6}],
+      "notes": "Plus a flat favor: consent from a Crown share for any additional Debt Marker advances beyond that, -1 cube (all climates). Also a flat favor: -1 cube 'You must always perform this favor if able' (Chairman section header favor, all climates)."
+    },
+    {
+      "id": "chairman_allocate_balance_player_chairman", "page": 4, "title": "If you are Chairman: Allocate Company Balance to a Crown office (favor +1 cube)",
+      "columns": ["climate", "minimum_allocation_gbp_to_a_crown_office_for_+1"],
+      "rows": [{"climate": "bull", "minimum_allocation_gbp_to_a_crown_office_for_+1": 3}, {"climate": "stag", "minimum_allocation_gbp_to_a_crown_office_for_+1": 4}, {"climate": "lion", "minimum_allocation_gbp_to_a_crown_office_for_+1": 4}, {"climate": "bear", "minimum_allocation_gbp_to_a_crown_office_for_+1": 4}, {"climate": "peacock", "minimum_allocation_gbp_to_a_crown_office_for_+1": 5}],
+      "notes": "Cells read: bull = 'Allocate £3 to a Crown office', stag+lion+bear = 'Allocate £4 to a Crown office', peacock = 'Allocate £5 to a Crown office'. Favor is +1 cube in all cases. Wording 'minimum' is a paraphrase; the card just says allocate £N."
+    },
+    {
+      "id": "crown_chairman_seek_debt_advance", "page": 5, "title": "If Crown is Chairman: Seek Debt, advance Debt marker for each...",
+      "columns": ["climate", "advance_debt_for_each"],
+      "rows": [
+        {"climate": "bull", "advance_debt_for_each": "Presidency with an open home port"},
+        {"climate": "stag", "advance_debt_for_each": "Presidency with an open home port"},
+        {"climate": "lion", "advance_debt_for_each": "sea zone with less than 2 ships"},
+        {"climate": "bear", "advance_debt_for_each": "Presidency where the Crown is Commander or has majority of total Army box pieces"},
+        {"climate": "peacock", "advance_debt_for_each": "Do not advance Debt marker"}
+      ],
+      "notes": "Bull and stag share one cell."
+    },
+    {
+      "id": "crown_chairman_debt_favors", "page": 5, "title": "If Crown is Chairman: favors to change Debt advancement",
+      "columns": ["climate", "request_additional_advancement_cubes", "request_one_less_advancement_cubes"],
+      "rows": [
+        {"climate": "bull", "request_additional_advancement_cubes": -1, "request_one_less_advancement_cubes": -2},
+        {"climate": "stag", "request_additional_advancement_cubes": -1, "request_one_less_advancement_cubes": -2},
+        {"climate": "lion", "request_additional_advancement_cubes": -2, "request_one_less_advancement_cubes": -2},
+        {"climate": "bear", "request_additional_advancement_cubes": -2, "request_one_less_advancement_cubes": -1},
+        {"climate": "peacock", "request_additional_advancement_cubes": -3, "request_one_less_advancement_cubes": null}
+      ],
+      "notes": "Cell spans read from dividers. Additional: bull+stag -1 | lion+bear -2 | peacock -3. One less: bull+stag+lion -2 | bear -1 | peacock '—' (not available; null). Peacock never advances Debt anyway."
+    },
+    {
+      "id": "crown_chairman_allocate_balance", "page": 5, "title": "If Crown is Chairman: Allocate Company Balance in priority order",
+      "columns": ["climate", "priority_list"],
+      "rows": [
+        {"climate": "bull", "priority_list": ["£4 to each Presidency with an open home port", "£5 to Director of Trade / Governor General"]},
+        {"climate": "stag", "priority_list": ["£4 to each Crown Presidency with an open home port", "£1 to each Presidency with a Crown writer", "£3 to Director of Trade / Governor General"]},
+        {"climate": "lion", "priority_list": ["£5 to Manager of Shipping for each Presidency with a sea zone with less than 2 ships", "£4 to the Crown Presidency with most ships", "£3 to Director of Trade / Governor General", "£1 to each Presidency with a Crown writer"]},
+        {"climate": "bear", "priority_list": ["£4 to each Presidency where Crown has a majority of pieces in the Army box", "£2 to each Presidency with a Crown Governor", "£4 to Crown Governor General", "£2 to each Presidency with a Crown writer"]},
+        {"climate": "peacock", "priority_list": ["£5 to each Presidency where Crown is Commander or has majority of officers", "£2 to each Presidency with a Crown Governor", "£5 to Crown Governor General"]}
+      ],
+      "notes": "Give as much as possible to any step that cannot be performed in full. Any remainder goes to the Manager of Shipping. Favor: -1 cube, at any point before each step request that £3 (or less) be allocated to a specific office."
+    },
+    {
+      "id": "player_dot_special_envoy", "page": 6, "title": "If you are Director of Trade: Special Envoy favors (open trade with China uses same rules as hiring to hire a new office)",
+      "columns": ["climate", "open_order_in_home_region_of_crown_presidency_with_crown_writer_cubes", "no_presidency_has_2_or_more_ships_or_writers_than_any_other_after_office_acted_cubes"],
+      "rows": [
+        {"climate": "bull", "open_order_in_home_region_of_crown_presidency_with_crown_writer_cubes": 1, "no_presidency_has_2_or_more_ships_or_writers_than_any_other_after_office_acted_cubes": 1},
+        {"climate": "stag", "open_order_in_home_region_of_crown_presidency_with_crown_writer_cubes": 1, "no_presidency_has_2_or_more_ships_or_writers_than_any_other_after_office_acted_cubes": 1},
+        {"climate": "lion", "open_order_in_home_region_of_crown_presidency_with_crown_writer_cubes": 1, "no_presidency_has_2_or_more_ships_or_writers_than_any_other_after_office_acted_cubes": 1},
+        {"climate": "bear", "open_order_in_home_region_of_crown_presidency_with_crown_writer_cubes": null, "no_presidency_has_2_or_more_ships_or_writers_than_any_other_after_office_acted_cubes": null},
+        {"climate": "peacock", "open_order_in_home_region_of_crown_presidency_with_crown_writer_cubes": null, "no_presidency_has_2_or_more_ships_or_writers_than_any_other_after_office_acted_cubes": null}
+      ],
+      "notes": "Two separate charts. Each: bull+stag+lion share '+1' cell; bear+peacock share '—' (no favor; null). Dividers in image: after lion column."
+    },
+    {
+      "id": "crown_dot_special_envoy_rules", "page": 6, "title": "If Crown is Director of Trade: Special Envoy rules and favors",
+      "columns": ["climate", "force_crown_to_spend_more_or_less_cubes"],
+      "rows": [{"climate": "bull", "force_crown_to_spend_more_or_less_cubes": -2}, {"climate": "stag", "force_crown_to_spend_more_or_less_cubes": -2}, {"climate": "lion", "force_crown_to_spend_more_or_less_cubes": -1}, {"climate": "bear", "force_crown_to_spend_more_or_less_cubes": -1}, {"climate": "peacock", "force_crown_to_spend_more_or_less_cubes": -1}],
+      "notes": "Rule text: Crown takes Special Envoy using exactly £3, priority to the northernmost closed order in the first priority region (from current AI card region strip) not controlled by the Company; skips if £3 not available; repeats while £3+ available. Favor 'force the Crown to spend more or less money (any amount incl. zero, optionally skip additional Special Envoy actions)': bull+stag -2 | lion+bear+peacock -1. Flat favors (all climates): 'Target a specific order' -1; 'Open trade with China' -3."
+    },
+    {
+      "id": "transfer_rules", "page": 6, "title": "Director of Trade transfers (Crown makes 2 per turn from priority list)",
+      "columns": ["rule"],
+      "rows": [
+        {"rule": "Tie between viable Presidencies to transfer from/to: use AI card's arrows, determining the 'from' location first. Black arrow = first (per the printed example)."},
+        {"rule": "Tie between viable ships: Company ships, then non-fatigued ships, then Crown ships, then player ships."}
+      ],
+      "notes": "Flat favors: 'Prevent a transfer (counts as one of two available to the Crown)' -1; 'Transfer 1 writer/ship to a Presidency/sea zone of player's choice (counts as one of two available). Players may not undo a previous transfer.' -2."
+    },
+    {
+      "id": "transfer_priority_list", "page": 7, "title": "Transfer Priority List per climate (skip any that cannot be performed; stop after 2 transfers or end of list)",
+      "columns": ["climate", "priority_list"],
+      "rows": [
+        {"climate": "bull", "priority_list": ["A Crown writer from Presidency with shortest trade route to Presidency with longest.", "A ship from Presidency with shortest trade route to Presidency with longest.", "A player writer from Presidency with longest trade route to Presidency with shortest."]},
+        {"climate": "stag", "priority_list": ["A ship from Presidency with shortest trade route to Presidency with longest.", "A Crown writer from Presidency with fewest ships to Presidency with most ships.", "A player writer from Presidency with longest trade route to Presidency with shortest."]},
+        {"climate": "lion", "priority_list": ["A ship from Presidency with fewest Crown writers to Presidency with most Crown writers.", "A Crown writer from Presidency with fewest ships to Presidency with most.", "A ship from Presidency with fewest Crown writers to China.", "A ship from Presidency with most player writers to Presidency with the fewest player writers."]},
+        {"climate": "bear", "priority_list": ["A ship from player Presidency to Crown Presidency.", "A Crown writer from Presidency with fewest ships to Presidency with most.", "A Crown writer from player Presidency to Crown Presidency."]},
+        {"climate": "peacock", "priority_list": ["A Crown writer from player Presidency to Crown Presidency.", "A ship from Presidency with fewest Crown writers to Presidency with most Crown writers.", "A ship from Presidency with fewest Crown writers to Presidency with most Crown writers.", "A player writer from player Presidency to Crown Presidency."]}
+      ],
+      "notes": "Peacock entries 2 and 3 are textually identical in both the image and the text dump; transcribed as printed (possibly a printing duplicate, cannot determine)."
+    },
+    {
+      "id": "governor_general_player_favors", "page": 7, "title": "If you are Governor General: favors (not climate-dependent)",
+      "columns": ["text", "cubes"],
+      "rows": [
+        {"text": "Add money to a Crown office's treasury.", "cubes": 1},
+        {"text": "Place a regiment into an Army associated with a Crown Presidency.", "cubes": 1},
+        {"text": "Place a Company ship into a sea zone associated with a Crown Presidency.", "cubes": 1}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "governor_general_govern_dice", "page": 7, "title": "If Crown is Governor General: Govern action, required number of dice rolled to perform Govern",
+      "columns": ["climate", "required_dice"],
+      "rows": [{"climate": "bull", "required_dice": 5}, {"climate": "stag", "required_dice": 3}, {"climate": "lion", "required_dice": 3}, {"climate": "bear", "required_dice": 3}, {"climate": "peacock", "required_dice": 2}],
+      "notes": "Cells: bull 5 | stag+lion+bear 3 | peacock 2. Favor: -1 cube 'Increase or decrease the required number of dice by 1'."
+    },
+    {
+      "id": "governor_general_govern_result", "page": 7, "title": "If Crown is Governor General: result of a successful Govern action",
+      "columns": ["climate", "result"],
+      "rows": [
+        {"climate": "bull", "result": "Tax (adding funds evenly among Crown Presidencies, then remainder to Company Balance)."},
+        {"climate": "stag", "result": "Tax (adding funds evenly among Crown Presidencies, then remainder to Company Balance)."},
+        {"climate": "lion", "result": "Build Company Ship."},
+        {"climate": "bear", "result": "Commission Regiment."},
+        {"climate": "peacock", "result": "Commission Regiment."}
+      ],
+      "notes": "Cells: bull+stag Tax | lion Build Company Ship | bear+peacock Commission Regiment. Favor: -2 cubes 'Choose a different result for a successful Govern action'."
+    },
+    {
+      "id": "manager_of_shipping_fixed", "page": 8, "title": "Manager of Shipping: player favors and fixed rules",
+      "columns": ["text", "cubes"],
+      "rows": [
+        {"text": "If you are Manager of Shipping: Fit a Crown ship.", "cubes": 1},
+        {"text": "If you are Manager of Shipping: Place a ship in a Crown Presidency or Crown Superintendent of China.", "cubes": 1},
+        {"text": "If Crown is Manager of Shipping: Fit a specific ship. If the Crown fits one of your ships you must always perform this favor if able, and prior to picking the sea zone.", "cubes": -1},
+        {"text": "Leasing Extra Ships: The Crown must leave £2 unspent (Crown otherwise leases as many extra ships as possible with remaining funds).", "cubes": -1}
+      ],
+      "notes": "Fitting: Crown fits as many of its ships as possible, then player ships (Player Button breaks ties)."
+    },
+    {
+      "id": "buying_company_ships", "page": 8, "title": "Manager of Shipping: Buying Company Ships per climate",
+      "columns": ["climate", "crown_default_behaviour", "favor_result", "favor_cubes", "buys_another_company_ship_favor_cubes"],
+      "rows": [
+        {"climate": "bull", "crown_default_behaviour": "Will not buy Company ships.", "favor_result": "Buys a Company ship.", "favor_cubes": -1, "buys_another_company_ship_favor_cubes": -1},
+        {"climate": "stag", "crown_default_behaviour": "Will buy 1 Company ship, if able.", "favor_result": "Does not buy a Company ship.", "favor_cubes": -2, "buys_another_company_ship_favor_cubes": -1},
+        {"climate": "lion", "crown_default_behaviour": "Will buy as many Company ships as able.", "favor_result": "Buys as many Company ships as you wish.", "favor_cubes": -3, "buys_another_company_ship_favor_cubes": null},
+        {"climate": "bear", "crown_default_behaviour": "Will buy 1 Company ship, if able.", "favor_result": "Does not buy a Company ship.", "favor_cubes": -1, "buys_another_company_ship_favor_cubes": -2},
+        {"climate": "peacock", "crown_default_behaviour": "Will not buy Company ships.", "favor_result": "Buys a Company ship.", "favor_cubes": -2, "buys_another_company_ship_favor_cubes": -2}
+      ],
+      "notes": "'The Crown buys another Company ship' favor row: bull+stag -1 | lion '—' (not available, null; Crown already buys as many as able) | bear+peacock -2."
+    },
+    {
+      "id": "placing_ships", "page": 8, "title": "Manager of Shipping: where the Crown places all ships fitted/bought/leased this turn",
+      "columns": ["climate", "placement"],
+      "rows": [
+        {"climate": "bull", "placement": "In the Presidency's sea zone with the longest open trade route, with priority going to a Crown Presidency."},
+        {"climate": "stag", "placement": "In the Presidency's sea zone with longest open trade route, with priority going to Presidency with more Crown writers."},
+        {"climate": "lion", "placement": "In a Crown Presidency's sea zone. If none, Presidency with the highest number of writers."},
+        {"climate": "bear", "placement": "In the Presidency's sea zone with the highest number of Crown writers."},
+        {"climate": "peacock", "placement": "In China, if possible; otherwise in the Presidency's sea zone with highest number of Crown writers."}
+      ],
+      "notes": "'In this chart, the highest number may be zero.' Favor: -1 cube, the Crown fits one ship into sea zone (or China) of your choice."
+    }
+  ],
+  "favors": [
+    {"phase": "any (Firms through Revenue) - Crown family board", "text": "Give (or take) an unfitted shipyard.", "cubes": {"give": 2, "take": -4}},
+    {"phase": "any (Firms through Revenue) - Crown family board", "text": "Give (or take) a fitted shipyard.", "cubes": {"give": 3, "take": -5}},
+    {"phase": "any (Firms through Revenue) - Crown family board", "text": "Give (or take) an uninvested workshop.", "cubes": {"give": 4, "take": -6}},
+    {"phase": "any (Firms through Revenue) - Crown family board", "text": "Give (or take) an invested workshop.", "cubes": {"give": 1, "take": -3}},
+    {"phase": "any (Firms through Revenue) - Crown family board", "text": "Give (or take) a luxury.", "cubes": {"give": 5, "take": -7}},
+    {"phase": "any (Firms through Revenue) - Crown family board", "text": "Give an enterprise from a prestige card.", "cubes": 4},
+    {"phase": "any (Firms through Revenue) - Crown family board", "text": "Give £3.", "cubes": 2},
+    {"phase": "any (Firms through Revenue) - Crown family board", "text": "[EASY MODE ONLY] Remove a promise card from the game. X = Turn/2, rounded up.", "cubes": "+X"},
+    {"phase": "London Season", "text": "At the start of the phase (before retirements): Take £1 from the Crown family treasury.", "cubes": -2},
+    {"phase": "London Season (after retirements)", "text": "Once the Crown has completed retirements: Take £1 from the Crown family treasury.", "cubes": -1},
+    {"phase": "London Season", "text": "Take an enterprise prestige card from the Crown.", "cubes": -5},
+    {"phase": "London Season", "text": "Take a blackmail card from the Crown. (You may not peek at blackmail cards held by the Crown.)", "cubes": -4},
+    {"phase": "Firms", "text": "If you form a private firm, you must perform this favor (using as many cubes as you have if you have fewer than 3).", "cubes": -3},
+    {"phase": "Firms / Acquiring Ships", "text": "Consent to fit a Crown ship.", "cubes": -2},
+    {"phase": "Firms / Acquiring Ships", "text": "Consent to buyback a Crown-owned ship from the Company.", "cubes": -2},
+    {"phase": "Firms / Investing in a Firm", "text": "Crown (bull or stag climate) will invest in your firm for one investment.", "cubes": -2, "climates": ["bull", "stag"]},
+    {"phase": "Firms / Investing in a Firm", "text": "[SOLO ONLY] Deny the Crown's investment (lion, bear, peacock climates). X = value of firm.", "cubes": "-X", "climates": ["lion", "bear", "peacock"]},
+    {"phase": "Firms / Investing in a Firm", "text": "[2P ONLY] The Crown will give consent for a hostile takeover from a player holding the Player Button. X = number of firm shares the Crown holds.", "cubes": "-X"},
+    {"phase": "Hiring (after New Company Shares step)", "text": "Give £1 from your family treasury to the Crown if the Crown has a majority of Company shares.", "cubes": 1},
+    {"phase": "Hiring (after New Company Shares step)", "text": "Take a share from the Crown.", "cubes_by_climate": {"bull": -6, "stag": -4, "lion": -4, "bear": -3, "peacock": -3}},
+    {"phase": "Hiring (after New Company Shares step)", "text": "Give a share to the Crown.", "cubes_by_climate": {"bull": 2, "stag": -3, "lion": -3, "bear": -4, "peacock": -4}},
+    {"phase": "Chairman Election", "text": "If the Crown has majority (or equality and is former Chairman), a player may bribe the Crown to elect them as Chairman. Under Deregulation this becomes -12.", "cubes": -3, "cubes_under_deregulation": -12},
+    {"phase": "Chairman Election", "text": "[2P ONLY] If the Crown does not have a majority, any player can persuade the Crown to support their election. X = number of supporting Crown shares.", "cubes": "-X"},
+    {"phase": "Chairman Election", "text": "A player with majority (or equality and is former Chairman) votes to elect the Crown as Chairman. Under Deregulation this becomes +6.", "cubes": 3, "cubes_under_deregulation": 6},
+    {"phase": "Hiring (when you are hiring)", "text": "Consent for Nepotism.", "cubes": -2},
+    {"phase": "Hiring (when you are hiring)", "text": "Hire a Crown family member over any non-Crown family member.", "cubes": 1},
+    {"phase": "Hiring (when the Crown is hiring)", "text": "[SOLO ONLY] You must give consent for nepotism to the Crown when required if they have 2 or more promises. Otherwise, consent is optional.", "cubes": 2},
+    {"phase": "Hiring (when the Crown is hiring)", "text": "[2P ONLY] When both players are candidates, each player may perform this favor if they give consent unanimously.", "cubes": 1},
+    {"phase": "Hiring (when the Crown is hiring)", "text": "Make a hiring decision for the Crown.", "cubes": -3},
+    {"phase": "Chairman (you are Chairman)", "text": "You must always perform this favor if able.", "cubes": -1},
+    {"phase": "Chairman (you are Chairman) / Seek Debt", "text": "Consent from Crown shares for the first additional advancement above 3 Debt Marker advances.", "cubes_by_climate": {"bull": -1, "stag": -2, "lion": -3, "bear": -4, "peacock": -6}},
+    {"phase": "Chairman (you are Chairman) / Seek Debt", "text": "Consent from a Crown share for any additional Debt Marker advances.", "cubes": -1},
+    {"phase": "Chairman (you are Chairman) / Allocate Company Balance", "text": "Allocate a Crown office the amount shown for the climate (bull £3; stag, lion, bear £4; peacock £5).", "cubes": 1, "amount_by_climate_gbp": {"bull": 3, "stag": 4, "lion": 4, "bear": 4, "peacock": 5}},
+    {"phase": "Chairman (Crown is Chairman) / Seek Debt", "text": "Request an additional Company Debt advancement.", "cubes_by_climate": {"bull": -1, "stag": -1, "lion": -2, "bear": -2, "peacock": -3}},
+    {"phase": "Chairman (Crown is Chairman) / Seek Debt", "text": "Request one less Company Debt advancement.", "cubes_by_climate": {"bull": -2, "stag": -2, "lion": -2, "bear": -1, "peacock": null}},
+    {"phase": "Chairman (Crown is Chairman) / Allocate Company Balance", "text": "At any point before each step, request that £3 (or less) be allocated to a specific office.", "cubes": -1},
+    {"phase": "Director of Trade (you) / Special Envoy", "text": "Open an order in the home region of a Crown Presidency that has at least one Crown writer.", "cubes_by_climate": {"bull": 1, "stag": 1, "lion": 1, "bear": null, "peacock": null}},
+    {"phase": "Director of Trade (you) / Special Envoy", "text": "After the office has acted, no Presidency has 2 or more ships or writers than any other Presidency.", "cubes_by_climate": {"bull": 1, "stag": 1, "lion": 1, "bear": null, "peacock": null}},
+    {"phase": "Director of Trade (Crown) / Special Envoy", "text": "Force the Crown to spend more or less money (any amount including zero, and optionally skip additional Special Envoy actions).", "cubes_by_climate": {"bull": -2, "stag": -2, "lion": -1, "bear": -1, "peacock": -1}},
+    {"phase": "Director of Trade (Crown) / Special Envoy", "text": "Target a specific order.", "cubes": -1},
+    {"phase": "Director of Trade (Crown) / Special Envoy", "text": "Open trade with China.", "cubes": -3},
+    {"phase": "Director of Trade (Crown) / Transfers", "text": "Prevent a transfer (counts as one of two available to the Crown).", "cubes": -1},
+    {"phase": "Director of Trade (Crown) / Transfers", "text": "Transfer 1 writer/ship to a Presidency/sea zone of player's choice (counts as one of two available to the Crown). Players may not undo a previous transfer.", "cubes": -2},
+    {"phase": "Governor General (you)", "text": "Add money to a Crown office's treasury.", "cubes": 1},
+    {"phase": "Governor General (you)", "text": "Place a regiment into an Army associated with a Crown Presidency.", "cubes": 1},
+    {"phase": "Governor General (you)", "text": "Place a Company ship into a sea zone associated with a Crown Presidency.", "cubes": 1},
+    {"phase": "Governor General (Crown) / Govern", "text": "Increase or decrease the required number of dice by 1.", "cubes": -1},
+    {"phase": "Governor General (Crown) / Govern", "text": "Choose a different result for a successful Govern action.", "cubes": -2},
+    {"phase": "Manager of Shipping (you)", "text": "Fit a Crown ship.", "cubes": 1},
+    {"phase": "Manager of Shipping (you)", "text": "Place a ship in a Crown Presidency or Crown Superintendent of China.", "cubes": 1},
+    {"phase": "Manager of Shipping (Crown) / Fitting Ships", "text": "Fit a specific ship. If the Crown fits one of your ships, you must always perform this favor if able, and prior to picking the sea zone.", "cubes": -1},
+    {"phase": "Manager of Shipping (Crown) / Buying Company Ships", "text": "Force the opposite of the climate's default (bull: Buys a Company ship; stag: Does not buy a Company ship; lion: Buys as many Company ships as you wish; bear: Does not buy a Company ship; peacock: Buys a Company ship).", "cubes_by_climate": {"bull": -1, "stag": -2, "lion": -3, "bear": -1, "peacock": -2}},
+    {"phase": "Manager of Shipping (Crown) / Buying Company Ships", "text": "The Crown buys another Company ship.", "cubes_by_climate": {"bull": -1, "stag": -1, "lion": null, "bear": -2, "peacock": -2}},
+    {"phase": "Manager of Shipping (Crown) / Leasing Extra Ships", "text": "The Crown must leave £2 unspent.", "cubes": -1},
+    {"phase": "Manager of Shipping (Crown) / Placing Ships", "text": "The Crown fits one ship into sea zone (or China) of your choice.", "cubes": -1}
+  ],
+  "sign_convention": "Cube numbers as printed: +N = player gains N Crown promise cubes (player does something for the Crown); -N = player spends N cubes (asks something of the Crown). Inferred from wording ('Give' = +, 'Take'/'Consent' = -); the numbers themselves are exact.",
+  "source_notes": "Table 'hiring_share_trade' notes field contains an awkward sentence; the authoritative cell groupings are in the favors list: Take a share: bull -6 | stag+lion -4 | bear+peacock -3; Give a share: bull +2 | stag+lion -3 | bear+peacock -4 (checked on zoomed crops).",
+  "uncertain": [
+    "Mapping of the AI card's three vertical arrow slots (top/middle/bottom for the 1st and 2nd arrows) to specific Presidencies is not stated in any text dump; arrow slots recorded as printed positions only.",
+    "Meaning of the black pointing hand on AI cards (upper position on cards 1-5, lower position on cards 6-10) is not stated; likely the clockwise/counterclockwise direction indicator for Director of Trade/Governor General selection but this is unconfirmed.",
+    "Identity of the 8 region icons on each AI card's bottom strip (tortoise, lion mask, fish, turban, crossed shields/spears, crossed sabres, hookah, tiger) as named map regions is not determinable from the text dumps; icon names are descriptive only.",
+    "Family action icons: anchor = Purchase Shipyard, top hat = Purchase Luxury, gear = Purchase Workshop were inferred from matching coloured opportunity markers on the punchboard and the enterprise types; fort-with-musket = Enlist Officer is by elimination (the handbook does not caption it).",
+    "Transfer Priority List peacock items 2 and 3 are identical as printed; kept as printed, may be a print duplicate.",
+    "Handbook gives no explicit rule for initial climate before any AI card is flipped.",
+    "Cube sign convention (+ = player gains cubes, - = player spends cubes) is inferred; numeric values are as printed.",
+    "Handbook p8 'Placing Ships' text and p3 first-column wording were read from images only (the text dump of p8 was truncated), minor wording differences possible."
+  ]
+}

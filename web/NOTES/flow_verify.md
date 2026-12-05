@@ -1,0 +1,57 @@
+# flow_verify: the click audit again, after flow_pace / cinema_flow / flow_friction / flow_drag (task verify:flow)
+
+Method = NOTES/flow_audit.md, unchanged: 1710 Early Company, you (Hastings) + 3 Sonnet agents, Haiku windows, Normal talk, Standard, default settings (Pace Flow, Replay Auto), REAL models through the proxy on :5173, 1440x900, probe `scripts/flow_audit_probe.js` with the autopilot (`scripts/flow_verify_helpers.js`, new). Differences that matter: the autopilot now has NO gate selectors (`__gate` is null; anything the table still asks for would show up as a click), and it waits 1.6 s before touching a one-option step (the table must take it itself). Two games, 3 + 4 turns (the lazy player lets the Company fail early); turn 1 of game 1 is contaminated (see below), turns 2-4 are clean. Server meter: about 477 calls (about 145 Sonnet decisions, 330 Haiku window polls), 0 failed, about $4.2; every agent far below 150 calls.
+
+## Before / after (per round = one game turn, Family to Parliament)
+
+| metric | before Step (shipped default) | before Auto | now (Flow, Replay Auto) |
+|---|---|---|---|
+| gate clicks per round (Pace Confirm + cinema Next / Done / Continue / Skip) | **77, 82** (80) | 41, 57 (49) | **0** in turns 2, 3 and 4 (turn 1: my autopilot of the OLD probe still pressed 25 optional Next / Continue / Done buttons because I had not yet nulled `__gate`; nothing waited for them) |
+| Pace Confirm | 28.5 | 0 | 0 (no stop is ever shown; Step still available in the Playback popover) |
+| blocking cinema replays that needed a button | 14.5 per round x 3.4 beats | 13.5 | 0 buttons; 2 to 3 auto-advancing replays per round (London attrition ~22 s, Revenue + Events in India + Parliament cards 46 to 92 s) |
+| Operation results (allocation, trade, fill, deploy, assign) | each its own replay + Done | same | no replay at all: the board stays live, toast + short overlay |
+| forced / "nothing to do" steps that wanted a click | 2 ("Enlist" again, "Continue", "Don't retire") | 2 | **0** forced clicks (`__forced` stayed empty; `parl_window_return`, `parl_tax_return` were taken by the table within 0.1 to 0.5 s); 1 optional no-op prompt remains: `ops_director_transfer` "No transfers" |
+| select-then-confirm half steps | 1 | 0.5 | 0 for vote / dividends / royal protection / Chairman / hire pick; the retire prize keeps its confirm (as a Retire / Cancel toast, by design); family action then target and army / ship choices remain two clicks, or one drag |
+| real decision clicks per round | about 5 (lazy player) | about 5 | 9 to 14 (turn 2: 14, turn 3: 9). The lazy player now takes every sensible choice (hiring picks, envoy, deploy + pieces, royal protection) instead of stopping; the decisions themselves are unchanged |
+| agent model calls spent on mechanical moves | about 8 per round | | not changed (see remaining) |
+
+Time between my decisions (wall clock, non-human time per round; the old runs used a 120 ms autopilot, so the old numbers are a FLOOR with the cinema skipped unseen):
+
+| | before Step | before Auto | now turn 2 | now turn 3 |
+|---|---|---|---|---|
+| non-human time per round | about 154 s (+ about 95 s of gates at 1.2 s per press) | about 145 s (+ about 60 s) | about 270 s (includes about 40 s of my own Wait + chat test) | **186 s** |
+| of it: agent thinking | 74% | 95% (with animation) | 203 s | 70 s |
+| of it: cinema | 14% (46 s of unseen skipping) | 5% | 69 s | **115 s (62%)** |
+| stretches between two decisions | 10, about 30 s each, 17 gates in each | 12, about 24 s, 9 gates | 7 (39, 19, 108*, 57, 32, 8, 8 s) | 5 (30, 13, 28, 102, 13 s) |
+
+So the presses are gone and the pace is a person's, but the waiting is not shorter: it is spent watching instead of clicking. The one big stretch is the Revenue + Events in India (+ Parliament event cards) replay: 92 s in turn 3 (four events x 16 to 24 s plus the ledger), 47 s in turn 2. With Replay Off no replay played at all (not timed as a whole turn); Esc skips a replay; Brief is meant to shorten it (not timed). This is the largest remaining tedium (see Remaining).
+The dock tab no longer flips late: decision buttons were in the DOM 0 to 1 ms after a human decision appeared (14 samples).
+
+## What I tested (real browser, real agents unless noted)
+* **Wait / Resume**: W froze the table (no action for 14 s while Walsh had decided: "Walsh (agent) is about to declare the regions to trade... It has decided; the move waits for you."), I wrote "@Walsh ..." in the chat while frozen and the real Sonnet reply came within the 24 s; nothing moved. Resume by button: Walsh's held move applied at once and play went on. Space toggles it both ways (not while a button / field / the cinema owns it). W and Space tried at my own decision: harmless. (1440_wait_frozen.jpg, 1500_dark_wait_frozen_topbar.jpg)
+* **Concern note (auto-opened window)**: 6 notes in 3 turns of game 1, all about me: `office` x4 ("Parliament is deciding and you are Prime Minister"), `asks_you` x2 ("This decision names you": assign the armies). Each ran exactly 8.0 s and closed by itself, none needed a click. I could not provoke an offer / whisper note: asking Larkins for an offer in chat got public talk only. Typing-extends was not re-tested live (flow_pace did it with input events; its unit test passes).
+* **Undo toast**: every board commit showed "<what> Undo Z x" under the ticker for 6 s; Z took back a writer enlist ("Undone: Hastings enlists a writer in Bengal and Madras") and the table returned to `family_action` (history 112 -> 111). The retire-to-prize confirm is a "Retire onto Prize 1? ... Retire / Cancel" toast (1500_retire_confirm_in_toast.jpg). Hiring pick, Chairman payout, ship fit, writer pair: one click each.
+* **Auto-skipped forced steps**: no lone-option decision survived 1.6 s in turns 3 and 4 of game 1 (`__forced` empty; game 2 was not checked for it); `parl_window_return` / `parl_tax_return` went human -> agent in 0.1 to 0.5 s.
+* **Cinema**: Auto plays itself (London attrition 22 s; event card with ring; Revenue ledger); H / W hold the replay ("Resume"), Space advances one beat while held, the bar's "Click" switches to Click-through (stayed on step 1/5 for 6 s), Esc ended the whole replay, Menu > Replay > Off: no replay at all for the rest of the turn, Parliament and into London (30 s of play without a cinema element). Global Wait did NOT hold a replay (see Fixed).
+* **Drag**: real mouse drag of the Balance coin onto the Manager of Shipping (carried the whole Balance, see Remaining); synthetic pointer events (pointerType touch): family piece onto Bengal then Madras writers box (first drop leaves the "1st" marker, second completes the pair: "Hastings enlists a writer in Bengal and Madras", Z undid it); the ship "Obra Dinn" onto the West Indian Sea ("Hastings fits Obra Dinn into the West Indian Sea"). Click hotspots still work (Chairman +£1 per treasury, vote, dividends) and tapping works at 390 px.
+* **HUD overlap audit** (`scripts/ux_audit.js`, `ux_audit_states.js`; light + dark): states decision / mat / chat / menu / playback at 1440x900, 1500x900, 1280x720 and 390x844: all `ok=true`, no problem lines (notes only: an open popover covers part of the centre band, dropdown over a cluster, as before). Dynamic states: Wait frozen with a held agent at 1500, 1280 and 390 (light + dark): ok; cinema bar at 1500 / 1280 / 390: ok (scroll width 390, no sideways scroll); event card at 390: modal, ok; Undo toast: ok after the audit fix below. Screenshots: `NOTES/flow_verify/`.
+
+## Fixed (small edits, files re-read first)
+* `src/components/table/cinema/Cinema.tsx`: the global Wait now also holds a playing replay (`useWaitHold`: `paceUi.waiting` -> `holdCinema`). Before, the Wait button did nothing during a replay while W held only the cinema (the two stores disagreed). Verified: click Wait during the Revenue replay -> "Resume" shown, nothing advanced; click again -> "Hold". (`cinema_flow.md` gap closed.)
+* `src/agents/pace.ts` (PHRASE) + `src/agents/pace_concern.ts`: the note and the frozen line read "Benyon (agent) is about to you cannot pay the window tax of £1; choose what is returned to the supply" because `parl_window_return` / `parl_tax_return` (and 10 other Parliament kinds) had no phrase and fell back to the engine sentence. 12 phrases added. The Parliament `office` note had one key per decision kind, so a Prime Minister got 3 eight-second notes in one Parliament; one per Parliament now.
+* `src/components/PaceBar.tsx` + `src/styles/pace.css`: on a phone the button read "Waiting — Re…"; the "Waiting — " part hides at <= 760 px, the button says "Resume" (test `pace_flow` adjusted to read the text, not the markup).
+* `src/styles/table_hud.css` (append): native range sliders in the dock (Dividends, Allocate, Amount to spend) were 16 px tall, flagged by the audit as a target under 32 px; 32 px row now.
+* `scripts/ux_audit.js`: the carried drag ghost (`.dg-ghost`) is not an "untagged HUD cluster", and the Undo toast (which sits in the ticker's slot) counts as the ticker in the cluster budget (both were reported as "outside the budget" during a drag / right after a commit).
+* New `scripts/flow_verify_helpers.js` (autopilot with no gate presses, `__chair`, `__dragTest`, dynamic-state audit, note recorder).
+
+## Remaining issues (not fixed)
+1. **The Revenue + Events in India replay is long**: 47 to 92 s per round at Full (4 events x 16 to 24 s) and 62% of the non-human time in turn 3. Nothing to click, but it is the one stretch that still does not feel like a table. Suggestion: events after the first play at Brief cadence, or cap the card read time, or default Detail to Brief; Esc / Replay Off already skip it.
+2. **Drag of the whole Balance ignores a click plan in progress**: after placing 4 of £5 by clicks (dock said "£1 to allocate"), a slow press-and-drag carried "£5" and paid £5 to the Manager of Shipping, dropping the plan (Undo restores). `coinPlan` reads `company.balance`, the plan lives in the view's state. Either read the plan or hide the Balance coin once a plan has coins.
+3. **The family mat still rises over the lower half of the board at each Family decision** (with the same buttons in the dock) and the camera sits on the Standing track, so the Presidency writers boxes are hidden until you start a drag. Not a gate, but the audit's "two places to click" remains.
+4. Optional no-op prompts are still asked: `ops_director_transfer` "No transfers" each Operation (a timer default or auto "done" is not done), `pres_deploy` "Finish".
+5. Mechanical agent moves (`done`, `skip`, `pres_pick`, `parl_continue`) still cost a model call; the decision and the table-talk poll are still serial (up to the 6 s cap).
+6. Notes are 8 s holds: 6 in 3 turns = 48 s; with the Parliament fix about 4. `asks_you` for "assign the armies" opened twice 11 s apart (two decisions).
+7. Dock auto-folds while an agent moves (so while frozen the log is behind the handle); phone sheet at half height can cover the Balance pawn (drag note).
+8. `__cinema.playMode()` called with no argument writes "undefined" to `jc2e.cinema.play.v1` and leaves `play` undefined (dev API only; I did it by accident and reset it). A guard in `setCinemaPlay` would be cheap.
+9. Suite: 3394 / 3395; the one failure is `agents_runtime.test.ts` (Sonnet thinking effort expectation), not related.
+10. Not exercised: touch drag with a real finger (pointerType touch was synthesised), a note from an offer / whisper, Step mode, Click-through at 390.

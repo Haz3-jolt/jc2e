@@ -1,0 +1,121 @@
+/* The player-mat dock: family chips along the bottom edge, the raised mat (real printed family board / firm charter + tableau of pieces), hover card.
+   Tokens for the chrome; the mat itself is paper in both colour schemes (printed art), so its inks are fixed. */
+
+/* ── chips (the strip, Z2) ── */
+.matchips { display: flex; align-items: flex-end; gap: 6px; align-self: flex-end; min-width: 0; max-width: 100%; flex: 0 1 auto; overflow-x: auto; overflow-y: visible; scrollbar-width: none; padding: 6px 4px 0; }
+.matchips::-webkit-scrollbar { display: none; }
+.matchip { position: relative; flex: none; display: inline-flex; align-items: center; gap: 7px; height: 40px; padding: 0 10px 0 6px; margin-bottom: 0; border: 1px solid var(--line-2); border-bottom: 0; border-radius: 8px 8px 0 0; background: var(--paper-2); color: var(--ink); cursor: pointer; transition: background .18s, transform .22s cubic-bezier(.3, .7, .2, 1), border-color .18s, box-shadow .18s; }
+.matchip::after { content: ""; position: absolute; left: 6px; right: 6px; bottom: 0; height: 3px; background: var(--pc); opacity: .5; transition: opacity .18s, height .18s; }
+.matchip.me::after { opacity: 1; height: 4px; }
+.matchip:hover, .matchip.up { background: var(--paper); border-color: var(--pc); transform: translateY(-3px); box-shadow: 0 -5px 12px -8px rgba(0, 0, 0, .55); }
+.matchip.up::after, .matchip:hover::after { opacity: 1; }
+.matchip.pinned { box-shadow: inset 0 3px 0 var(--pc), 0 -5px 12px -8px rgba(0, 0, 0, .55); }
+.matchip:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; }
+.matchip .pc { flex: none; }
+.matchip-n { font: 700 var(--fs-md) / 1 var(--serif); letter-spacing: .01em; white-space: nowrap; }
+.matchip-c { display: inline-flex; align-items: center; gap: 3px; font: 600 var(--fs) / 1 var(--serif); font-variant-numeric: lining-nums tabular-nums; color: var(--muted); white-space: nowrap; }
+.matchip-c img { display: block; }
+.matchip .ag-dot { flex: none; }
+.matchip.call { animation: mat-call 1.3s ease-in-out infinite; }
+@keyframes mat-call { 0%, 100% { box-shadow: 0 0 0 0 rgba(178, 42, 30, .6); } 50% { box-shadow: 0 0 0 7px rgba(178, 42, 30, 0); } }
+.matchip-act { position: absolute; top: 4px; right: 4px; width: 8px; height: 8px; border-radius: 50%; background: var(--brass); animation: mat-beat 1.6s ease-in-out infinite; }
+@keyframes mat-beat { 0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--brass) 60%, transparent); } 50% { box-shadow: 0 0 0 6px transparent; } }
+/* narrow screens: chips only (piece + purse), the name is the chip's label */
+.mini.compact .matchips { padding-top: 0; flex: 1 1 auto; }
+.mini.compact .matchip { height: 40px; padding: 0 8px 0 5px; gap: 5px; }
+.mini.compact .matchip-n { display: none; }
+.mini .matchips { flex: 0 1 auto; }
+
+/* ── the raised mat ── */
+.matpanel { position: fixed; z-index: var(--z-popover, 60); display: flex; flex-direction: column; max-width: calc(100vw - 12px); background: var(--paper); border: 1px solid var(--line-2); border-radius: 8px 8px 0 0; box-shadow: 0 -10px 36px -10px rgba(0, 0, 0, .65), 0 2px 6px rgba(0, 0, 0, .3); overflow: hidden; opacity: 0; transform: translateY(36px); pointer-events: none; transition: transform .3s cubic-bezier(.3, .7, .2, 1), opacity .22s ease; }
+.matpanel.open { opacity: 1; transform: none; pointer-events: auto; }
+.matpanel.pinned.open[style*="translate"] { transition: opacity .22s ease; }
+.matpanel.narrow { z-index: var(--z-popover, 60); border-radius: 8px; }
+.matpanel.hot { border-color: #b22a1e; box-shadow: 0 -10px 36px -10px rgba(0, 0, 0, .65), 0 0 0 2px color-mix(in srgb, #b22a1e 55%, transparent); }
+.matpanel-h { flex: none; display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 8px 0 10px; border-top: 3px solid var(--pc); border-bottom: 1px solid var(--line-2); background: var(--paper-2); touch-action: none; }
+.matpanel-h.grab { cursor: grab; }
+.matpanel-h.grab:active { cursor: grabbing; }
+.matpanel-t { margin: 0; font: 700 var(--fs-lg) / 1 var(--serif); letter-spacing: .01em; white-space: nowrap; }
+.matpanel-who { font-weight: 500; color: var(--muted); }
+.matpanel-tag { padding: 2px 8px; border: 1px solid var(--line-2); border-radius: 999px; font: 600 var(--fs-xs) / 1.3 var(--serif); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.matpanel-tag.act { border-color: var(--brass); color: var(--brass); }
+.matpanel-hint { font: 600 var(--fs) / 1.2 var(--serif); color: var(--accent); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.matpanel-b { flex: none; min-height: 28px; padding: 3px 11px; border: 1px solid var(--line-2); border-radius: var(--radius); background: var(--paper); color: var(--ink); font: 600 var(--fs-sm) var(--serif); cursor: pointer; transition: border-color .15s, background .15s; }
+.matpanel-b:hover { border-color: var(--accent); color: var(--accent); }
+.matpanel-b.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.matpanel-b:focus-visible, .mat-faces button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.mat-faces { display: inline-flex; border: 1px solid var(--line-2); border-radius: var(--radius); overflow: hidden; }
+.mat-faces button { min-height: 26px; padding: 2px 10px; border: 0; background: var(--paper); color: var(--ink); font: 600 var(--fs-sm) var(--serif); cursor: pointer; }
+.mat-faces button + button { border-left: 1px solid var(--line-2); }
+.mat-faces button.on { background: var(--ink); color: var(--paper); }
+.matpanel-body { flex: 1 1 auto; min-height: 0; overflow: auto; background: #cfc3a1; animation: mat-swap .24s ease both; }
+.matpanel.narrow .matpanel-body { overscroll-behavior: contain; }
+@keyframes mat-swap { from { opacity: 0; } to { opacity: 1; } }
+@media (max-width: 900px) { .matpanel-t { font-size: var(--fs-md); min-width: 0; overflow: hidden; text-overflow: ellipsis; } .matpanel-hint, .matpanel-tag:not(.act), .matpanel-who { display: none; } .matpanel-h { gap: 6px; padding: 0 6px; } .matpanel.narrow .matpanel-h { flex-wrap: wrap; padding: 4px 6px; } }
+
+/* ── the mat canvas: canvas px, scaled as a whole ── */
+.mat-scale { position: relative; flex: none; overflow: hidden; }
+.mat-canvas { position: absolute; left: 0; top: 0; transform-origin: 0 0; --pc-edge: rgba(36, 27, 18, .62); --pc-ink: #241b12; --pc-wash: rgba(255, 250, 235, .55); --pc-shadow: rgba(45, 28, 6, .22); color: #2a2118; -webkit-user-select: none; user-select: none; }
+.mat-canvas .art { max-width: none; }
+.mat-tableau { position: absolute; background: #e4d8ba; box-shadow: inset -2px 0 0 rgba(60, 40, 10, .25); }
+.mat-rail { position: absolute; left: 0; top: 0; bottom: 0; width: 140px; background: #d7c9a3; border-right: 2px solid rgba(60, 40, 10, .22); }
+.mat-face { position: absolute; overflow: hidden; background: #efe3c4; }
+.mat-face-in { height: 100%; overflow: hidden; }
+.mat-face img { display: block; max-width: none; pointer-events: none; }
+.mat-face.crown img { max-width: 100%; }
+.mat-it { position: absolute; transform: translate(-50%, -50%); line-height: 0; pointer-events: none; animation: mat-pop .38s cubic-bezier(.2, .8, .2, 1) both; transition: left .5s cubic-bezier(.3, .7, .2, 1), top .5s cubic-bezier(.3, .7, .2, 1), opacity .3s; }
+.mat-it.mat-card, .mat-it.mat-token, .mat-it.mat-family, .mat-it.mat-coin, .mat-it.mat-vp, .mat-it.mat-cube, .mat-it.mat-bead { pointer-events: auto; }
+.mat-it.mat-slot, .mat-it.mat-ink, .mat-it.mat-plaque { animation-name: mat-fade; }
+.mat-it.dim { opacity: .42; }
+.mat-it .cthumb { display: block; box-shadow: 0 2px 5px rgba(45, 28, 6, .35); border-radius: 4px; transition: transform .16s cubic-bezier(.3, .7, .2, 1), box-shadow .16s; }
+.mat-it .cthumb:hover, .mat-it .cthumb:focus-visible { transform: translateY(-6px) scale(1.05); box-shadow: 0 10px 14px -4px rgba(45, 28, 6, .5); }
+.mat-it .cthumb:focus-visible { outline: 3px solid #b22a1e; outline-offset: 2px; }
+.mat-coin { filter: drop-shadow(0 2px 2px rgba(45, 28, 6, .45)); }
+.mat-ink { z-index: 30; }
+.mat-ink-t { display: block; font-family: var(--serif); font-weight: 700; line-height: 1.1; letter-spacing: .02em; color: #2a2118; white-space: nowrap; text-shadow: 0 0 5px #e9dfc4, 0 0 2px #e9dfc4; }
+.mat-it.al-left { transform: translate(0, -50%); }
+.mat-it.al-right { transform: translate(-100%, -50%); }
+.mat-slot-box { display: block; position: relative; box-sizing: border-box; border: 2.5px dashed rgba(60, 40, 10, .26); border-radius: 8px; }
+.mat-slot-box.round { border-radius: 50%; }
+.mat-slot-box i.r { left: auto; right: 10px; top: auto; bottom: 8px; }
+.mat-slot-box i { position: absolute; left: 9px; top: 6px; font-family: var(--serif); font-style: italic; font-weight: 600; letter-spacing: .04em; line-height: 1; color: rgba(60, 40, 10, .5); }
+.mat-plaque-t { display: flex; align-items: center; justify-content: center; box-sizing: border-box; font: 700 15px / 1 var(--serif); color: #2a2118; background: #efe3c3; border: 2px solid #2a2118; border-radius: 3px; letter-spacing: .02em; }
+@keyframes mat-pop { from { opacity: 0; transform: translate(-50%, -50%) scale(.8); } to { opacity: 1; transform: translate(-50%, -50%) scale(1); } }
+@keyframes mat-fade { from { opacity: 0; } to { opacity: 1; } }
+
+/* ── hotspots on the mat ── */
+.mat-hot-at { position: absolute; z-index: 90; pointer-events: none; }
+.mat-hot { position: absolute; inset: 0; display: block; box-sizing: border-box; padding: 0; margin: 0; border-style: solid; border-color: #b22a1e; border-radius: 8px; background: rgba(178, 42, 30, .16); color: #3a0f0a; cursor: pointer; pointer-events: auto; font: inherit; animation: mat-hot-pulse 1.6s ease-in-out infinite; transition: background .15s; }
+.mat-hot:hover, .mat-hot:focus-visible { background: rgba(178, 42, 30, .34); outline: none; box-shadow: 0 0 0 5px #fff8; }
+.mat-hot-label { position: absolute; z-index: 2; box-sizing: border-box; padding: .22em .6em; border-radius: .3em; background: #3a0f0a; color: #fff; font: 600 15px / 1.2 var(--sans); white-space: nowrap; pointer-events: auto; cursor: pointer; }  /* QA: the label belongs to its button, so clicking the words answers like the ring */
+.mat-hot-label.at-right { left: calc(100% + .45em); top: 50%; transform: translateY(-50%); }
+.mat-hot-label.at-above, .mat-hot-label.at-below { white-space: normal; width: max-content; max-width: var(--lw, 150px); text-align: center; line-height: 1.15; }
+.mat-hot-label.at-above { left: 50%; bottom: calc(100% + .35em); transform: translateX(-50%); }
+.mat-hot-label.at-below { left: 50%; top: calc(100% + .35em); transform: translateX(-50%); }
+@keyframes mat-hot-pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(178, 42, 30, .5); } 50% { box-shadow: 0 0 0 14px rgba(178, 42, 30, 0); } }
+
+/* ── hover card ── */
+.mat-peek { position: fixed; z-index: calc(var(--z-popover, 60) + 5); pointer-events: none; display: flex; flex-direction: column; align-items: center; gap: 6px; animation: mat-fade .14s ease both; }
+.mat-peek .cthumb { box-shadow: 0 10px 30px -6px rgba(0, 0, 0, .7); border-radius: 8px; }
+.mat-peek-note { max-width: 100%; padding: 4px 10px; background: var(--paper); color: var(--ink); border: 1px solid var(--line-2); border-radius: var(--radius); font: 600 var(--fs-sm) / 1.3 var(--serif); text-align: center; }
+
+@media (prefers-reduced-motion: reduce) {
+  .matpanel, .matchip, .mat-it, .mat-it .cthumb, .matpanel-body, .mat-peek { transition: none; animation: none; }
+  .matpanel { transform: none; }
+  .mat-hot, .matchip.call { animation: mat-call 1.3s ease-in-out infinite; }
+@keyframes mat-call { 0%, 100% { box-shadow: 0 0 0 0 rgba(178, 42, 30, .6); } 50% { box-shadow: 0 0 0 7px rgba(178, 42, 30, 0); } }
+.matchip-act { animation: none; }
+}
+/* the pin (owner, round 12): a drawn brass pin, no box; pinned = filled and pressed in */
+.matpanel-pin { flex: none; display: inline-grid; place-items: center; width: 38px; height: 38px; padding: 0; border: 0; border-radius: 0; background: none; color: var(--brass, #d9b25f); cursor: pointer; transition: transform 160ms, color 160ms; }
+.matpanel-pin svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; transform: rotate(35deg); transition: transform 160ms; }
+.matpanel-pin:hover svg { transform: rotate(20deg); }
+.matpanel-pin.on svg { fill: currentColor; transform: rotate(0deg) translateY(2px); }
+.matpanel-pin:active { transform: scale(.94); }
+.matpanel-pin:focus-visible { outline: 2px solid var(--brass, #d9b25f); outline-offset: 2px; }
+/* Round 13: spots on the mat a decision lets you pick are lit in gold like the board's; their words show on hover only, on a parchment slip */
+.mat-hot { border-color: rgb(255 226 150 / .95) !important; border-radius: 2px; background: transparent; animation: t-glow 2.4s ease-in-out infinite; }
+.mat-hot:hover, .mat-hot:focus-visible { background: rgb(255 230 160 / .14); box-shadow: 0 0 22px 7px rgb(255 205 110 / .8); animation: none; }
+.mat-hot .mat-hot-label { display: none; background: #efe2c3; color: #2b1d12; border-radius: 0; font-weight: 400; }
+.mat-hot:hover .mat-hot-label, .mat-hot:focus-visible .mat-hot-label { display: block; }
+.matpanel.hot { border-color: var(--brass, #c9a45c); box-shadow: 0 -10px 36px -10px rgba(0, 0, 0, .65), 0 0 0 2px color-mix(in srgb, var(--brass, #c9a45c) 55%, transparent); }

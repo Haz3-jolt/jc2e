@@ -1,0 +1,33 @@
+/* Offices on the table: cards lie in their printed boxes under the ribbon; pieces stand on them. No chrome of its own, only what a card on a table does. */
+.of-card { overflow: hidden; border-radius: 7px; box-shadow: 0 1px 2px rgba(40, 24, 10, .55), 0 3px 6px rgba(40, 24, 10, .25); background: #e9dcc0; line-height: 0; }
+.of-card img.art, .of-tile img.art { display: block; filter: none; max-width: none; }
+.of-back { border-radius: 6px; }
+.of-tile { line-height: 0; }
+.of-tile img.art { filter: drop-shadow(0 1px 1.5px rgba(40, 24, 10, .5)); }
+.of-coin img.art { filter: drop-shadow(0 1px 1px rgba(40, 24, 10, .55)); }
+/* the office whose Company Operation is running: a soft brass outline around its box, nothing animated */
+.of-acting { border: 2.5px solid #c9962b; border-radius: 10px; box-shadow: 0 0 0 3px rgba(201, 150, 43, .25), 0 0 14px rgba(201, 150, 43, .55); pointer-events: none; }
+
+/* every office card is a button that opens the card viewer (holder, fatigue, treasury) */
+.of-hit { display: block; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; background: none; line-height: 0; cursor: pointer; font: inherit; color: inherit; }
+.of-hit:hover img.art { filter: brightness(1.07) saturate(1.08); }
+.of-hit:focus-visible { outline: 3px solid #b22a1e; outline-offset: -3px; }
+/* a vacant office: its real card lies face-up on its own printed box, washed out so the printed box shows through (nobody stands on it) */
+.of-card.of-vacant { background: transparent; box-shadow: 0 0 0 1px rgba(40, 24, 10, .4); }
+.of-vacant img.art { filter: grayscale(.8) contrast(.92) brightness(1.04); opacity: .78; }
+.of-tile.of-vacant img.art { filter: grayscale(.8) contrast(.92) brightness(1.04) drop-shadow(0 1px 1.5px rgba(40, 24, 10, .3)); opacity: .8; }
+.of-vacant .of-hit:hover img.art { filter: grayscale(.4) contrast(.9) brightness(1.08); opacity: .85; }
+.of-hiring { border-color: #b22a1e; box-shadow: 0 0 0 3px rgba(178, 42, 30, .22), 0 0 14px rgba(178, 42, 30, .5); animation: of-hiring 1.8s ease-in-out infinite; }
+@keyframes of-hiring { 0%, 100% { opacity: 1; } 50% { opacity: .55; } }
+@media (prefers-reduced-motion: reduce) { .of-hiring { animation: none; } }
+
+/* the holder of an office: its family's colour rings the header strip (and underlines it), so the piece standing on the card is unmistakable at fit zoom */
+.of-ringed { --of-ring: #888; }
+.of-card.of-ringed { box-shadow: 0 0 0 3.5px var(--of-ring), 0 0 0 4.7px rgba(40, 24, 10, .7), 0 2px 5px rgba(40, 24, 10, .4); }
+.of-card.of-ringed::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 5px; background: var(--of-ring); border-top: 1px solid rgba(40, 24, 10, .7); box-sizing: border-box; pointer-events: none; }
+.of-tile.of-ringed { border-radius: 8px; box-shadow: 0 0 0 3.5px var(--of-ring), 0 0 0 4.7px rgba(40, 24, 10, .7); }
+.of-tile.of-ringed::after { content: ''; position: absolute; left: 3px; right: 3px; bottom: -1px; height: 5px; border-radius: 3px; background: var(--of-ring); border: 1px solid rgba(40, 24, 10, .7); box-sizing: border-box; pointer-events: none; }
+/* the printed £N under a treasury: Ink, serif, on the parchment (a halo of parchment keeps it legible over the washed printed coins); hover says the treasury */
+.t-ink.of-num { pointer-events: auto; font-variant-numeric: lining-nums tabular-nums; letter-spacing: .01em; text-shadow: 0 0 5px #f4ecd9, 0 0 5px #f4ecd9, 0 0 2px #f4ecd9; }
+/* an empty treasury: a dashed box where the coins would stand */
+.t-box.of-empty { box-sizing: border-box; border: 2px dashed rgba(58, 42, 28, .5); border-radius: 8px; background: rgba(244, 236, 217, .35); pointer-events: none; }

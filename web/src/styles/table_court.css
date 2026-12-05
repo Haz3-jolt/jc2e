@@ -1,0 +1,25 @@
+/* Court layer: cards and piles lying on the printed board. Cards are physical (they keep their art in both themes). */
+.cc-card { display: block; padding: 0; margin: 0; border: 0; background: none; cursor: zoom-in; line-height: 0; border-radius: 6px; filter: drop-shadow(0 2px 3px rgba(40, 25, 10, .45)); }
+.cc-card:focus-visible, .cc-pile:focus-visible { outline: 3px solid #b22a1e; outline-offset: 2px; }
+.cc-card .art, .cc-pile .art { display: block; }
+.cc-vacant { cursor: zoom-in; }
+.cc-pile-at { line-height: 0; }
+.cc-pile { position: relative; display: block; padding: 0; margin: 0; border: 0; background: none; cursor: default; filter: drop-shadow(0 1px 2px rgba(40, 25, 10, .5)); }
+.cc-pile:not(:disabled) { cursor: zoom-in; }
+.cc-pile-layer, .cc-pile-top { position: absolute; left: 0; top: 0; display: block; line-height: 0; }
+.cc-immature { outline: 2px dashed #3a2a1c; outline-offset: 1px; border-radius: 50%; }
+.cc-title { font-style: italic; font-weight: 500; opacity: .8; }
+.cc-count { font-variant-numeric: tabular-nums; }
+.cc-target { z-index: 20; }
+
+.cc-pile-empty { display: block; box-sizing: border-box; border: 2px dashed rgba(58, 42, 28, .35); border-radius: 5px; }
+.t-box.cc-prison { box-sizing: border-box; border: 2px solid rgba(90, 62, 40, .55); border-radius: 8px; pointer-events: none; }
+
+/* the Company share victory point token lies over the printed -1 / 1 ovals, turned a quarter (its long side across them) */
+.cc-share-vp { line-height: 0; }
+.cc-share-vp-turn { display: block; transform: rotate(-90deg); filter: drop-shadow(0 1.5px 1.5px rgba(40, 25, 10, .5)); line-height: 0; }
+.cc-share-vp-turn .art { display: block; }
+.cc-share-vp-hit { line-height: 0; }
+.cc-share-vp-area { display: block; width: 58px; height: 30px; }
+.t-ink.cc-share-txt { pointer-events: auto; }
+.cc-share-failed { color: #8a1c14; }

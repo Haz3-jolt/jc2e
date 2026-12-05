@@ -1,0 +1,157 @@
+/* Spectating the other seats on the table (components/table/SpectateDock.tsx, layers/SpectateLayer.tsx). Two parts:
+   - the controls on the table's viewport (family chips on the top edge, the ticker and the control row at the bottom-left): tokens only, light and dark;
+   - the marks on the printed board (rings, trails, travelling pieces, badges): the board is paper in both themes, so these use the family colour with a white halo. */
+
+/* ── the controls ── */
+.spec-dock { position: absolute; left: 0; top: 0; right: var(--pad-r, 0px); bottom: var(--pad-b, 0px); z-index: var(--z-hud, 40); pointer-events: none; }
+.spec-dock button { pointer-events: auto; }
+.spec-dock button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+/* the ticker (Z5): ONE transient line; it fades in its last second and a half (TICKER_MS = 6 s in SpectateDock.tsx) */
+.spec-tick { display: flex; flex-direction: column; align-items: flex-start; }
+.spec-item { max-width: 100%; animation: spec-in .28s ease-out both, spec-out 1.4s ease-in 4.6s forwards; }
+.spec-cap { display: block; padding: 5px 12px; background: var(--paper); border: 1px solid var(--line-2); border-radius: 6px; font: 600 13px var(--sans); color: var(--ink); box-shadow: 0 3px 10px -4px rgba(0, 0, 0, .55); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.spec-pill { display: flex; align-items: center; gap: 8px; width: auto; max-width: min(440px, 100%); padding: 5px 12px 5px 8px; text-align: left; background: var(--paper); color: var(--ink); border: 1px solid var(--line-2); border-left: 5px solid var(--fam, var(--line-2)); border-radius: 6px; cursor: pointer; font: inherit; box-shadow: 0 4px 12px -5px rgba(0, 0, 0, .6); pointer-events: auto; }
+.spec-pill:hover { background: var(--paper-2); }
+.spec-pill-piece { flex: none; line-height: 0; }
+.spec-pill-t { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.spec-pill-h { font: 600 14px/1.25 var(--serif); }
+.spec-pill-d { font: 400 12.5px/1.3 var(--sans); color: var(--muted); }
+@keyframes spec-in { from { opacity: 0; transform: translateX(-14px); } to { transform: none; } }
+@keyframes spec-out { to { opacity: 0; transform: translateY(6px); } }
+@media (max-width: 760px) {
+  .spec-pill { padding: 4px 10px 4px 7px; gap: 6px; }
+  .spec-pill-h { font-size: 13px; }
+  .spec-pill-d { font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .spec-pill-t { overflow: hidden; }
+}
+
+/* ── the Playback popover (opened from the top bar: SpectateDock.tsx PlaybackMenu) ── */
+.pbm { position: relative; display: inline-flex; }
+.pbm-btn { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 0 9px 0 10px; border: 1px solid var(--line-2); border-radius: 6px; background: var(--paper); color: var(--ink); font: 600 13px var(--sans); cursor: pointer; white-space: nowrap; }
+.pbm-btn:hover { background: var(--paper-2); border-color: var(--ink); }
+.pbm-btn.on { background: var(--paper-2); border-color: var(--ink); }
+.pbm-btn.warn { border-color: var(--warn); color: var(--warn); background: color-mix(in srgb, var(--warn) 10%, var(--paper)); }
+.pbm-ico { flex: none; display: block; }
+.pbm-car { font-size: 11px; color: var(--muted); }
+.pbm-pop { position: fixed; z-index: var(--z-popover, 60); width: min(300px, calc(100vw - 16px)); display: flex; flex-direction: column; gap: 12px; padding: 12px; background: var(--paper); color: var(--ink); border: 1px solid var(--line-2); border-radius: 8px; box-shadow: 0 14px 34px -10px rgba(0, 0, 0, .6), 0 2px 6px rgba(0, 0, 0, .25); }
+.pbm-grp { display: flex; flex-direction: column; gap: 6px; }
+.pbm-grp + .pbm-grp { padding-top: 10px; border-top: 1px solid var(--line); }
+.pbm-k { font: 600 var(--fs-sm) var(--serif); font-variant-caps: all-small-caps; letter-spacing: .14em; color: var(--muted); }
+.pbm-seg { display: flex; border: 1px solid var(--line-2); border-radius: 6px; overflow: hidden; }
+.pbm-seg button { flex: 1 1 0; min-height: 34px; padding: 0 6px; border: 0; background: var(--paper); color: var(--ink); font: 600 13px var(--sans); cursor: pointer; }
+.pbm-seg button + button { border-left: 1px solid var(--line-2); }
+.pbm-seg button:hover:not(.on) { background: var(--paper-2); }
+.pbm-seg button.on { background: var(--ink); color: var(--paper); }
+.pbm-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.pbm-act { flex: 1 1 0; min-height: 34px; padding: 0 10px; border: 1px solid var(--line-2); border-radius: 6px; background: var(--paper-2); color: var(--ink); font: 600 13px var(--sans); cursor: pointer; white-space: nowrap; }
+.pbm-act.wide { flex: 1 1 100%; }
+.pbm-act:hover:not(:disabled) { border-color: var(--ink); }
+.pbm-act.warn { border-color: var(--warn); color: var(--warn); }
+.pbm-act:disabled { opacity: .45; cursor: default; }
+.pbm-pop button:focus-visible, .pbm-btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+@media (pointer: coarse) { .pbm-seg button, .pbm-act { min-height: 44px; } .pbm-btn { min-height: 38px; } }
+@media (max-width: 760px) { .pbm-t { display: none; } .pbm-btn { padding: 0 8px; min-width: 38px; min-height: 38px; justify-content: center; } .pbm-car { display: none; } }
+
+/* ── the marks on the board (board points: the stage scales them) ── */
+.spec-root { position: absolute; left: 0; top: 0; width: 0; height: 0; z-index: 750; pointer-events: none; }
+.spec-mark { position: absolute; left: 0; top: 0; animation: spec-life 4.6s linear forwards; }
+@keyframes spec-life { 0%, 76% { opacity: 1; } 100% { opacity: 0; } }
+.spec-svg { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+.spec-ring { fill: color-mix(in srgb, var(--fam) 9%, transparent); stroke: var(--fam); stroke-width: var(--sw, 7); transform-box: fill-box; transform-origin: center; animation: spec-pop .6s cubic-bezier(.2, .9, .3, 1.25) both, spec-beat 1.3s ease-in-out .6s 2; animation-delay: calc(var(--i, 0) * 80ms), calc(var(--i, 0) * 80ms + .6s); }
+.spec-ring.halo { fill: none; stroke: #fffdf4; stroke-width: calc(var(--sw, 7) * 2.1); opacity: .9; }
+.spec-mark.holds .spec-ring { stroke-dasharray: 16 9; }
+.spec-trail { fill: none; stroke: var(--fam); stroke-width: var(--sw, 7); stroke-linecap: round; stroke-dasharray: 2 18; animation: spec-fade-in .4s ease-out both; }
+.spec-trail.halo { stroke: #fffdf4; stroke-width: calc(var(--sw, 7) * 2); opacity: .85; }
+.spec-was { fill: none; stroke: var(--fam); stroke-width: 4; stroke-dasharray: 9 9; opacity: .55; }
+@keyframes spec-pop { from { transform: scale(.55); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes spec-beat { 0%, 100% { transform: none; } 50% { transform: scale(1.07); } }
+@keyframes spec-fade-in { from { opacity: 0; } to { opacity: 1; } }
+
+/* the piece that travels from the old place to the new one */
+.spec-fly { position: absolute; line-height: 0; transform: translate(-50%, -50%); filter: drop-shadow(0 6px 5px rgba(0, 0, 0, .4)); animation: spec-fly 1s cubic-bezier(.3, .7, .2, 1) both, spec-flyout .5s ease-in 1.05s forwards; }
+@keyframes spec-fly { from { transform: translate(-50%, -50%) translate(var(--dx), var(--dy)); } to { transform: translate(-50%, -50%); } }
+@keyframes spec-flyout { to { opacity: 0; } }
+.spec-disc { display: block; width: 26px; height: 26px; border-radius: 50%; background: var(--fam); border: 4px solid #fffdf4; box-sizing: border-box; }
+
+/* what changed, printed in ink next to the new place */
+.spec-badge { padding: 0; color: #2a1d12; text-shadow: 0 0 6px #fffdf4, 0 0 3px #fffdf4, 0 0 3px #fffdf4; animation: spec-rise .5s ease-out both; }
+@keyframes spec-rise { from { opacity: 0; transform: translate(-50%, -30%); } to { opacity: 1; transform: translate(-50%, -50%); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .spec-ring, .spec-trail, .spec-badge, .spec-item { animation: none; }
+  .spec-fly { animation: spec-flyout .5s ease-in 1.05s forwards; transform: translate(-50%, -50%); }
+}
+
+/* ── Round 15, the notices (owner, round 14: "i want anno type side pop up"). Each move by another seat slides in from the right edge as a dark slip
+   flush with the edge, the family's round portrait in a brass ring over its left end, and leaves after a few seconds; up to three stack, newest on
+   top. Press one to look at the move again, or dismiss it. A sealed letter at the edge opens the last twelve. ── */
+.tshell .spec-tick.ntc { left: auto; right: 0; top: 12px; max-width: none; width: min(370px, calc(100% - 16px)); display: flex; flex-direction: column; align-items: flex-end; gap: 10px; pointer-events: none; }
+.tshell .spec-tick.ntc.under { opacity: 1; } /* they last seconds and sit at the edge: never faded under a hotspot */
+.tshell .spec-tick.ntc.under .ntc-pop, .tshell .spec-tick.ntc.under button { pointer-events: auto; }
+.ntc button { pointer-events: auto; }
+.ntc-tab { all: unset; position: relative; display: grid; place-items: center; width: 46px; height: 38px; cursor: pointer; background: linear-gradient(90deg, #2b1712, #1d0f0b); border-top: 1px solid color-mix(in oklab, var(--brass, #c9a45c) 55%, transparent); border-bottom: 1px solid color-mix(in oklab, var(--brass, #c9a45c) 55%, transparent); border-left: 1px solid color-mix(in oklab, var(--brass, #c9a45c) 55%, transparent); box-shadow: -6px 6px 14px -8px rgb(0 0 0 / .8); }
+.ntc-tab:hover, .ntc-tab[aria-expanded="true"] { border-color: var(--brass, #d9b165); }
+.ntc-tab:focus-visible { outline: 2px solid var(--brass, #d9b165); outline-offset: 2px; }
+.ntc-glyph { display: block; }
+.ntc-tab-n { position: absolute; right: 4px; top: 2px; font: 700 12px/1 var(--font-text, Georgia, serif); color: var(--brass, #e2bd6e); font-variant-numeric: lining-nums; text-shadow: 0 1px 2px #000; }
+.ntc-col { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; align-items: flex-end; gap: 14px; width: 100%; }
+.ntc-live > li { width: 100%; display: flex; justify-content: flex-end; animation: ntc-in 420ms cubic-bezier(.2, .8, .2, 1) both, ntc-out 380ms ease-in calc(var(--life, 6000ms) - 380ms) forwards; }
+@keyframes ntc-in { from { transform: translateX(105%); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes ntc-out { to { transform: translateX(105%); opacity: 0; } }
+.ntc-pop { position: relative; display: flex; align-items: stretch; width: fit-content; min-width: 250px; max-width: calc(100% - 30px); min-height: 64px; color: var(--text, #f0e7d3); background: linear-gradient(90deg, #301a13 0%, #24130d 60%, #1c0e0a 100%); border-top: 1px solid color-mix(in oklab, var(--brass, #c9a45c) 60%, transparent); border-bottom: 1px solid color-mix(in oklab, var(--brass, #c9a45c) 60%, transparent); box-shadow: -10px 10px 22px -12px rgb(0 0 0 / .85); }
+.ntc-pop::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--fam, var(--brass)); }
+.ntc-go { all: unset; flex: 1; display: flex; align-items: center; gap: 14px; padding: 9px 30px 9px 0; cursor: pointer; min-width: 0; }
+.ntc-go:focus-visible { outline: 2px solid var(--brass, #d9b165); outline-offset: -3px; }
+.ntc-medal { flex: none; position: relative; width: 56px; height: 56px; margin-left: -28px; border-radius: 50%; background: radial-gradient(circle at 38% 30%, color-mix(in oklab, var(--fam) 70%, #fff) 0%, var(--fam) 55%, color-mix(in oklab, var(--fam) 70%, #000) 100%); box-shadow: 0 0 0 2px #1c0e0a, 0 0 0 4px var(--brass, #c9a45c), 0 6px 12px -3px rgb(0 0 0 / .8); overflow: hidden; }
+.ntc-face { position: absolute; inset: 14%; background: var(--fam-ink); -webkit-mask: var(--face) center / contain no-repeat; mask: var(--face) center / contain no-repeat; }
+.ntc-face.crown { inset: 18%; background: none; -webkit-mask: none; mask: none; background-image: var(--face); background-size: contain; background-position: center; background-repeat: no-repeat; filter: drop-shadow(0 1px 1px rgb(0 0 0 / .5)); }
+.ntc-txt { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.ntc-hl { font: 400 17px/1.25 var(--font-display, "Libre Caslon Display", Georgia, serif); }
+.ntc-d { font: italic 14px/1.3 var(--font-text, Georgia, serif); color: var(--text-2, #cdbf9f); overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.ntc-go:hover .ntc-hl { color: var(--brass, #e2bd6e); }
+.ntc-x { all: unset; position: absolute; right: 6px; top: 6px; display: grid; place-items: center; width: 22px; height: 22px; cursor: pointer; color: var(--text-3, #a99a7c); opacity: 0; transition: opacity .15s; }
+.ntc-x svg { stroke: currentColor; stroke-width: 1.6; fill: none; }
+.ntc-pop:hover .ntc-x, .ntc-x:focus-visible { opacity: 1; }
+.ntc-x:hover { color: var(--text, #f0e7d3); }
+.ntc-x:focus-visible { outline: 2px solid var(--brass, #d9b165); }
+.ntc-cap { padding: 10px 18px; min-height: 0; }
+.ntc-live > li:hover { animation-play-state: paused; }
+.ntc-pane { pointer-events: auto; width: 100%; max-height: calc(100vh - 220px); overflow-y: auto; overflow-x: hidden; padding: 4px 0 10px 30px; scrollbar-width: thin; }
+.ntc-pane-t { margin: 0 0 12px auto; width: fit-content; padding: 6px 16px; font: italic 400 15px/1.2 var(--font-text, Georgia, serif); color: var(--text-2, #cdbf9f); background: #1c0e0a; border-top: 1px solid color-mix(in oklab, var(--brass, #c9a45c) 40%, transparent); border-bottom: 1px solid color-mix(in oklab, var(--brass, #c9a45c) 40%, transparent); }
+.ntc-pane .ntc-pop { width: 100%; }
+.ntc-pane .ntc-col > li { width: 100%; }
+.ntc-empty { margin: 0; padding: 14px 18px; text-align: right; font: italic 15px/1.4 var(--font-text, Georgia, serif); color: var(--text-2, #cdbf9f); background: #24130d; }
+.tshell.narrow .spec-tick.ntc { left: auto; top: 56px; width: calc(100% - 8px); }
+.tshell.narrow .ntc-medal { width: 46px; height: 46px; margin-left: -23px; }
+@media (prefers-reduced-motion: reduce) { .ntc-live > li { animation: ntc-out 1ms linear calc(var(--life, 6000ms) - 1ms) forwards; } }
+/* phones: one notice at a time, and the undo slip drops below it */
+.tshell.narrow .ntc-live > li:nth-child(n + 2) { display: none; }
+/* audit, round 15: touch screens cannot hover, so the dismiss cross stays visible there; the list open on a phone hides the undo slip;
+   a decision sheet at the front puts the notices away behind it entirely rather than leaving a dim tab that still looks pressable */
+@media (hover: none) { .ntc-x { opacity: .75; } }
+.tshell.narrow:has(.ntc-pane) .tshell-stage .undo-toast { visibility: hidden; }
+.tshell-stage:has(.fd-scrim) .spec-tick.ntc { visibility: hidden; }
+.ntc-pane .ntc-pop { width: 100%; max-width: none; }
+.tshell.narrow .ntc-pane { max-height: max(150px, 100vh - 600px); }
+/* round 15 (owner: "left side not right side"): the notices live at the left edge. The slip is flush with the left edge, the portrait
+   inside its left end, the family colour on its inner end; they slide in from the left. The undo slip moves up beside the letter tab. */
+.tshell .spec-tick.ntc { right: auto; left: 0; align-items: flex-start; }
+.tshell.narrow .spec-tick.ntc { right: auto; left: 0; }
+.ntc .ntc-col { align-items: flex-start; }
+.ntc .ntc-live > li { justify-content: flex-start; animation-name: ntc-in-l, ntc-out-l; }
+@keyframes ntc-in-l { from { transform: translateX(-105%); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes ntc-out-l { to { transform: translateX(-105%); opacity: 0; } }
+.ntc .ntc-tab { border-left: none; border-right: 1px solid color-mix(in oklab, var(--brass, #c9a45c) 55%, transparent); background: linear-gradient(270deg, #2b1712, #1d0f0b); box-shadow: 6px 6px 14px -8px rgb(0 0 0 / .8); }
+.ntc .ntc-tab:hover, .ntc .ntc-tab[aria-expanded="true"] { border-color: var(--brass, #d9b165); }
+.ntc .ntc-pop { background: linear-gradient(270deg, #301a13 0%, #24130d 60%, #1c0e0a 100%); box-shadow: 10px 10px 22px -12px rgb(0 0 0 / .85); }
+.ntc .ntc-pop::before { left: auto; right: 0; }
+.ntc .ntc-go { padding: 4px 36px 4px 10px; }
+.ntc .ntc-medal { margin-left: 0; }
+.tshell.narrow .ntc .ntc-medal { margin-left: 0; }
+.ntc .ntc-pane { padding: 4px 30px 10px 0; }
+.ntc .ntc-pane-t { margin: 0 auto 12px 0; }
+.ntc .ntc-empty { text-align: left; }
+.tshell:not(.narrow) .tshell-stage .undo-toast.undo-toast { top: 12px; left: 62px; }
+.tshell.narrow .tshell-stage .undo-toast.undo-toast { top: 56px; left: 54px; max-width: calc(100% - 62px); }
+@media (prefers-reduced-motion: reduce) { .ntc .ntc-live > li { animation: ntc-out-l 1ms linear calc(var(--life, 6000ms) - 1ms) forwards; } }

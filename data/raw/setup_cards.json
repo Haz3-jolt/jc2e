@@ -1,0 +1,1146 @@
+{
+ "cards": [
+  {
+   "id": "1710_base_01",
+   "scenario": "1710_early_company",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "office",
+     "detail": "Chairman"
+    },
+    {
+     "kind": "company_share",
+     "detail": "Company share (Court of Directors)"
+    },
+    {
+     "kind": "cash",
+     "detail": "£1"
+    }
+   ]
+  },
+  {
+   "id": "1710_base_02",
+   "scenario": "1710_early_company",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "office",
+     "detail": "Manager of Shipping"
+    },
+    {
+     "kind": "company_share",
+     "detail": "Company share (Court of Directors)"
+    },
+    {
+     "kind": "cash",
+     "detail": "£2"
+    }
+   ]
+  },
+  {
+   "id": "1710_base_03",
+   "scenario": "1710_early_company",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "presidency_office",
+     "detail": "President of Bengal"
+    },
+    {
+     "kind": "company_share",
+     "detail": "Company share (Court of Directors)"
+    }
+   ]
+  },
+  {
+   "id": "1710_base_04",
+   "scenario": "1710_early_company",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "presidency_office",
+     "detail": "President of Madras"
+    },
+    {
+     "kind": "company_share",
+     "detail": "Company share (Court of Directors)"
+    },
+    {
+     "kind": "cash",
+     "detail": "£1"
+    }
+   ]
+  },
+  {
+   "id": "1710_base_05",
+   "scenario": "1710_early_company",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "presidency_office",
+     "detail": "President of Bombay"
+    },
+    {
+     "kind": "company_share",
+     "detail": "Company share (Court of Directors)"
+    },
+    {
+     "kind": "cash",
+     "detail": "£1"
+    }
+   ]
+  },
+  {
+   "id": "1710_base_06",
+   "scenario": "1710_early_company",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "prime_minister",
+     "detail": "Prime Minister"
+    },
+    {
+     "kind": "blackmail",
+     "detail": "Random blackmail card"
+    }
+   ]
+  },
+  {
+   "id": "1710_base_07",
+   "scenario": "1710_early_company",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "shipyard",
+     "detail": "1 shipyard"
+    },
+    {
+     "kind": "ship_placement",
+     "detail": "place ship in West Indian"
+    },
+    {
+     "kind": "cash",
+     "detail": "£4"
+    }
+   ]
+  },
+  {
+   "id": "1710_base_08",
+   "scenario": "1710_early_company",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "commander",
+     "detail": "Commander of the Army of Bombay"
+    },
+    {
+     "kind": "writer",
+     "detail": "in Bombay Presidency"
+    },
+    {
+     "kind": "cash",
+     "detail": "£4"
+    }
+   ]
+  },
+  {
+   "id": "1710_base_09",
+   "scenario": "1710_early_company",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "commander",
+     "detail": "Commander of the Army of Madras"
+    },
+    {
+     "kind": "writer",
+     "detail": "in Madras Presidency"
+    },
+    {
+     "kind": "cash",
+     "detail": "£3"
+    }
+   ]
+  },
+  {
+   "id": "1710_base_10",
+   "scenario": "1710_early_company",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "commander",
+     "detail": "Commander of the Army of Bengal"
+    },
+    {
+     "kind": "writer",
+     "detail": "in Bengal Presidency"
+    },
+    {
+     "kind": "cash",
+     "detail": "£3"
+    }
+   ]
+  },
+  {
+   "id": "1710_base_11",
+   "scenario": "1710_early_company",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "office",
+     "detail": "Director of Trade"
+    },
+    {
+     "kind": "shipyard",
+     "detail": "1 shipyard"
+    },
+    {
+     "kind": "ship_placement",
+     "detail": "place ship in South Indian"
+    },
+    {
+     "kind": "cash",
+     "detail": "£1"
+    }
+   ]
+  },
+  {
+   "id": "1710_base_12",
+   "scenario": "1710_early_company",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "office",
+     "detail": "Military Affairs"
+    },
+    {
+     "kind": "shipyard",
+     "detail": "1 shipyard"
+    },
+    {
+     "kind": "ship_placement",
+     "detail": "place ship in East Indian"
+    },
+    {
+     "kind": "cash",
+     "detail": "£1"
+    }
+   ]
+  },
+  {
+   "id": "1710_extra_01",
+   "scenario": "1710_early_company",
+   "is_extra": true,
+   "items": [
+    {
+     "kind": "officer_in_training",
+     "detail": "1 officer-in-training"
+    },
+    {
+     "kind": "officer_in_training",
+     "detail": "1 officer-in-training"
+    },
+    {
+     "kind": "officer_in_training",
+     "detail": "1 officer-in-training"
+    },
+    {
+     "kind": "cash",
+     "detail": "£2"
+    }
+   ]
+  },
+  {
+   "id": "1710_extra_02",
+   "scenario": "1710_early_company",
+   "is_extra": true,
+   "items": [
+    {
+     "kind": "shipyard",
+     "detail": "1 shipyard"
+    },
+    {
+     "kind": "ship_placement",
+     "detail": "unfitted"
+    },
+    {
+     "kind": "shipyard",
+     "detail": "1 shipyard"
+    },
+    {
+     "kind": "ship_placement",
+     "detail": "unfitted"
+    }
+   ]
+  },
+  {
+   "id": "1710_extra_03",
+   "scenario": "1710_early_company",
+   "is_extra": true,
+   "items": [
+    {
+     "kind": "blackmail",
+     "detail": "Random blackmail card"
+    },
+    {
+     "kind": "cash",
+     "detail": "£3"
+    }
+   ]
+  },
+  {
+   "id": "1710_extra_04",
+   "scenario": "1710_early_company",
+   "is_extra": true,
+   "items": [
+    {
+     "kind": "company_share",
+     "detail": "Company share (Court of Directors)"
+    },
+    {
+     "kind": "cash",
+     "detail": "£3"
+    }
+   ]
+  },
+  {
+   "id": "1710_extra_05",
+   "scenario": "1710_early_company",
+   "is_extra": true,
+   "items": [
+    {
+     "kind": "luxury",
+     "detail": "1 luxury"
+    },
+    {
+     "kind": "cash",
+     "detail": "£2"
+    }
+   ]
+  },
+  {
+   "id": "1710_extra_06",
+   "scenario": "1710_early_company",
+   "is_extra": true,
+   "items": [
+    {
+     "kind": "blackmail",
+     "detail": "Random blackmail card"
+    },
+    {
+     "kind": "cash",
+     "detail": "£3"
+    }
+   ]
+  },
+  {
+   "id": "1758_base_01",
+   "scenario": "1758_company_under_siege",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "office",
+     "detail": "Chairman"
+    },
+    {
+     "kind": "company_share",
+     "detail": "Company share (Court of Directors)"
+    },
+    {
+     "kind": "cash",
+     "detail": "£3"
+    }
+   ]
+  },
+  {
+   "id": "1758_base_02",
+   "scenario": "1758_company_under_siege",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "office",
+     "detail": "Manager of Shipping"
+    },
+    {
+     "kind": "company_share",
+     "detail": "Company share (Court of Directors)"
+    },
+    {
+     "kind": "shipyard",
+     "detail": "1 shipyard"
+    },
+    {
+     "kind": "ship_placement",
+     "detail": "place ship in East Indian"
+    },
+    {
+     "kind": "cash",
+     "detail": "£2"
+    }
+   ]
+  },
+  {
+   "id": "1758_base_03",
+   "scenario": "1758_company_under_siege",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "presidency_office",
+     "detail": "President of Bengal"
+    },
+    {
+     "kind": "company_share",
+     "detail": "Company share (Court of Directors)"
+    },
+    {
+     "kind": "cash",
+     "detail": "£2"
+    }
+   ]
+  },
+  {
+   "id": "1758_base_04",
+   "scenario": "1758_company_under_siege",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "presidency_office",
+     "detail": "President of Madras"
+    },
+    {
+     "kind": "workshop",
+     "detail": "1 workshop"
+    },
+    {
+     "kind": "officer",
+     "detail": "in the Army of Bengal"
+    }
+   ]
+  },
+  {
+   "id": "1758_base_05",
+   "scenario": "1758_company_under_siege",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "presidency_office",
+     "detail": "President of Bombay"
+    },
+    {
+     "kind": "company_share",
+     "detail": "Company share (Court of Directors)"
+    },
+    {
+     "kind": "cash",
+     "detail": "£2"
+    }
+   ]
+  },
+  {
+   "id": "1758_base_06",
+   "scenario": "1758_company_under_siege",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "prime_minister",
+     "detail": "Prime Minister"
+    },
+    {
+     "kind": "blackmail",
+     "detail": "Random blackmail card"
+    },
+    {
+     "kind": "shipyard",
+     "detail": "1 shipyard"
+    },
+    {
+     "kind": "ship_placement",
+     "detail": "unfitted"
+    },
+    {
+     "kind": "cash",
+     "detail": "£1"
+    }
+   ]
+  },
+  {
+   "id": "1758_base_07",
+   "scenario": "1758_company_under_siege",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "presidency_office",
+     "detail": "Governor of Bengal"
+    },
+    {
+     "kind": "shipyard",
+     "detail": "1 shipyard"
+    },
+    {
+     "kind": "ship_placement",
+     "detail": "place ship in West Indian"
+    },
+    {
+     "kind": "shipyard",
+     "detail": "1 shipyard"
+    },
+    {
+     "kind": "ship_placement",
+     "detail": "place ship in South Indian"
+    }
+   ]
+  },
+  {
+   "id": "1758_base_08",
+   "scenario": "1758_company_under_siege",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "commander",
+     "detail": "Commander of the Army of Bombay"
+    },
+    {
+     "kind": "writer",
+     "detail": "in Bombay Presidency"
+    },
+    {
+     "kind": "trophy",
+     "detail": "1 trophy"
+    },
+    {
+     "kind": "cash",
+     "detail": "£4"
+    }
+   ]
+  },
+  {
+   "id": "1758_base_09",
+   "scenario": "1758_company_under_siege",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "commander",
+     "detail": "Commander of the Army of Madras"
+    },
+    {
+     "kind": "writer",
+     "detail": "in Madras Presidency"
+    },
+    {
+     "kind": "trophy",
+     "detail": "1 trophy"
+    },
+    {
+     "kind": "cash",
+     "detail": "£4"
+    }
+   ]
+  },
+  {
+   "id": "1758_base_10",
+   "scenario": "1758_company_under_siege",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "commander",
+     "detail": "Commander of the Army of Bengal"
+    },
+    {
+     "kind": "writer",
+     "detail": "in Bengal Presidency"
+    },
+    {
+     "kind": "trophy",
+     "detail": "1 trophy"
+    },
+    {
+     "kind": "cash",
+     "detail": "£4"
+    }
+   ]
+  },
+  {
+   "id": "1758_base_11",
+   "scenario": "1758_company_under_siege",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "office",
+     "detail": "Director of Trade"
+    },
+    {
+     "kind": "shipyard",
+     "detail": "1 shipyard"
+    },
+    {
+     "kind": "ship_placement",
+     "detail": "place ship in East Indian"
+    },
+    {
+     "kind": "cash",
+     "detail": "£2"
+    }
+   ]
+  },
+  {
+   "id": "1758_base_12",
+   "scenario": "1758_company_under_siege",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "office",
+     "detail": "Military Affairs"
+    },
+    {
+     "kind": "shipyard",
+     "detail": "1 shipyard"
+    },
+    {
+     "kind": "ship_placement",
+     "detail": "place ship in East Indian"
+    },
+    {
+     "kind": "cash",
+     "detail": "£2"
+    }
+   ]
+  },
+  {
+   "id": "1758_extra_01",
+   "scenario": "1758_company_under_siege",
+   "is_extra": true,
+   "items": [
+    {
+     "kind": "officer",
+     "detail": "1 officer (flintlock icon)"
+    },
+    {
+     "kind": "workshop",
+     "detail": "1 workshop"
+    }
+   ]
+  },
+  {
+   "id": "1758_extra_02",
+   "scenario": "1758_company_under_siege",
+   "is_extra": true,
+   "items": [
+    {
+     "kind": "luxury",
+     "detail": "1 luxury"
+    }
+   ]
+  },
+  {
+   "id": "1758_extra_03",
+   "scenario": "1758_company_under_siege",
+   "is_extra": true,
+   "items": [
+    {
+     "kind": "blackmail",
+     "detail": "Random blackmail card"
+    },
+    {
+     "kind": "cash",
+     "detail": "£3"
+    }
+   ]
+  },
+  {
+   "id": "1758_extra_04",
+   "scenario": "1758_company_under_siege",
+   "is_extra": true,
+   "items": [
+    {
+     "kind": "company_share",
+     "detail": "Company share (Court of Directors)"
+    },
+    {
+     "kind": "shipyard",
+     "detail": "1 shipyard"
+    },
+    {
+     "kind": "ship_placement",
+     "detail": "unfitted"
+    }
+   ]
+  },
+  {
+   "id": "1758_extra_05",
+   "scenario": "1758_company_under_siege",
+   "is_extra": true,
+   "items": [
+    {
+     "kind": "luxury",
+     "detail": "1 luxury"
+    }
+   ]
+  },
+  {
+   "id": "1758_extra_06",
+   "scenario": "1758_company_under_siege",
+   "is_extra": true,
+   "items": [
+    {
+     "kind": "blackmail",
+     "detail": "Random blackmail card"
+    },
+    {
+     "kind": "cash",
+     "detail": "£3"
+    }
+   ]
+  },
+  {
+   "id": "1813_base_01",
+   "scenario": "1813_post_monopoly",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "office",
+     "detail": "Chairman"
+    },
+    {
+     "kind": "company_share",
+     "detail": "Company share (Court of Directors)"
+    },
+    {
+     "kind": "prize",
+     "detail": "Prize worth 2"
+    },
+    {
+     "kind": "cash",
+     "detail": "£2"
+    }
+   ]
+  },
+  {
+   "id": "1813_base_02",
+   "scenario": "1813_post_monopoly",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "office",
+     "detail": "Manager of Shipping"
+    },
+    {
+     "kind": "company_share",
+     "detail": "Company share (Court of Directors)"
+    },
+    {
+     "kind": "shipyard",
+     "detail": "1 shipyard"
+    },
+    {
+     "kind": "ship_placement",
+     "detail": "place ship in East Indian"
+    },
+    {
+     "kind": "cash",
+     "detail": "£2"
+    }
+   ]
+  },
+  {
+   "id": "1813_base_03",
+   "scenario": "1813_post_monopoly",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "presidency_office",
+     "detail": "President of Bengal"
+    },
+    {
+     "kind": "company_share",
+     "detail": "Company share (Court of Directors)"
+    },
+    {
+     "kind": "officer",
+     "detail": "in the Army of Bengal"
+    },
+    {
+     "kind": "cash",
+     "detail": "£3"
+    }
+   ]
+  },
+  {
+   "id": "1813_base_04",
+   "scenario": "1813_post_monopoly",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "presidency_office",
+     "detail": "President of Madras"
+    },
+    {
+     "kind": "company_share",
+     "detail": "Company share (Court of Directors)"
+    },
+    {
+     "kind": "commander",
+     "detail": "Commander of the Army of Bengal"
+    },
+    {
+     "kind": "cash",
+     "detail": "£3"
+    }
+   ]
+  },
+  {
+   "id": "1813_base_05",
+   "scenario": "1813_post_monopoly",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "presidency_office",
+     "detail": "President of Bombay"
+    },
+    {
+     "kind": "company_share",
+     "detail": "Company share (Court of Directors)"
+    },
+    {
+     "kind": "prize",
+     "detail": "Prize worth 2"
+    },
+    {
+     "kind": "shipyard",
+     "detail": "1 shipyard"
+    },
+    {
+     "kind": "ship_placement",
+     "detail": "unfitted"
+    }
+   ]
+  },
+  {
+   "id": "1813_base_06",
+   "scenario": "1813_post_monopoly",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "prime_minister",
+     "detail": "Prime Minister"
+    },
+    {
+     "kind": "blackmail",
+     "detail": "Random blackmail card"
+    },
+    {
+     "kind": "shipyard",
+     "detail": "1 shipyard"
+    },
+    {
+     "kind": "ship_placement",
+     "detail": "place ship in West Indian"
+    }
+   ]
+  },
+  {
+   "id": "1813_base_07",
+   "scenario": "1813_post_monopoly",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "office",
+     "detail": "Governor General"
+    },
+    {
+     "kind": "shipyard",
+     "detail": "1 shipyard"
+    },
+    {
+     "kind": "ship_placement",
+     "detail": "place ship in South Indian"
+    },
+    {
+     "kind": "cash",
+     "detail": "£1"
+    }
+   ]
+  },
+  {
+   "id": "1813_base_08",
+   "scenario": "1813_post_monopoly",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "office",
+     "detail": "Military Affairs"
+    },
+    {
+     "kind": "writer",
+     "detail": "in Madras Presidency"
+    },
+    {
+     "kind": "commander",
+     "detail": "Commander of the Army of Madras"
+    },
+    {
+     "kind": "trophy",
+     "detail": "2 trophies"
+    }
+   ]
+  },
+  {
+   "id": "1813_base_09",
+   "scenario": "1813_post_monopoly",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "writer",
+     "detail": "in Bengal Presidency"
+    },
+    {
+     "kind": "officer",
+     "detail": "in the Army of Bengal"
+    },
+    {
+     "kind": "private_firm",
+     "detail": "Private firm (1 share, £8 in treasury) or £3 if dealt to the Crown"
+    }
+   ]
+  },
+  {
+   "id": "1813_base_10",
+   "scenario": "1813_post_monopoly",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "commander",
+     "detail": "Commander of the Army of Bombay"
+    },
+    {
+     "kind": "writer",
+     "detail": "in Bombay Presidency"
+    },
+    {
+     "kind": "shipyard",
+     "detail": "1 shipyard"
+    },
+    {
+     "kind": "ship_placement",
+     "detail": "place ship in West Indian"
+    },
+    {
+     "kind": "cash",
+     "detail": "£4"
+    }
+   ]
+  },
+  {
+   "id": "1813_base_11",
+   "scenario": "1813_post_monopoly",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "workshop",
+     "detail": "1 workshop"
+    },
+    {
+     "kind": "workshop",
+     "detail": "1 workshop"
+    }
+   ]
+  },
+  {
+   "id": "1813_base_12",
+   "scenario": "1813_post_monopoly",
+   "is_extra": false,
+   "items": [
+    {
+     "kind": "office",
+     "detail": "Secretary of Trade in China"
+    },
+    {
+     "kind": "other",
+     "detail": "1 Company Ship"
+    },
+    {
+     "kind": "shipyard",
+     "detail": "1 shipyard"
+    },
+    {
+     "kind": "ship_placement",
+     "detail": "place ship in East Indian"
+    },
+    {
+     "kind": "workshop",
+     "detail": "1 workshop"
+    }
+   ]
+  },
+  {
+   "id": "1813_extra_01",
+   "scenario": "1813_post_monopoly",
+   "is_extra": true,
+   "items": [
+    {
+     "kind": "shipyard",
+     "detail": "1 shipyard"
+    },
+    {
+     "kind": "ship_placement",
+     "detail": "unfitted"
+    },
+    {
+     "kind": "workshop",
+     "detail": "1 workshop"
+    },
+    {
+     "kind": "cash",
+     "detail": "£3"
+    }
+   ]
+  },
+  {
+   "id": "1813_extra_02",
+   "scenario": "1813_post_monopoly",
+   "is_extra": true,
+   "items": [
+    {
+     "kind": "shipyard",
+     "detail": "1 shipyard"
+    },
+    {
+     "kind": "ship_placement",
+     "detail": "unfitted"
+    },
+    {
+     "kind": "shipyard",
+     "detail": "1 shipyard"
+    },
+    {
+     "kind": "ship_placement",
+     "detail": "unfitted"
+    },
+    {
+     "kind": "cash",
+     "detail": "£4"
+    }
+   ]
+  },
+  {
+   "id": "1813_extra_03",
+   "scenario": "1813_post_monopoly",
+   "is_extra": true,
+   "items": [
+    {
+     "kind": "company_share",
+     "detail": "Company share (Court of Directors)"
+    },
+    {
+     "kind": "company_share",
+     "detail": "Company share (Court of Directors)"
+    },
+    {
+     "kind": "cash",
+     "detail": "£2"
+    }
+   ]
+  },
+  {
+   "id": "1813_extra_04",
+   "scenario": "1813_post_monopoly",
+   "is_extra": true,
+   "items": [
+    {
+     "kind": "luxury",
+     "detail": "1 luxury"
+    },
+    {
+     "kind": "cash",
+     "detail": "£2"
+    }
+   ]
+  },
+  {
+   "id": "1813_extra_05",
+   "scenario": "1813_post_monopoly",
+   "is_extra": true,
+   "items": [
+    {
+     "kind": "workshop",
+     "detail": "1 workshop"
+    },
+    {
+     "kind": "workshop",
+     "detail": "1 workshop"
+    }
+   ]
+  },
+  {
+   "id": "1813_extra_06",
+   "scenario": "1813_post_monopoly",
+   "is_extra": true,
+   "items": [
+    {
+     "kind": "blackmail",
+     "detail": "Random blackmail card"
+    },
+    {
+     "kind": "blackmail",
+     "detail": "Random blackmail card"
+    },
+    {
+     "kind": "cash",
+     "detail": "£2"
+    }
+   ]
+  }
+ ],
+ "extra_card_rules": "Rules p5: use the 12 base setup cards of the chosen scenario (18 per scenario total). 5 players: add 3 of that scenario's 6 extra cards. 6 players: add all 6 extra cards. Shuffle and deal evenly. Each player takes everything on their cards: for each office, place a family member on the office space and take the office card; cash from bank; writers/officers/officers-in-training placed in matching boxes on board by presidency/army; commanders go to the matching Army slot (no office card); shipyard taken with matching ship placed in the sea zone (or on shipyard if unfitted); workshop taken; luxury taken and +2 VP each; Company share icon = family member placed in the Court of Directors. Draft variant: after dealing, each player picks one and passes the rest left. Solo/Crown handbook: 12 base cards used (solo: 4 to the player, 8 to Crown; Expert difficulty gives Crown 3 extra setup cards).",
+ "other_cards": [
+  {
+   "id": "paxton_nepotism",
+   "text": "Paxton Family: My consent for nepotism."
+  },
+  {
+   "id": "paxton_vote_enterprises",
+   "text": "Paxton Family: Vote with my enterprises as if you owned them."
+  },
+  {
+   "id": "paxton_officeholder_bonus",
+   "text": "Paxton Family: Take my officeholder's bonus."
+  },
+  {
+   "id": "paxton_take_2",
+   "text": "Paxton Family: Take 2 or less from me (printed GBP 2)."
+  },
+  {
+   "id": "paxton_take_season_card",
+   "text": "Paxton Family: Take my card from the London Season Display."
+  },
+  {
+   "id": "sykes_vote_enterprises",
+   "text": "Sykes Family: Vote with my enterprises as if you owned them."
+  },
+  {
+   "id": "sykes_officeholder_bonus",
+   "text": "Sykes Family: Take my officeholder's bonus."
+  },
+  {
+   "id": "sykes_take_2",
+   "text": "Sykes Family: Take 2 or less from me (printed GBP 2)."
+  },
+  {
+   "id": "hastings_firm_strategy_W",
+   "text": "Hastings & Co. Firm Strategy W: sailing in the West Indian Ocean and filling orders starting in the home port of Bombay."
+  },
+  {
+   "id": "hastings_firm_strategy_E",
+   "text": "Hastings & Co. Firm Strategy E: sailing in the East Indian Ocean and filling orders starting in the home port of Bengal."
+  }
+ ],
+ "uncertain": [
+  "Governor of Bengal (1758 base): office circle is orange-filled rather than the red-ringed cream style of other offices; recorded as presidency_office but exact office-card type unconfirmed.",
+  "1758 extra card with flintlock+workshop: flintlock icon alone (no 'in the Army of' text) recorded as officer without army; could be officer-in-training. Icon looks like a plain flintlock (officer).",
+  "1710 extra card with three icons (flintlock on board): read as officer-in-training x3 by comparison to rules legend.",
+  "Ship placement for unfitted ships is recorded as 'unfitted' (ship goes on the shipyard).",
+  "Shipyard item for each anchor icon is inferred from the rules legend (anchor = shipyard with ship placement).",
+  "Card ids are assigned by reading order on the pages (not printed on cards); cards of identical content could be interchangeable.",
+  "Paxton card 'Take 2 or less from me' printed as GBP 2; Paxton/Sykes/Hastings cards listed as other_cards though in the setup-card page range."
+ ]
+}

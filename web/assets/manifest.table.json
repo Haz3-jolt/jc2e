@@ -1,0 +1,40 @@
+{
+ "_notes": {
+  "image_scale": "table.webp = 1.4449 px per board point; table_1600.webp = 0.68 px per point (height rounds to 810).",
+  "viewBox": "Overlay an SVG with viewBox=\"0 0 2353 1191\" on either image; all coordinates in src/boardLayout.ts are in these board points."
+ },
+ "board/table": {
+  "alt": "The complete printed John Company board, upright: tracks, prizes, Court of Directors, London Season Display, Army boxes, the map of India with the red phase ribbon and office boxes",
+  "file": "board/table.webp",
+  "geometry": "src/boardLayout.ts",
+  "h": 1721,
+  "kind": "table",
+  "px_per_pt": 1.4449,
+  "rect_pt": [
+   0,
+   0,
+   2353,
+   1191
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[0,0,2353,1191] rendered at 3400/2353 px per pt",
+  "viewBox": "0 0 2353 1191",
+  "w": 3400
+ },
+ "board/table_1600": {
+  "alt": "The complete printed John Company board (1600 px wide version for phones)",
+  "file": "board/table_1600.webp",
+  "geometry": "src/boardLayout.ts",
+  "h": 810,
+  "kind": "table",
+  "px_per_pt": 0.68,
+  "rect_pt": [
+   0,
+   0,
+   2353,
+   1191
+  ],
+  "source": "downscale of board/table",
+  "viewBox": "0 0 2353 1191",
+  "w": 1600
+ }
+}

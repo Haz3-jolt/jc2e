@@ -1,0 +1,847 @@
+=== PAGE 1 ===
+[12,22] Bridge Cards (Fronts)
+[597,763] 1
+[412,712] 2
+[536,757] 9
+[432,588] Diplomatic
+[421,603] Connection | Play after a check to  | force a Commander to
+[420,641] reroll any Deploy roll  | with half as many dice,
+[425,663] rounding down.  | If reduced to zero dice,
+[430,685] treat roll as failure.
+[250,712] 1
+[375,757] 8
+[273,588] Mercantile
+[255,603] Connection | Play after a check to  | force a President or firm
+[258,641] to reroll any Trade roll  | with half as many dice,
+[263,663] rounding down.  | If reduced to zero dice,
+[268,685] treat roll as failure.
+[213,757] 7
+[111,586] Envoy to the
+[100,601] Mughals | Play anytime on a turn
+[100,629] before the Events in  | India phase. Move the
+[95,650] Elephant to any legal  | position and then take £  | equal to the highest open
+[97,680] order in the region with
+[107,690] the Elephant’s tail.
+[412,460] 1
+[536,505] 6
+[417,343] Hiring Preference
+[424,374] Play during hiring if
+[420,385] you are a candidate.   | The hiring player must
+[423,406] choose you. You may  | use this to ignore the
+[435,428] Nepotism rule.
+[250,460] 2
+[375,505] 5
+[275,335] Scandal in
+[287,350] India
+[256,371] Play when taken from the
+[257,382] display or anytime after  | the Revenue phase on a  | turn to force a President  | or Governor (or Governor
+[267,422] General) to vacate  | their office without
+[89,443] retirement. | 2
+[213,505] 4
+[92,332] Scandal on |  Leadenhall Street
+[90,366] Play when taken from the  | display or anytime after the  | Revenue phase on a turn to
+[93,397] force any office that is not
+[100,407] President or Governor
+[103,417] (or Governor General)  | to vacate their office
+[105,438] without retirement.
+[412,208] 1
+[536,253] 3
+[415,83] Letters of  | Introduction | Play when retiring one or
+[419,127] more pieces (in London  | Season or Final Scoring).
+[422,149] Act as if you also have
+[425,159] retirement discounts
+[432,170] equal to those on
+[432,181] all other players’
+[449,192] spouses.
+[375,253] 2
+[258,91] Company Fraud
+[262,110] Play at the start of the
+[253,121] Revenue phase. Roll  | one die for each of your  | officeholders. Lower the  | Company Balance equal to
+[265,161] twice the highest roll  | (to a minimum of zero)
+[267,182] and take that much
+[89,192] from the bank. | 2
+[213,253] 1
+[105,93] The Prime  | Minister’s Ear
+[95,132] Play anytime on a turn  | before the Family phase
+[101,154] to swap two adjacent
+[112,165] power markers.
+=== PAGE 2 ===
+[12,22] Bridge Cards (Fronts)
+[597,763] 2
+[533,757] 18
+[398,677] Lady Glencora | Remove your opportunity marker
+[400,707] from the game. It is never placed
+[405,718] when you take an action. Note:
+[409,729] you may still gain extra actions
+[412,739] from laws and an extra writer
+[414,750] when there are + vacancies.
+[419,529] SPOUSE | You cannot transfer this card.
+[515,560] 2
+[510,596] -£2
+[371,757] 17
+[263,677] William Collins
+[238,707] You may no longer enlist officers
+[248,718] as your family action. Note:  | the extra officer from the Army  | Spending law is still permitted.
+[257,529] SPOUSE | You cannot transfer this card.
+[354,560] 2
+[349,596] -£1
+[209,757] 16
+[105,677] Becky Sharp
+[78,707] When taking prestige cards, you
+[77,718] may take a card from the top of  | the deck instead as long as there  | is at least one card in the display.
+[95,529] SPOUSE | You cannot transfer this card.
+[192,559] 2
+[533,505] 15
+[412,425] Joseph Sedley | You may no longer seek or  | own Company shares. If you
+[411,464] are Chairman, move your  | family member back into the
+[407,485] Court as a share and vacate  | the office. Any shares you have
+[413,505] must be traded or removed.
+[419,277] SPOUSE | You cannot transfer this card.
+[515,308] 2
+[510,344] -£1
+[371,505] 14
+[259,425] Violet Effingham
+[236,449] You may no longer purchase or  | own shipyards. Any you currently  | have must be traded or discarded.
+[238,482] (Fitted ships associated with  | discarded shipyards remain in play.)
+[257,277] SPOUSE | You cannot transfer this card.
+[354,308] 3
+[349,344] -£1
+[209,505] 13
+[108,425] John Thorpe
+[85,455] You may no longer purchase
+[94,466] or own workshops. Any  | you currently have must
+[97,487] be traded or discarded.
+[95,277] SPOUSE | You cannot transfer this card.
+[192,308] 2
+[187,344] -£2
+[533,253] 12
+[415,173] Esther Summerson
+[418,192] You may no longer take  | or own blackmail cards.
+[409,213] Any you currently have  | facedown must be traded or  | discarded. Faceup blackmail
+[416,246] cards must be discarded.
+[419,24] SPOUSE | You cannot transfer this card.
+[515,55] 2
+[510,91] -£1
+[371,253] 11
+[266,173] Mr. Rochester
+[239,203] You may no longer enlist writers
+[247,213] as your family action. Note:  | the extra writer from the Tenure
+[254,235] Limits law is still permitted.
+[257,24] SPOUSE | You cannot transfer this card.
+[354,55] 2
+[349,91] -£2
+[375,253] 1
+[89,208] 1
+[209,253] 10
+[90,91] Man on the Inside
+[97,111] Play this card to cancel  | the effect of a blackmail
+[95,131] card when played. The  | canceled card should be  | taken into your play area
+[99,162] face up. You cannot play
+[100,172] this card to cancel Letters
+[104,182] of Introduction during
+[117,192] Final Scoring.
+=== PAGE 3 ===
+[12,22] Bridge Cards (Fronts)
+[597,763] 3
+[429,707] 3
+[533,757] 27
+[402,538] SCOTTISH CASTLE
+[256,704] If voting on a Social or  | Company share policy:
+[239,538] SO CIAL MAGAZINE
+[209,757] 26 | 25
+[86,699] When seeking shares, treat  | every space as if it costs £.
+[83,721] Other players may use this  | power with your permission.
+[85,538] STOCK BROKER
+[533,505] 24
+[401,447] Each time any player purchases
+[413,458] a workshop or a regiment
+[414,469] is added to an Army, you
+[419,479] take £ from the bank.
+[424,285] FOUNDRY
+[244,453] If voting on a manufacturing
+[265,463] or shipping policy:
+[235,286] LABOUR NEWSPAPER
+[209,505] 23 | 22
+[79,429] With the Prime Minister’s consent,
+[80,438] you may treat the proposed policy
+[90,447] as if it includes an additional
+[88,456] window tax. This must be  | decided before voting begins.
+[78,480] If you win a vote as the Opposition
+[75,489] Leader, you may add an additional  | window tax to the policy you decide.
+[80,285] TAX COLLECTORS
+[533,253] 21
+[408,195] Whenever the Manager of  | Shipping buys an extra ship
+[412,216] or Company ship, take £
+[417,227] from the bank for each.
+[411,33] SHIPBUILDERS
+[371,253] 1 | 20
+[260,173] Lady Newcome
+[238,193] Act as if your enterprises no longer  | have vote icons. Remove your “Vote
+[240,212] with my Enterprises” promise from
+[239,221] the game, even if it is owned by  | another player. Any enterprises you
+[244,241] transfer to another player cannot
+[249,250] be used to vote with that turn.
+[257,24] SPOUSE | You cannot transfer this card.
+[354,55] 3
+[349,91] -£2
+[209,253] 19
+[101,173] Lord Highgate
+[85,213] You may only retire to the 
+[89,224] or  victory point prizes.
+[95,24] SPOUSE | You cannot transfer this card.
+[192,55] 3
+[187,91] -£2
+=== PAGE 4 ===
+[12,22] Bridge Cards (Fronts)
+[597,763] 4
+[533,757] 36
+[408,627] Each family member  | on a prize now earns  | their family £1 during
+[415,670] the Bonuses phase.
+[395,586] Inclosure ACTS
+[406,737] B
+[419,735] O
+[435,735] N
+[448,735] U
+[462,738] S
+[411,536] Law before Parliament
+[371,720] -4  | 35
+[250,661] Lower the Company
+[253,675] Debt marker to the
+[265,689] le most space.
+[242,554] Debt  | Restructure
+[249,536] Law before Parliament
+[288,597] Extra Action | After taking any  | family action(s), you
+[295,629] may seek a share.
+[260,735] T
+[272,735] A
+[284,735] X
+[209,720] -3  | 34
+[75,620] Once per turn, after any office  | except the Chairman has finished
+[80,640] acting, the Prime Minister may
+[83,650] remove its officeholder. The  | piece is returned to its supply
+[87,670] and the office card is added
+[91,680] to the Vacant Offices box.
+[101,568] board of
+[104,587] control
+[82,738] P
+[94,735] O
+[110,735] W
+[126,735] E
+[137,737] R
+[88,536] Law before Parliament
+[191,720] 0
+[533,505] 33
+[419,415] Place 2 regiments
+[430,430] in each Army.
+[395,311] Army Spending
+[422,483] T
+[434,483] A
+[445,483] X
+[411,283] Law before Parliament
+[449,344] Extra Action | After taking any  | family action(s), you  | may enlist an officer.
+[371,468] -4  | 32
+[241,363] Trade in China is worth
+[253,378] £5 per export icon.
+[245,398] If the oﬃ  ce has not  | been created, create  | the Superintendent of
+[246,441] Trade in China oﬃ  ce.
+[260,312] ENVOY TO
+[277,333] CHINA
+[249,283] Law before Parliament
+[209,468] -3  | 31
+[89,392] When passed, players gain  | £2 for each manufacturing
+[75,412] enterprise they own.  | At the start of the Revenue phase,
+[86,435] lower the Company Balance  | by £1 for every £7. Skip this
+[87,455] penalty after deregulation.
+[73,308] Calico Acts
+[182,468] +1
+[88,283] Law before Parliament
+[125,344] Extra Action | After taking any  | family action(s), you  | may buy a workshop.
+[533,253] 30
+[399,33] ROTTEN BOROUGH
+[371,253] 29
+[238,33] ROTTEN BOROUGH
+[209,253] 28
+[76,33] ROTTEN BOROUGH
+=== PAGE 5 ===
+[12,22] Bridge Cards (Fronts)
+[597,763] 5
+[533,757] 45
+[398,608] Players gain an additional £1 for  | each of their writers placed on an  | order in India. If the Writer Graft  | Reform law is in effect, discard it.
+[401,654] If voting on deregulation, add 5
+[405,664] to its initial support. Historical
+[409,674] note: relaxed restrictions led to  | cheaper prices on Indian goods  | in Britain and popular support
+[421,704] for broader deregulation.
+[414,564] Writer  | Privileges
+[411,536] Law before Parliament
+[371,720] -3  | 44
+[239,593] If your opportunity token is  | not on the workshop space and  | you take the purchase workshop
+[247,623] action, pay only £3 (not £5).
+[244,634] Note: this does not apply to a  | workshop purchased with Calico  | Acts. Furthermore, a player (or the  | Crown) without an opportunity token
+[252,674] will always benefit from this law.
+[236,689] Discard this law if deregulation  | occurs. Note: If deregulation has already
+[244,710] occurred, this law may still be passed.
+[262,556] Industry
+[269,575] subsidy
+[249,536] Law before Parliament
+[260,735] T
+[272,735] A
+[284,735] X
+[209,720] -3  | 43
+[80,615] The Director of Trade becomes
+[80,625] the Governor General. All  | Governors become pensioners.
+[79,645] Return the Director of Trade  | and Governor cards to the box.  | Any Company ships on regions
+[85,675] (those unfinished by Governors)
+[90,685] are returned to the supply.
+[96,568] Governor
+[103,587] General
+[88,536] Law before Parliament
+[182,720] +1
+[533,505] 42
+[402,389] All loot is now added to
+[405,403] the Company Balance.
+[421,315] Treasure
+[429,335] Reform
+[411,283] Law before Parliament
+[371,468] -3  | 41
+[236,358] All Governors add one die to  | their dice pool. Failed Administer  | actions place 2 unrest instead of 1.
+[246,394] If the Governor General is in
+[239,404] play, they earn an additional  | £3 as part of their bonus for a  | successful Govern action. Failed
+[244,434] Govern actions place 2 unrest
+[251,444] in each region instead of 1.
+[259,313] ZAMINDAR
+[278,333] Taxes
+[249,283] Law before Parliament
+[209,468] -2  | 40
+[85,382] Each President’s  | bonus is added to the
+[92,411] Company Balance.
+[84,315] Trade | Regulations
+[88,283] Law before Parliament
+[185,468] -1
+[533,253] 39
+[408,149] Fitting player ships  | now costs £2 for the  | Manager of Shipping
+[409,192] and for private ﬁ rms.
+[407,59] Ship Subsidy
+[411,31] Law before Parliament
+[449,92] Extra Action | After taking any  | family action(s), you
+[451,125] may buy a shipyard.
+[422,231] T
+[434,230] A
+[445,231] X
+[371,216] -3  | 38
+[236,112] Regiments no longer add
+[244,127] to Company expenses.
+[245,147] In attacks against the  | Company, each unrest
+[250,175] is worth +1 strength.
+[242,63] Sepoy | Recruitment
+[244,233] B
+[257,231] O
+[273,230] N
+[287,231] U
+[300,233] S
+[249,31] Law before Parliament
+[209,216] -3  | 37
+[73,156]  e Chairman will always
+[74,170] retire during the ﬁ rst step
+[82,185] of the London Season.
+[109,50] Tenure
+[113,69] limits
+[88,31] Law before Parliament
+[127,92] Extra Action | After taking any family
+[128,112] action(s) other than  | enlist writer, you may
+[133,128] gain a single writer.
+[82,233] P
+[94,231] O
+[110,230] W
+[126,231] E
+[137,233] R
+[191,216] 0
+=== PAGE 6 ===
+[12,22] Bridge Cards (Fronts)
+[597,763] 6
+[533,757] 54
+[403,648] If passed: Rotten Boroughs are
+[402,658] now only worth one vote each.  | Votes now cost £2 instead of £1.
+[410,683] If failed: Nothing happens.
+[406,565] Masses |  Demand | Franchise!
+[398,536] Dilemma before Parliament
+[371,720] +1  | 53
+[249,643] If passed: Enact this policy  | consequence a second time.
+[247,669] If failed: The Turmoil  | event occurs in each home  | region. Add 1 unrest to every
+[247,699] Company-controlled region.
+[248,558] Relief  | Demanded  | for Indian
+[264,615] Famine!
+[260,735] T
+[272,735] A
+[284,735] X
+[237,536] Dilemma before Parliament
+[209,720] +1  | 52
+[71,621] Immediately search the discard  | pile and select one law (you may  | select a dilemma). Note: cards drawn  | this turn are not yet in the discard pile.
+[79,661] After resolving the vote, shuffle
+[78,671] all discards, cards drawn this  | turn, and this law into the deck.
+[84,697] If there are no cards in the  | discard pile, ignore this card,
+[85,717] shuffle it back into the deck,
+[102,727] and draw a new law.
+[87,563] Old Ideas  | Made New!
+[75,536] Dilemma before Parliament
+[533,505] 51
+[417,362] First, the Prime Minister
+[421,372] picks one officeholder.
+[405,388] If passed: Return officeholder
+[406,398] to supply, and add office card
+[414,408] to the Vacant Offices box.
+[408,423] If failed: Company Standing
+[416,433] falls one space. This may
+[419,443] cause Company failure.
+[399,307] Public  | Demands  | Impeachment!
+[405,485] P
+[417,483] O
+[433,483] W
+[449,483] E
+[460,485] R
+[398,283] Dilemma before Parliament
+[371,468] +1  | 50
+[249,362] If the Company would take
+[240,372] any emergency loans the  | Chairman may discard this card
+[242,392] to avoid those loans and cancel
+[255,402] any remaining expenses.
+[236,418] Note: this means that Standing will  | not be reduced from emergency loans,
+[239,438] but will still be reduced from the  | Company not meeting expectations.
+[250,312] Royal  | Protection
+[249,283] Law before Parliament
+[209,468] -3  | 49
+[80,375] Advance the value of Company
+[91,385] Shares if possible e.g. from
+[104,395] +1/-1 VP to +2/-2 VP.
+[90,411] Each Company Debt now  | costs £2 during Expenses.
+[81,315] Company Aids
+[84,335] Government
+[82,485] P
+[94,483] O
+[110,483] W
+[126,483] E
+[137,485] R
+[88,283] Law before Parliament
+[182,468] +1
+[533,253] 48
+[408,118] Writer bonuses are paid to  | the Company Balance track  | instead. Note: writers still make
+[408,148] money from the Windfall event.
+[412,163] If the Writer Privileges law
+[423,173] is in effect, discard it.
+[398,63] Writer graft
+[429,82] reform
+[405,233] P
+[417,231] O
+[433,230] W
+[449,231] E
+[460,233] R
+[411,31] Law before Parliament
+[371,216] 0  | 47
+[242,122] Immediately after Military  | Affairs acts, the Prime Minister
+[244,142] may demote one Commander  | to an officer and then appoint  | a Commander from officers in
+[246,172] that army following the rules
+[254,182] for hiring and Nepotism.
+[254,65] Military  | Oversight
+[249,31] Law before Parliament
+[209,216] +5  | 46
+[100,142] Players no longer pay
+[85,152] window taxes. | However, a player with the  | Tax Collector enterprise may
+[86,182] still add a single window tax
+[87,192] exempt from this law as per
+[99,202] the rules on that card.
+[86,50] Window tax
+[110,69] repeal
+[88,31] Law before Parliament
+[126,92] Extra Action | After taking any  | family action(s), you
+[132,125] may buy a luxury.
+[185,216] -5
+=== PAGE 7 ===
+[12,22] Bridge Cards (Fronts)
+[597,763] 7
+[533,757] 63
+[447,533] PRESIDEN T OF
+[459,545] BENGAL
+[399,748] A er a success you may not Trade again this turn.
+[476,674] Success
+[460,691] Fill orders and increase
+[461,700] the Company Balance.
+[421,715] For each
+[420,724] other  | region  | declared.
+[462,711] You gain £1 per order.
+[459,723] Players gain £1 for each
+[509,738] .
+[406,676] Dice Pool
+[413,692] £1
+[403,653] Decide the order of operations.
+[418,664] May take Trade actions:
+[371,757] 62
+[286,532] PRESIDEN T OF
+[297,545] MADRAS
+[237,748] A er a success you may not Trade again this turn.
+[315,674] Success
+[299,691] Fill orders and increase
+[299,700] the Company Balance.
+[260,715] For each
+[258,724] other  | region  | declared.
+[300,711] You gain £1 per order.
+[298,723] Players gain £1 for each
+[348,738] .
+[244,676] Dice Pool
+[251,692] £1
+[241,653] Decide the order of operations.
+[256,664] May take Trade actions:
+[209,757] 61
+[80,653] Decide the order of operations.
+[95,664] May take Trade actions:
+[76,748] A er a success you may not Trade again this turn.
+[153,674] Success
+[137,691] Fill orders and increase
+[138,700] the Company Balance.
+[98,715] For each
+[96,724] other  | region  | declared.
+[139,711] You gain £1 per order.
+[136,723] Players gain £1 for each
+[186,738] .
+[82,676] Dice Pool
+[89,692] £1
+[124,533] PRESIDEN T OF
+[135,545] BOMBAY
+[533,505] 60
+[417,399] May transfer two pieces:
+[397,451] Then, assign Oﬃ  cers-in-Training:
+[403,502] Lastly, appoint Commanders.
+[452,279] MILITARY
+[459,294] AFFAIRS
+[371,505] 59
+[254,404] Fit ships until your oﬃ  ce
+[255,415] has £2 or less remaining:
+[244,492] Place ﬁ tted ships
+[247,503] in any sea zone.
+[336,488] Fit only if all
+[338,495] player ships
+[340,502] are ﬁ tted.
+[250,469] £2 | £3 | £5
+[291,280] MANAGER OF  | SHIPPING
+[209,505] 58
+[140,415] Success | Open one order in a  | region not controlled
+[137,447] by the Company or  | open trade with China.
+[77,400] May take Special Envoy actions:
+[80,470] Then, may transfer two pieces:
+[82,419] Dice Pool
+[89,436] £1
+[127,280] DIRECTOR OF
+[141,293] TRADE
+[533,253] 57
+[402,147] May seek debt up to track max.
+[410,158] Taking more than 3 requires
+[424,169] the Court’s approval.
+[461,188] per
+[396,208] Then, allocate Company Balance.
+[407,223] Add one to  | this oﬃ  ce’s  | attrition roll.
+[437,186] £5
+[448,34] CHAIRMAN
+[371,253] 56
+[234,154] The Company loses its trade  | monopoly. Players may now start a
+[237,174] firm. Clear half (rounding down)
+[236,184] of Company Debt and place the  | Standing marker on the “S” space
+[250,204] on the track. Flip this card.
+[241,220] If this law fails, set it aside.  | The Prime Minister will remain
+[245,240] in power and the value of  | Company shares is advanced.
+[234,70] At the start of a turn, the Prime Minister may call  | a session of Parliament to vote on this law if either
+[239,86] Standing or Debt is on a lined space. If either  | piece is on a space with a star, the session must  | be called. In either case, no policy is proposed.
+[241,115] The initial support
+[241,123] of the law depends
+[239,131] on the status of  | Standing and Debt:
+[238,49] Deregulation
+[239,30] Special Session of Parliament
+[302,121] +2 +6
+[209,253] 55
+[82,97] If passed: The Prime Minister
+[86,108] selects 3 non-extra ships and
+[82,118] 3 officers/regiments. Return  | ships to shipyards or their  | supply. Officers/regiments are
+[91,148] returned to their supplies.
+[72,163] If failed: Roll the storm die and  | resolve a Foreign Invasion event in
+[83,183] the home region(s) associated
+[89,193] with any sea zone shown  | (if none, no invasion occurs).
+[76,54] War Against
+[101,73] France!
+[99,231] T
+[111,230] A
+[122,231] X
+[75,31] Dilemma before Parliament
+[182,216] +1
+=== PAGE 8 ===
+[12,22] Bridge Cards (Fronts)
+[597,763] 8
+[533,757] 72
+[443,532] GOVERNOR OF | HYDERABAD
+[405,733] Lower a er  | each check.
+[473,665] Success
+[477,738] Failure
+[407,653] May take Administer actions:
+[462,707] or
+[455,679] You gain £1 (or £2) and:
+[498,716] for each Tax
+[502,723] a er ﬁ rst.
+[404,667] Initial  | Dice Pool
+[400,687] £2 | 3
+[371,757] 71
+[288,532] GOVERNOR OF
+[291,545] MARATHA
+[243,733] Lower a er  | each check.
+[312,665] Success
+[316,738] Failure
+[245,653] May take Administer actions:
+[301,707] or
+[293,679] You gain £1 (or £2) and:
+[337,716] for each Tax
+[340,723] a er ﬁ rst.
+[243,667] Initial  | Dice Pool
+[238,687] £2 | 3
+[209,757] 70
+[126,532] GOVERNOR OF
+[142,545] DELHI
+[81,733] Lower a er  | each check.
+[150,665] Success
+[154,738] Failure
+[84,653] May take Administer actions:
+[139,707] or
+[132,679] You gain £1 (or £2) and:
+[175,716] for each Tax
+[179,723] a er ﬁ rst.
+[81,667] Initial  | Dice Pool
+[76,687] £2 | 4
+[533,505] 69
+[449,280] GOVERNOR OF
+[461,293] PUNJAB
+[407,400] May take Administer actions:
+[405,481] Lower a er  | each check.
+[473,413] Success
+[477,485] Failure
+[462,454] or
+[455,427] You gain £1 (or £2) and:
+[498,464] for each Tax
+[502,471] a er ﬁ rst.
+[404,415] Initial  | Dice Pool
+[400,435] £2 | 3
+[371,505] 68
+[288,280] GOVERNOR OF
+[298,293] BENGAL
+[243,481] Lower a er  | each check.
+[312,413] Success
+[316,485] Failure
+[245,400] May take Administer actions:
+[301,454] or
+[293,427] You gain £1 (or £2) and:
+[337,464] for each Tax
+[340,471] a er ﬁ rst.
+[243,415] Initial  | Dice Pool
+[238,435] £2 | 4
+[209,505] 67
+[126,280] GOVERNOR OF
+[135,293] MADRAS
+[81,481] Lower a er  | each check.
+[150,413] Success
+[154,485] Failure
+[84,400] May take Administer actions:
+[139,454] or
+[132,427] You gain £1 (or £2) and:
+[175,464] for each Tax
+[179,471] a er ﬁ rst.
+[81,415] Initial  | Dice Pool
+[76,435] £2 | 4
+[533,253] 66
+[449,28] GOVERNOR OF
+[458,40] BOMBAY
+[405,229] Lower a er  | each check.
+[473,161] Success
+[477,233] Failure
+[407,148] May take Administer actions:
+[462,202] or
+[455,175] You gain £1 (or £2) and:
+[498,212] for each Tax
+[502,219] a er ﬁ rst.
+[404,162] Initial  | Dice Pool
+[400,183] £2 | 3
+[371,253] 65
+[246,203] s
+[280,33] SUPERINTENDENT OF | TRADE IN CHINA
+[306,174] Success | Increase Company
+[307,197] Balance by £4 per
+[306,205] export icon in  | controlled regions.
+[265,150] May take one Trade
+[273,161] in China action:
+[311,224] You gain £1 per
+[306,232] export icon in  | controlled regions.
+[244,190] Dice Pool
+[209,253] 64
+[123,27] GOVERNOR
+[131,41] GENERAL
+[74,147] First, increase the Company Balance by
+[75,156] £3 for each Company-controlled region.
+[88,165] Then, may take Govern actions.
+[153,174] Success
+[155,233] Failure
+[131,187] You gain £1 per EIC region.
+[138,209] £2
+[157,246] in each EIC region.
+[81,176] en, for each EIC region either: | Dice Pool
+[88,192] £1
+[73,215] A er a success you
+[76,222] may not Govern
+[78,229] again this turn.
+[75,238] Always add an | in each EIC region  | for each 6 rolled.
+=== PAGE 9 ===
+[12,22] Bridge Cards (Fronts)
+[597,763] 9
+[397,639] Military | Rebuked!
+[412,700] Lower each player’s score  | by half of the sum of their  | officers, Commanders, and  | trophies (rounding down).
+[533,757] 81
+[235,613] Parliament
+[236,633] Exposed!
+[238,665] Lower each player’s score by  | VP for each of their passed law  | tokens. Then, the Prime Minister
+[239,697] lowers their score by VP. | The cartoon on this card captures the public’s
+[240,716] skepticism towards Prime Minister Disraeli’s  | imperial ambitions. The depiction of Disraeli
+[239,732] as the villain Abanazar from an adaptation  | of Aladdin also underlines his Jewish ancestry
+[244,748] in ways that demonstrate how racism  | permeated even anti-imperialist positions. 80
+[73,619] Industry’s  | Greed | Condemned!
+[93,704] Do not score workshops.
+[90,715] If deregulated, do not  | score firm shares or pieces
+[106,736] in Debtor's Prison.
+[209,757] 79
+[402,385] Careless  | Shipbuilders  | indicted!
+[423,456] Lower each player’s  | score by VP for each
+[430,478] of their shipyards.
+[533,505] 78
+[235,385] Court of | directors | blameless!
+[248,459] Treat the value of Company
+[254,470] shares as if the Company
+[264,480] had been successful.
+[209,505] 77 | 76
+[72,317] Company Standing and Debt: Place the
+[81,325] Standing marker on the space above £10  | expectations. Place the Debt marker on  | the 0 space.
+[72,353] Company Treasuries: Place £3 in every
+[81,361] Company treasury.
+[72,373] Passed Laws: Place Military Oversight,
+[81,381] Deregulation (Debtor’s Prison side), and  | Calico Acts near the area of play. Return  | Governor General law to box and place  | its overlay over the Director of Trade.
+[72,418] Starting Regiments: Place 2 regiments in
+[81,426] each Army.
+[72,438] Starting Company Ships: Place 1 Company
+[81,446] Ship in each sea zone.
+[72,458] Company Shares: Place Company share
+[81,466] victory point token (+2 /-2 VP side) in the  | Court of Directors.
+[72,486] Place China oﬃ  ce to right of board. Place
+[81,494] the Bombay/Madras/Bengal control  | tokens in the matching Presidencies.
+[109,247] 1813 | POST MONOPOLY
+[533,253] 75
+[395,64] Company Standing and Debt:
+[395,76] Place the Standing marker on the  | space above £12 expectations.  | Place the Debt marker on the 3  | space. | Company Treasuries: Place £4
+[395,130] in every Company treasury.  | Passed Laws: Place Calico Acts
+[395,154] near the area of play. | Starting Regiments: Place 1
+[395,178] regiment in the Army of Bombay,  | 1 in the Army of Madras, and 1 in  | the Army of Bengal. | Starting Company Ships: Place
+[404,223] 1 Company Ship in East Indian.
+[395,237] Place the Bengal control token in the
+[404,247] Bengal Presidency.
+[417,-6] 1758 | COMPANY UNDER SIEGE
+[371,253] 74
+[234,64] Company Standing and Debt:
+[234,76] Place the Standing marker on the  | space above £10 expectations.  | Place the Debt marker on the 0  | space. | Company Treasuries: Place £3
+[234,130] in every Company treasury.  | Passed Laws: Place Royal
+[234,154] Protection near the area of play. | Starting Regiments: Place 1
+[234,178] regiment in the Army of Bombay,  | 1 in the Army of Madras, and 1 in  | the Army of Bengal. | Starting Company Ships:
+[242,223] None.
+[271,-5] 1710 | EARLY COMPANY
+[209,253] 73
+[126,28] GOVERNOR OF
+[135,40] MYSORE
+[81,229] Lower a er  | each check.
+[150,161] Success
+[154,233] Failure
+[84,148] May take Administer actions:
+[139,202] or
+[132,175] You gain £1 (or £2) and:
+[175,212] for each Tax
+[179,219] a er ﬁ rst.
+[81,162] Initial  | Dice Pool
+[76,183] £2 | 3
+=== PAGE 10 ===
+[12,22] Bridge Cards (Fronts)
+[591,763] 10
+[489,571] 7
+[463,603] Crown Treasury
+[457,625] £0-7
+[454,659] £8-16
+[457,693] £17+
+[327,571] 6
+[289,603] Total Company Shares
+[299,621] 0-6
+[289,645] 0-6  | (Deregulation)
+[299,681] 7-8
+[301,715] 9+
+[166,571] 5
+[135,603] Seas with ≥2 Ships
+[138,625] 0-1
+[143,659] 2
+[143,693] 3
+[488,319] 4
+[450,351] Company Expectations
+[454,365] £4 or
+[462,380] £6
+[462,406] £8
+[456,440] £10+
+[327,319] 3
+[302,351] Company Debt
+[304,372] 0
+[300,406] 1-4
+[301,441] 5+
+[165,319] 2
+[132,351] Presidencies with  | Control of a Region
+[138,382] 0-1
+[143,416] 2
+[143,450] 3
+[489,67] 1
+[450,98] Company Expectations
+[462,120] £4
+[462,154] £6
+[459,188] £8+
+[238,24] Pocket Guide to India
+[272,56] Crisis -1  | , Turmoil,  | Leader +3
+[272,87] Crisis +0  | , Turmoil
+[272,113] Crisis +1  | , Leader +2
+[272,134] Crisis +1  | , Turmoil,  | Leader +2
+[272,160] Crisis +3  | , Turmoil,  | Foreign Invasion
+[272,191] Windfall, Leader +4
+[272,217] Crisis +2  | , Peace
+[272,238] Windfall, Shuffle  | ,  | Peace
+[75,99] The British
+[81,121] Despots of
+[75,143] India! | Lower each player’s score by VP
+[76,177] for each of their Governors or by
+[80,187] VP for the Governor General.
+[76,198] Anyone who had a Governor  | that was removed in Region Loss
+[83,220] on the final turn should lower
+[87,231] their score by VP for each.
+[209,253] 82
+=== PAGE 11 ===
+[12,22] Bridge Cards (Fronts)
+[591,763] 11
+[73,276] Commander  | Actions | First, may purchase local alliances  | with consent of your President  | (using their funds).   en you may  | take Deploy actions.
+[73,355] Choose a legal target.  en, make  | a check.
+[73,401] Next, roll for each oﬃ  cer used and  | remove on a “6.”
+[73,427] If successful, divide loot (see back)  | and take trophies equal to target  | region’s tower levels.  en remove  | any closed orders, clear unrest, and  | form governorship if applicable.
+[73,482] If a catastrophic failure, return half  | (rounding up) of your trophies and  | return the Commander to its supply.
+[486,67] 10
+[470,98] Fitted Ships
+[461,120] 0-5
+[460,154] 6-8
+[462,188] 9+
+[327,67] 9
+[306,98] Crown | Commanders
+[304,130] 0
+[300,164] 1-2
+[304,198] 3
+[165,67] 8
+[132,98] Presidencies with ≥2
+[142,108] Crown Writers
+[142,130] 0
+[138,164] 1-2
+[143,198] 3

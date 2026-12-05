@@ -1,0 +1,24 @@
+{
+  "name": "jc2e-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic rules engine for John Company: Second Edition (CC BY-NC-SA 4.0 source material, non-commercial).",
+  "scripts": {
+    "sync-data": "node scripts/sync-data.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "fuzz": "tsx scripts/fuzz.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}

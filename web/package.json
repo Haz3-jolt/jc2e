@@ -1,0 +1,32 @@
+{
+  "name": "jc2e-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Browser client for the John Company 2e engine.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build:player": "node scripts/build_static.mjs",
+    "preview:player": "node scripts/serve_dist.mjs",
+    "test:fast": "vitest run --exclude 'test/agents_*' --exclude 'test/soak*' --exclude 'test/*_play*' --exclude 'test/table_cinema*' --exclude 'test/playtest_*'",
+    "test:slow": "vitest run agents_ soak _play table_cinema playtest_"
+  },
+  "dependencies": {
+    "preact": "^10.24.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/source-serif-4": "^5.3.1",
+    "@fontsource/libre-caslon-display": "^5.3.0",
+    "@types/node": "^22.0.0",
+    "preact-render-to-string": "^6.5.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}

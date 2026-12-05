@@ -1,0 +1,67 @@
+/* The table: the printed board image, pieces positioned in board points on a scaled stage. Colours of pieces are physical (they do not follow the theme). */
+.table { position: relative; width: 100%; }
+.table-vp {
+  position: relative; width: 100%; aspect-ratio: 2353 / 1191; max-height: calc(100vh - var(--topbar-h, 56px) - 12px);
+  overflow: hidden; background: #e7dcc7; border: 1px solid var(--line); border-radius: 4px; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab;
+}
+@media (max-width: 900px) { .table-vp { aspect-ratio: auto; height: 66svh; } }
+.table-stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.table-img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: block; pointer-events: none; }
+.table-ctl { position: absolute; right: 8px; bottom: 8px; display: flex; flex-direction: column; gap: 4px; z-index: 5; }
+.table-ctl button { width: 34px; min-height: 34px; padding: 0; border: 1px solid #8c703f; background: #1c140f; color: #f0e7d3; border-radius: 2px; cursor: pointer; font: 400 18px/1 "Source Serif 4", Georgia, serif; transition: background-color 160ms, border-color 160ms; }
+.table-ctl button:hover:not(:disabled) { background: #322820; border-color: #d9b165; }
+.table-ctl button:focus-visible { outline: 2px solid #d9b165; outline-offset: 2px; }
+
+/* pieces */
+.t-at { position: absolute; transform: translate(-50%, -50%); pointer-events: auto; line-height: 0; transition: left .55s cubic-bezier(.3,.7,.2,1), top .55s cubic-bezier(.3,.7,.2,1); }
+.t-at.lift { filter: drop-shadow(0 6px 5px rgba(0,0,0,.35)); }
+.t-box { position: absolute; }
+.t-ink { line-height: 1; font-family: var(--serif); font-weight: 700; color: #3a2a1c; pointer-events: none; white-space: nowrap; text-shadow: 0 0 6px #efe6d4, 0 0 2px #efe6d4; }
+@media (prefers-reduced-motion: reduce) { .t-at { transition: none; } }
+
+/* hotspots: the places the current decision lets you pick */
+.t-hot-at { line-height: 1; transition: none; }
+.t-hot { position: relative; display: block; padding: 0; border: 3px solid #b22a1e; background: rgba(178, 42, 30, .16); cursor: pointer; font: inherit; color: #3a0f0a; transform: translate(0, 0); animation: t-pulse 1.6s ease-in-out infinite; }
+.t-hot.dot { width: 58px; height: 58px; border-radius: 50%; }
+.t-hot.rect { border-radius: 6px; }
+.t-hot:hover, .t-hot:focus-visible { background: rgba(178, 42, 30, .34); outline: none; box-shadow: 0 0 0 4px #fff8; }
+.t-hot-label { position: absolute; left: 50%; bottom: calc(100% + 6px); transform: translateX(-50%); background: #1c140f; color: #f0e7d3; font: 600 19px/1.2 "Source Serif 4", Georgia, serif; padding: 4px 10px; border: 1px solid #8c703f; border-radius: 2px; white-space: nowrap; pointer-events: none; }
+@keyframes t-pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(178, 42, 30, .5); } 50% { box-shadow: 0 0 0 12px rgba(178, 42, 30, 0); } }
+@media (prefers-reduced-motion: reduce) { .t-hot { animation: none; } }
+/* the generic .dot (base/ui css: a 9px muted dot) has the same specificity as .t-hot and comes later, so it painted every round hotspot a solid khaki disc over the piece it marks */
+.t-hot.dot, .t-hot.rect { background: rgba(178, 42, 30, .16); }
+.t-hot.dot:hover, .t-hot.dot:focus-visible, .t-hot.rect:hover, .t-hot.rect:focus-visible { background: rgba(178, 42, 30, .34); }
+.t-hot.dot.sm { width: 40px; height: 40px; }
+
+/* review:visual — the printed board is paper in both colour schemes, so every piece standing on it uses the light-scope piece colours
+   (dark ink, light wash, soft shadow); otherwise the ink-only tower/dome/flag art turns cream-on-cream in dark mode and vanishes. */
+.table-stage { --pc-edge: rgba(36, 27, 18, .62); --pc-ink: #241b12; --pc-wash: rgba(255, 250, 235, .55); --pc-shadow: rgba(45, 28, 6, .22); }
+/* review:visual — pieces are absolutely placed inside a zero-size layer root, so the shrink-to-fit box of a token sees 0px available width and
+   the global `.art { max-width: 100% }` (ui.css) collapsed every real token (loot, orders, ships, coins) to 0px. Tokens keep their printed size. */
+.table-stage .art { max-width: none; }
+.t-hot.dot.xs { width: 26px; height: 26px; border-width: 2px; }
+/* hotspot labels: the Hotspots layer sets font-size = 13.5 CSS px / camera scale, so a label reads the same at any zoom; its side is chosen so labels never overlap (hot_labels.ts). */
+.t-hot-label { box-sizing: border-box; padding: .22em .6em; border-radius: 2px; line-height: 1.2; font-size: 20px; z-index: 2; }
+.t-hot-label.at-above { left: 50%; right: auto; top: auto; bottom: calc(100% + .45em); transform: translateX(-50%); }
+.t-hot-label.at-below { left: 50%; right: auto; bottom: auto; top: calc(100% + .45em); transform: translateX(-50%); }
+.t-hot-label.at-in { left: 50%; top: 50%; bottom: auto; transform: translate(-50%, -50%); }
+.t-hot-label.at-right { left: calc(100% + .45em); right: auto; top: 50%; bottom: auto; transform: translateY(-50%); }
+.t-hot-label.at-left { left: auto; right: calc(100% + .45em); top: 50%; bottom: auto; transform: translateY(-50%); }
+/* no free side on screen (a crowd of rings): the label shows on hover / keyboard focus only (the aria-label always says it) */
+.t-hot-label.at-hidden { display: none; }
+.t-hot:hover .t-hot-label.at-hidden, .t-hot:focus-visible .t-hot-label.at-hidden { display: block; left: 50%; right: auto; bottom: calc(100% + .45em); top: auto; transform: translateX(-50%); z-index: 3; }
+.t-hot.dot.xs { width: 26px; height: 26px; }
+/* QA: the label is part of its button, so clicking the label answers like clicking the ring (people click the words) */
+.t-hot .t-hot-label { pointer-events: auto; cursor: pointer; }
+.t-hot .t-hot-label.at-hidden { pointer-events: none; }
+
+/* Round 13, the places a decision lets you pick (owner: "showing highlights on the board also bad ... it looks so ass"): no red rings and no black
+   labels. A pickable piece is lit: a thin gold line and a warm glow that breathes; its words are a slip of parchment that shows only on hover or
+   keyboard focus (the decision sheet already names every choice). */
+.t-hot, .t-hot.dot, .t-hot.rect { border: 2px solid rgb(255 226 150 / .95); background: transparent; color: #2b1d12; box-shadow: 0 0 0 1px rgb(70 40 10 / .35), 0 0 16px 4px rgb(255 200 100 / .55), inset 0 0 10px 2px rgb(255 210 120 / .35); animation: t-glow 2.4s ease-in-out infinite; transition: box-shadow 160ms, border-color 160ms, scale 160ms; }
+.t-hot.rect { border-radius: 2px; }
+.t-hot:hover, .t-hot:focus-visible, .t-hot.dot:hover, .t-hot.dot:focus-visible, .t-hot.rect:hover, .t-hot.rect:focus-visible { background: rgb(255 230 160 / .14); border-color: #fff6dc; box-shadow: 0 0 0 1px rgb(70 40 10 / .45), 0 0 22px 7px rgb(255 205 110 / .8), inset 0 0 12px 3px rgb(255 220 140 / .45); scale: 1.05; outline: none; animation: none; }
+@keyframes t-glow { 0%, 100% { box-shadow: 0 0 0 1px rgb(70 40 10 / .35), 0 0 10px 2px rgb(255 200 100 / .38), inset 0 0 8px 1px rgb(255 210 120 / .25); } 50% { box-shadow: 0 0 0 1px rgb(70 40 10 / .35), 0 0 20px 6px rgb(255 200 100 / .62), inset 0 0 12px 3px rgb(255 210 120 / .4); } }
+.t-hot .t-hot-label, .t-hot .t-hot-label.at-hidden { display: none; background: #efe2c3; color: #2b1d12; border: 0; border-radius: 0; font-weight: 400; box-shadow: 0 6px 14px -6px rgb(0 0 0 / .7); pointer-events: none; }
+.t-hot:hover .t-hot-label, .t-hot:focus-visible .t-hot-label { display: block; }
+@media (prefers-reduced-motion: reduce) { .t-hot, .t-hot.dot, .t-hot.rect { animation: none; } }

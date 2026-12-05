@@ -1,0 +1,7 @@
+/* Card colour tokens (the card faces themselves are real art: see cardart.css). (Owner: cards.) */
+:root { --k-social: #7a4a8a; --k-ship: #2f6a8f; --k-manu: #8a6a2c; --k-black: #3a2f2c; --k-law: var(--accent); --k-spouse: var(--brass); --k-office: #5b5346; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --k-social: #b98bd0; --k-ship: #7fb4d8; --k-manu: #d4b25a; --k-black: #c9b8b0; --k-office: #b0a58f; } }
+:root[data-theme="dark"] { --k-social: #b98bd0; --k-ship: #7fb4d8; --k-manu: #d4b25a; --k-black: #c9b8b0; --k-office: #b0a58f; }
+.kind-spouse { --kc: var(--k-spouse); } .kind-enterprise { --kc: var(--k-office); } .kind-blackmail { --kc: var(--k-black); } .kind-law { --kc: var(--k-law); } .kind-office { --kc: var(--k-office); } .kind-unknown { --kc: var(--muted); }
+.et-social { --kc: var(--k-social); } .et-shipping { --kc: var(--k-ship); } .et-manufacturing { --kc: var(--k-manu); }
+

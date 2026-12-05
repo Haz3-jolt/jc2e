@@ -1,0 +1,8 @@
+/* About & credits modal (components/About.tsx) */
+.about h2 { font-size: 22px; margin: 0 0 6px; padding-right: 32px; }
+.about h3 { font-size: 15px; margin: 16px 0 4px; font-variant: small-caps; letter-spacing: .06em; border-bottom: 1px solid var(--line); padding-bottom: 2px; }
+.about p { margin: 6px 0; line-height: 1.45; }
+.about .about-lead { font-size: 15px; }
+.about-credits { margin: 4px 0; padding-left: 18px; display: flex; flex-direction: column; gap: 3px; }
+.about a { color: var(--accent); text-underline-offset: 2px; overflow-wrap: anywhere; }
+.about a:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; }

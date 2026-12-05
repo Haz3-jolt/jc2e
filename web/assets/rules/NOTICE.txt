@@ -1,0 +1,14 @@
+Rulebook PDFs used by the in-game "look up a rule" popover
+==========================================================
+
+John_Company_Rules.pdf          John Company, Second Edition: Rules of Play (48 pages)
+John_Company_Crown_Handbook.pdf John Company: Crown Handbook, solo and two-player (16 pages)
+
+John Company, Second Edition is by Cole Wehrle (game design, graphic design, research), published by Wehrlegig Games LLC.
+The game and these documents are licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0):
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Changes made: the original print-and-play PDFs (64.6 MB and 23.8 MB) were re-rendered page by page as JPEG images at 130 dpi / 120 dpi
+(about 10 MB and 3 MB) so they load quickly in the browser. Page numbers are unchanged: PDF page N is printed page N. The excerpts quoted
+in the game (web/src/rules/rules_text.ts) are copied word for word from the official text; the plain-language summaries are ours.
+Non-commercial use only; share alike.

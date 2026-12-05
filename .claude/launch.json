@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "jc2e-web", "runtimeExecutable": "node", "runtimeArgs": ["web/serve.mjs"], "port": 5173 }
+  ]
+}

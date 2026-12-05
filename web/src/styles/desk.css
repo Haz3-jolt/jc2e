@@ -1,0 +1,172 @@
+/* The desk: the in-game chrome (top bar, its menus, the Parliament tray, the family strip) in the menu screens' candlelit palette (DESIGN.md, principle 7).
+   `.desk` takes the jc tokens (tokens.css) and maps the old base.css names onto them, so the older component styles inside it turn dark without a rewrite.
+   Specificity: `.tshell .desk` (two classes) beats both the jc token block and :root. */
+
+.tshell .desk {
+  --paper: var(--canvas); --paper-2: var(--surface); --paper-3: var(--raised);
+  --ink: var(--text); --muted: var(--text-2);
+  --line: #41352d; --line-2: #5a4a3d; --rule: var(--line-brass);
+  --accent: var(--accent-text); --accent-ink: #1c1410;
+  --serif: var(--font-text); --sans: var(--font-text);
+  --radius: var(--r); --radius-sm: var(--r);
+  --warn: #f2b95a;
+  color: var(--text);
+  font-family: var(--font-text);
+}
+
+/* ---- Top bar ---- */
+.tshell .desk.topbar.compact { z-index: 950; background: var(--canvas); border-bottom: 1px solid var(--line); box-shadow: 0 1px 0 rgb(0 0 0 / .5); }
+.tshell .desk.topbar .brand b { font: 400 19px / 1 var(--font-display); font-variant: normal; letter-spacing: .02em; color: var(--text); }
+.tshell .desk.topbar .brand-txt .muted { font: 400 13.5px / 1 var(--font-text); color: var(--text-3); }
+.tshell .desk.topbar .brand-seal { opacity: .9; }
+.tshell .desk.topbar .turnctr { font: 400 14.5px / 1 var(--font-text); color: var(--text-2); }
+.tshell .desk.topbar .turnctr b { font: 400 17px / 1 var(--font-display); color: var(--text); margin: 0 1px; }
+.tshell .desk.topbar .btn { min-height: 34px; padding: 0 14px; border: 1px solid var(--line-brass); border-radius: var(--r); background: transparent; color: var(--text); font: 600 14px / 1 var(--font-text); letter-spacing: .02em; box-shadow: none; transition: background-color 160ms, border-color 160ms, color 160ms, transform 90ms var(--ease-settle); }
+.tshell .desk.topbar .btn:hover:not(:disabled) { background: var(--hover); border-color: var(--brass); }
+.tshell .desk.topbar .btn:active:not(:disabled) { transform: scale(.97); }
+.tshell .desk.topbar .btn.ghost { border-color: transparent; color: var(--text-2); }
+.tshell .desk.topbar .btn.ghost:hover:not(:disabled) { background: transparent; color: var(--text); text-decoration: underline; text-decoration-color: var(--line-brass); text-underline-offset: 4px; }
+.tshell .desk.topbar .btn:disabled { opacity: 1; color: var(--text-3); cursor: default; }
+.tshell .desk.topbar .btn[aria-expanded="true"] { background: var(--raised); border-color: var(--brass); }
+.tshell .desk.topbar .btn:focus-visible, .tshell .desk .pbm-btn:focus-visible, .tshell .desk[data-hud] button:focus-visible, .tshell .desk [data-hud] button:focus-visible, .tshell .desk[data-hud] select:focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; }
+
+/* the playback button (Paused / speed): the same quiet bordered word */
+.tshell .desk .pbm-btn { min-height: 34px; padding: 0 12px 0 10px; border: 1px solid var(--line-brass); border-radius: var(--r); background: transparent; color: var(--text); font: 600 14px / 1 var(--font-text); }
+.tshell .desk .pbm-btn:hover, .tshell .desk .pbm-btn.on { background: var(--hover); border-color: var(--brass); }
+.tshell .desk .pbm-btn.warn { border-color: var(--line-brass); color: var(--brass); background: transparent; }
+.tshell .desk .pbm-car { color: var(--text-3); }
+.tshell .desk .pbm-pop { background: var(--surface); border: 1px solid var(--line-brass); border-radius: var(--r); box-shadow: 0 10px 24px -16px rgb(0 0 0 / .9); }
+.tshell .desk .pb-wait { border-radius: var(--r); background: transparent; border-color: var(--line-brass); color: var(--text); font-family: var(--font-text); }
+
+/* ---- The game menu: a short sheet of Caslon words, like the title menu ---- */
+.tshell .desk .menu-pop { width: min(320px, calc(100vw - 24px)); padding: 14px 0 12px; gap: 0; background: var(--surface); border: 1px solid var(--line-brass); border-radius: var(--r); box-shadow: 0 10px 24px -16px rgb(0 0 0 / .9); }
+.desk .menu-body { gap: 0; }
+.desk .menu-list { list-style: none; margin: 0; padding: 0 0 10px; }
+.desk .menu-item { all: unset; box-sizing: border-box; display: block; width: 100%; padding: 7px 22px; cursor: pointer; font: 400 22px / 1.2 var(--font-display); color: var(--text-2); transition: color 160ms, background-color 160ms; }
+.desk .menu-item:hover { color: var(--text); background: var(--hover); }
+.tshell [data-hud] .desk .menu-item:focus-visible, .tshell .desk[data-hud] .menu-item:focus-visible, .desk .menu-item:focus-visible { outline: none; color: var(--text); background: var(--hover); box-shadow: inset 2px 0 0 var(--brass); }
+.desk .menu-item-meta { display: block; margin-top: 2px; font: 400 13.5px / 1.3 var(--font-text); color: var(--text-3); }
+.desk .menu-confirm { margin: 0 22px 12px; padding: 0; border: 0; display: flex; flex-direction: column; gap: 12px; }
+.desk .menu-confirm-q { margin: 0; font: 400 20px / 1.25 var(--font-display); color: var(--text); }
+.desk .menu-confirm-a { display: flex; flex-wrap: wrap; gap: 8px; }
+.tshell .desk .menu-confirm .btn.primary { background: var(--accent-fill, #ae2e2a); border-color: #ae2e2a; color: var(--on-accent); }
+.tshell .desk .menu-confirm .btn.primary:hover { background: #c63d34; border-color: #c63d34; }
+.desk .menu-msg { margin: 0 22px 10px; font: 14px / 1.4 var(--font-text); color: var(--text-2); }
+.desk .menu-body .rules-hint, .desk .menu-body > .small, .desk .menu-body > p:not(.menu-msg) { margin: 0; padding: 4px 22px 0; border-top: 0; font: 13.5px / 1.45 var(--font-text); color: var(--text-3); }
+.desk .menu-more { margin: 10px 22px 0; }
+.desk .menu-more > summary { list-style: none; cursor: pointer; padding: 6px 0; font: 600 14px / 1.3 var(--font-text); text-transform: none; letter-spacing: .01em; color: var(--text-2); }
+.desk .menu-more > summary::-webkit-details-marker { display: none; }
+.desk .menu-more > summary::after { content: ''; display: inline-block; width: 6px; height: 6px; margin: 0 0 3px 9px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform 160ms var(--ease-settle); }
+.desk .menu-more[open] > summary::after { transform: translateY(3px) rotate(-135deg); }
+.desk .menu-more > summary:hover { color: var(--text); }
+.desk .menu-more .menu-k { min-width: 48px; font: 600 13.5px var(--font-text); text-transform: none; letter-spacing: 0; color: var(--text-3); }
+.desk .menu-more select, .desk .menu-more input[type="checkbox"] { accent-color: var(--brass); }
+.desk .menu-more select { min-height: 32px; padding: 0 8px; background: var(--raised); color: var(--text); border: 1px solid var(--line-2); border-radius: var(--r); font: 14px var(--font-text); }
+.desk .menu-more label.check { font: 14px / 1.35 var(--font-text); color: var(--text-2); }
+
+/* ---- The Parliament tray: the loose things on the desk, captioned in italic, no frames ---- */
+/* the Commons: Parliament lies on the green leather of the benches, a gilt tooled line inset (owner, round 9: B) */
+.tshell .tshell-tray.desk { --commons: #1d2a1f; --commons-ink: #e9dcbc; --commons-ink-2: #cfc3a3; --commons-ink-3: #a39878; padding: 26px 30px 30px; background-color: var(--commons); background-image: radial-gradient(ellipse at 30% 20%, rgb(255 255 255 / .04), transparent 60%), radial-gradient(ellipse at 80% 90%, rgb(0 0 0 / .25), transparent 60%); outline: 1px solid color-mix(in oklab, var(--brass) 55%, transparent); outline-offset: -10px; }
+.tshell .tshell-tray.desk::before { content: none; }
+.desk .tray-parl { display: block; padding: 0; background: none; border: 0; box-shadow: none; border-radius: 0; }
+.desk .tray-h { display: flex; align-items: center; gap: 14px; margin: 0 0 18px; font: 400 var(--fs-section) / 1.1 var(--font-display); color: var(--commons-ink, var(--text)); letter-spacing: .01em; }
+.desk .tray-badge { width: 56px; height: auto; flex: none; }
+.desk .tray-h-sub { margin-left: 4px; font: italic 400 15px / 1 var(--font-text); color: var(--commons-ink-2, var(--text-2)); }
+.desk .tray-row { display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: flex-end; }
+.desk .tray-obj { position: relative; margin: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; flex: none; }
+.desk .tray-cap { position: static; display: block; margin: 0; font: italic 400 14.5px / 1.3 var(--font-text); letter-spacing: 0; color: var(--commons-ink-2, var(--text-2)); text-shadow: none; }
+.desk .tray-none { align-self: flex-end; padding-bottom: 2px; color: var(--commons-ink-3, var(--text-3)); }
+.desk .tray-dial { width: min(100%, 210px); }
+.desk .tray-seat { position: absolute; left: -4px; top: -6px; line-height: 0; }
+.desk .tray-opp { width: 170px; line-height: normal; }
+.desk .tray-opp-tile { position: relative; display: block; width: 100%; line-height: 0; }
+.desk .tray-opp .art { border-radius: 2px; box-shadow: 0 2px 6px rgb(0 0 0 / .55); }
+.desk .tray-deck .deck-n { display: none; }
+.desk .tray-laws { padding: 0; }
+
+/* primary actions inside the desk are the one Company red with cream text (the remapped --accent is for text only) */
+.tshell .desk .btn.primary, .tshell .desk button.primary { background: #ae2e2a; border-color: #ae2e2a; color: var(--on-accent); }
+.tshell .desk .btn.primary:hover:not(:disabled), .tshell .desk button.primary:hover:not(:disabled) { background: #c63d34; border-color: #c63d34; color: var(--on-accent); }
+
+/* ---- The family strip along the bottom ---- */
+/* Round 11 (owner: "super bad, the rounded corners, no thematic feeling"): each family is its printed name plate on the dark wood, square, no tabs;
+   Chat and Parliament are Caslon words with a brass underline, like the decisions. */
+.tshell .desk.mini { background: var(--canvas); border-top: 1px solid color-mix(in oklab, var(--brass) 55%, transparent); box-shadow: 0 -10px 24px -12px rgb(0 0 0 / .8); }
+.tshell .desk.mini .matchips { gap: 22px; padding: 4px 6px 0; align-items: center; align-self: center; }
+.tshell .desk.mini .matchip { height: 44px; padding: 0; gap: 6px; border: 0; border-radius: 0; background: none; box-shadow: none; transform: none; color: var(--text); }
+.tshell .desk.mini .matchip::after { display: none; }
+.tshell .desk.mini .matchip-plate { display: block; height: 33px; width: auto; clip-path: inset(2px); filter: drop-shadow(0 2px 3px rgb(0 0 0 / .6)); transition: transform 180ms cubic-bezier(.3, .7, .2, 1); }
+.tshell .desk.mini .matchip-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.tshell .desk.mini .matchip:is(:hover, .up) .matchip-plate { transform: translateY(-2px); }
+.tshell .desk.mini .matchip.me .matchip-plate { outline: 2px solid var(--brass); outline-offset: 0; }
+.tshell .desk.mini .matchip.pinned .matchip-plate { outline: 2px solid var(--brass); outline-offset: 0; box-shadow: 0 0 0 4px rgb(217 177 101 / .35); }
+.tshell .desk.mini .matchip:focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; }
+.tshell .desk.mini .matchip-c { font: italic 400 14px / 1 var(--font-text); color: var(--text-2); }
+.tshell .desk.mini.compact .matchip { height: 40px; padding: 0 4px; }
+.tshell .desk :is(.mini-btn, .chat-btn) { min-height: 0; padding: 4px 2px; border: 0; border-bottom: 1px solid var(--line-brass); border-radius: 0; background: none; box-shadow: none; color: var(--text); font: 400 17px / 1.1 var(--font-display); }
+.tshell .desk :is(.mini-btn, .chat-btn):hover { background: none; color: var(--brass); border-bottom-color: var(--brass); }
+.tshell .desk .chat-btn .chb-i { display: none; }
+.tshell .desk.mini.compact .chat-btn .chb-i { display: block; }
+.tshell .desk .mini-btn.primary { background: none; border-bottom: 2px solid var(--accent); color: var(--text); }
+.tshell .desk .mini-btn.primary:hover { background: none; color: var(--brass); filter: none; }
+.tshell .desk :is(.mini-btn, .chat-btn):focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) { .desk .menu-item, .desk .menu-more > summary::after, .tshell .desk.topbar .btn { transition: none; } }
+
+/* the log drawer's title (wide screens: the panel is only the log now) */
+.desk .dk-title { margin: 0; font: 400 20px / 1 var(--font-display); color: var(--text); }
+.tshell .desk .dk-close { font: 600 14px / 1 var(--font-text); color: var(--text-2); }
+
+/* ---- The log drawer (wide screens), unboxed like the decisions (round 10): the tabs are its title, no frames, no tracked capitals ---- */
+/* Round 11: the drawer is a ledger bound in dark leather, square, with a brass rule inset from its edge */
+.tshell .dock.panel { --dock-ground: #2b1712; border: 0; border-radius: 0; background: #2b1712 radial-gradient(ellipse at 30% 10%, rgb(255 255 255 / .04), transparent 60%); outline: 1px solid color-mix(in oklab, var(--brass) 60%, transparent); outline-offset: -8px; box-shadow: inset 0 0 0 11px #2b1712, inset 0 0 0 12px color-mix(in oklab, var(--brass) 30%, transparent), 0 18px 40px -18px rgb(0 0 0 / .9); }
+.tshell .dock.panel .dock-body { padding: 8px 10px; }
+.tshell .dock.panel :where(*) { text-transform: none; font-variant-caps: normal; letter-spacing: normal; }
+.tshell .dock.panel .dock-bar { gap: 14px; align-items: baseline; padding-bottom: 10px; border-bottom: 1px solid var(--line); background: none; }
+.tshell .dock.panel .dock-bar .tabs { display: flex; gap: 18px; margin: 0; padding: 0; border: 0; background: none; }
+.tshell .dock.panel .tabs button { all: unset; cursor: pointer; padding: 4px 0 5px; font: 400 21px / 1.1 var(--font-display); color: var(--text-3); border-bottom: 2px solid transparent; transition: color 160ms, border-color 160ms; }
+.tshell .dock.panel .tabs button:hover { color: var(--text); }
+.tshell .dock.panel .tabs button.on { color: var(--text); border-bottom-color: var(--brass); }
+.tshell .dock.panel .tabs button:focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; }
+.tshell .dock.panel .dk-close { all: unset; cursor: pointer; font: 400 16px / 1 var(--font-display); color: var(--text-2); border-bottom: 1px solid var(--line); padding-bottom: 2px; }
+.tshell .dock.panel .dk-close:hover { color: var(--brass); border-color: var(--brass); }
+.tshell .dock.panel .dk-act { display: none; }
+/* the guide: two quiet lines, no box */
+.tshell .dock.panel .guide { margin: 12px 0 14px; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+.tshell .dock.panel .gd-title, .tshell .dock.panel .gd-kicker { font: italic 400 14px / 1.3 var(--font-text); color: var(--text-3); }
+.tshell .dock.panel .guide .btn { padding: 0 0 1px; min-height: 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; font: 400 15px / 1.2 var(--font-display); color: var(--text-2); }
+.tshell .dock.panel .guide .btn:hover:not(:disabled) { color: var(--brass); border-color: var(--brass); background: none; }
+/* the log itself: no panel frame; its "Chronicle" heading repeats the tab */
+.tshell .dock.panel .panel.log { padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+.tshell .dock.panel .panel.log > h2 { display: none; }
+.tshell .dock.panel :is(.log-search, .panel.log select) { padding: 6px 2px; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; color: var(--text); font: 400 15px / 1.3 var(--font-text); }
+.tshell .dock.panel :is(.log-search, .panel.log select):focus { outline: none; border-bottom-color: var(--brass); }
+/* sticky: it needs the drawer's own ground under it, or the lines scrolling beneath show through */
+.tshell .dock.panel .log-turn { background: var(--dock-ground, var(--surface)); font: 400 19px / 1.2 var(--font-display); color: var(--brass); }
+.tshell .dock.panel .log-turn .muted { color: var(--text-3); }
+.tshell .dock.panel .log-ghead { font: 400 15px / 1.3 var(--font-display); color: var(--text-2); }
+
+/* ---- The Trade tab inside the ledger (round 11 audit): no panel, no tiles, no segmented box, no striped notes; words and hairlines like the log ---- */
+.tshell .tsheet .panel.trade :where(*) { text-transform: none; font-variant-caps: normal; letter-spacing: normal; }
+.tshell :is(.dock.panel, .tsheet) .panel.trade { padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+.tshell :is(.dock.panel, .tsheet) .panel.trade > h2 { display: none; }
+.tshell :is(.dock.panel, .tsheet) .panel.trade .vsection-title { margin: 18px 0 8px; padding: 0; border: 0; letter-spacing: normal; text-transform: none; font-variant-caps: normal; font: 400 16px / 1.3 var(--font-display); color: var(--text-2); }
+.tshell :is(.dock.panel, .tsheet) .panel.trade .seg { gap: 18px; margin: 14px 0 4px; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; }
+.tshell :is(.dock.panel, .tsheet) .panel.trade .seg button { all: unset; flex: none; cursor: pointer; padding: 4px 0 5px; margin-bottom: -1px; font: 400 17px / 1.1 var(--font-display); color: var(--text-3); border-bottom: 2px solid transparent; transition: color 160ms, border-color 160ms; }
+.tshell :is(.dock.panel, .tsheet) .panel.trade .seg button:hover { color: var(--text); }
+.tshell :is(.dock.panel, .tsheet) .panel.trade .seg button.on { color: var(--text); border-bottom-color: var(--brass); }
+.tshell :is(.dock.panel, .tsheet) .panel.trade .seg button:focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; }
+.tshell :is(.dock.panel, .tsheet) .panel.trade .seg button.on .tr-dot { background: var(--brass); }
+.tshell :is(.dock.panel, .tsheet) .panel.trade .tr-people { gap: 4px 14px; }
+.tshell :is(.dock.panel, .tsheet) .panel.trade .tr-person { padding: 4px 0 6px; border: 0; border-bottom: 1px solid transparent; border-radius: 0; background: none; box-shadow: none; }
+.tshell :is(.dock.panel, .tsheet) .panel.trade .tr-person:hover:not(:disabled) { border-bottom-color: var(--line-brass); }
+.tshell :is(.dock.panel, .tsheet) .panel.trade .tr-person.on { background: none; box-shadow: none; border-bottom: 2px solid var(--brass); }
+.tshell :is(.dock.panel, .tsheet) .panel.trade .tr-person b { font: 400 15px / 1.2 var(--font-display); }
+.tshell :is(.dock.panel, .tsheet) .panel.trade .tr-person-sub { font: italic 400 13px / 1.2 var(--font-text); color: var(--text-3); }
+.tshell :is(.dock.panel, .tsheet) .panel.trade :is(.tr-note, .tr-undo, .ch-summary) { padding: 0; border: 0; background: none; font: italic 400 14px / 1.45 var(--font-text); color: var(--text-2); }
+.tshell :is(.dock.panel, .tsheet) .panel.trade :is(select, input.ch-ask-text) { padding: 6px 2px; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; color: var(--text); font: 400 15px / 1.3 var(--font-text); }
+.tshell :is(.dock.panel, .tsheet) .panel.trade :is(select, input.ch-ask-text):focus { outline: none; border-bottom-color: var(--brass); }
+.tshell :is(.dock.panel, .tsheet) .panel.trade .btn.primary { padding: 6px 2px; border: 0; border-bottom: 2px solid var(--accent); border-radius: 0; background: none; color: var(--text); font: 400 18px / 1.2 var(--font-display); }
+.tshell :is(.dock.panel, .tsheet) .panel.trade .btn.primary:hover:not(:disabled) { background: none; color: var(--brass); }
+.tshell :is(.dock.panel, .tsheet) .panel.trade .tr-adv { border-top: 1px solid var(--line); }
+.tshell :is(.dock.panel, .tsheet) .panel.trade summary { font: italic 400 14px / 1.4 var(--font-text); color: var(--text-3); }

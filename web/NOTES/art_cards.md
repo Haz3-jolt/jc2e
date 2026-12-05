@@ -1,0 +1,29 @@
+# art_cards — real card art everywhere a card appears
+
+Owner files: `components/Cards.tsx`, `components/CardParts.tsx` (new), `components/CardViewer.tsx` (new), `lib/cardfaces.ts` (new), `styles/cardart.css`, `styles/cardviewer.css`, `styles/cards.css` (now only colour tokens), `components/ParliamentPanel.tsx`, `views/cards_parts.tsx`, `cards_misc.tsx`, `cards_offers.tsx`, `views/parl_law.tsx`; the passed-laws / London Season / law-deck sections of `CompanyPanel.tsx`; the enterprises / spouses / blackmail / promise sections of `PlayerMats.tsx`. Tests: `test/cards_art.test.tsx`. Appended one export to `lib/assets.ts` (`manifestRaw`, used to read `_cards_by_engine_id.back_of`).
+
+## Building blocks (import from `components/Cards.tsx` or `components/CardParts.tsx`)
+* `CardThumb({ id, size, faceDown?, showBack?, stamp?, note?, selected?, dim?, inert?, onClick?, set?, index?, setLabel?, title? })` — one real card. `id` is any engine id: `law_*`, `spouse_*`, `ent_*`, `bm_*`, office ids (`chairman`, `governor_bombay`…), enterprise ids (`ship:Atlas`, `ws:3`, `lx:2`) or `promise_<family>_<kind>`. `size` = `xs|sm|md|lg|xl` (portrait width 32/50/78/118/176 px) or a px number; landscape (Mini) cards use the same long edge (x1.42 width). Always a `<button>` that opens the viewer on `set` (default: just this card), unless `inert` or `faceDown`. Width, `aspect-ratio` and the img size are set up front (no layout shift; the aspect is known from the id before the manifest loads). Rules text = `title` tooltip + `aria-label`; images <= 130 px wide use `assets/cards/t/*.webp` thumbnails (240 px, made by `scripts/assets/card_thumbs.py`, falls back to the full file on error).
+* `CardRow({ cards: StackCard[], size, label, empty, onPick })` — wrapping row. `CardStack({ …, overlap })` — overlapping hand: each card shows `1 - overlap` of itself at rest, squeezes further to fit narrow panels, hovered/focused card rises to the front. `StackCard = { id, faceDown?, backKind?, showBack?, stamp?, note?, title?, selected?, dim? }`. Both build the viewer set from the face-up entries (face-down ones are skipped, never revealed).
+* `DeckPile({ kind: 'blackmail'|'prestige'|'law', count, label, discard?, size })` — real card back as a pile with a count.
+* `CardView` (props unchanged): a real face (`lg`) or, with `compact`, a small thumbnail; `faceDown` shows the real blackmail back and never renders the id; `full` adds the rules text under it. `CardModal` (opened by `ui.modal {kind:'card'}`): face + rules + facts + where the card is now; "Enlarge" closes the modal and opens the viewer.
+* `openCardViewer(cards, index?, label?)` / `closeCardViewer()` — the full-screen viewer; it mounts itself on `document.body`, no shell wiring. Real face, "Turn over" to the real back (blackmail, prestige, law, office, promise, luxury, workshop; not shipyards: their back is the same card), previous/next in the set (arrows, swipe, thumb strip), keys: ← → F + − 0 Esc, wheel / pinch / double-click zoom up to 5x, drag to pan, Tab trapped, focus restored. Sidebar = name, kind, engine rules text, printed-number facts with real icons, note, where the card is now.
+* `lib/cardfaces.ts` — pure mapping: `cardKind`, `faceKey`, `backKey`, `isLandscape`, `cardAspect`, `cardTitle`, `cardText`, `cardLabel`, `cardFacts` (icon names, no emoji), `whereIsCard`, `PROMISE_INFO`, `promiseCardId(state, promise)`, `familyOf(state, player)` (delegates to `lib/families.ts`).
+
+## What changed on screen
+* Company panel: laws in force = real law cards as a fan (hover raises, click opens the viewer paging through all laws in force); the law on the floor + the real law-deck back with count; London Season Display = real faces, blackmail on the real blackmail back, prestige deck pile.
+* Family mats: shipyards by ship name (landscape faces, "fatigued/orphaned" stamp, fitting/zone in tooltip + viewer note + a one-line caption), workshops (real back when invested), luxuries, prestige enterprises, spouses; blackmail (real face for played / owner / peeked, real back otherwise); promise cards grouped per counterparty, real face per family + kind (held vs guaranteed, the latter dimmed).
+* Parliament: `parl_law` / `parl_old_ideas` show the drawn laws as real cards (printed dilemma banner, support, icon and text) with the dial result and one button under each; the Deregulation call shows the real card; `ParliamentPanel` (vote in progress) shows the real law next to its support; "laws already in effect" is a CardStack.
+* Blackmail / spouse offers (`cards_*`): real face beside the plain-language rules; scandal targets and forced-trade items get the real office / shipyard / workshop / blackmail card next to the choice; promise-choose shows each promise card.
+
+## Decisions / caveats
+* Promise-card families: the engine has none; `familyOf` uses `lib/families.ts` (`familyOfPlayer`), cosmetic only.
+* Dark mode: the art stays light on its own printed stock (fixed `#e7dec3` placeholder, drop shadow on the alpha corners); the viewer is a dark baize table with a parchment sidebar in both themes.
+* The viewer is independent of `Modals.tsx` (its own focus trap); `CardModal` closes the modal before opening it so the two traps do not fight.
+* Missing art falls back to a plain printed-style placeholder (title only) / the old text card in `parl_law`; the rules text is always in `title` / `aria-label` / `.cart-sr`.
+* `FAMILY_ACTION_ICON` (emoji) is still exported from `Cards.tsx` for the family-action row owned by another agent.
+
+## Known gaps / ideas
+* Viewer pages only through the set of the stack that was clicked (e.g. laws in force), not across a player's whole tableau.
+* Many promise cards from one counterparty fan out narrowly (min sliver 17% of the card); hover/click reveals.
+* Thumbnails are 4.5 MB for 326 cards; regenerate with `scripts/assets/card_thumbs.py` after any card re-extraction.

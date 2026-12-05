@@ -1,0 +1,48 @@
+/* Chronicle (LogPanel) and notices (Toasts): a printed ledger, plain rules, small caps, real marks. */
+.log { position: relative; display: flex; flex-direction: column; gap: 6px; }
+.log-filters { display: flex; gap: 6px; } .log-search { flex: 1; min-width: 0; } .log-filters select { max-width: 46%; }
+.log-fams { display: flex; flex-wrap: wrap; gap: 2px 12px; align-items: center; }
+.log-fam { display: inline-flex; align-items: center; gap: 5px; padding: 1px 0; border: 0; border-bottom: 2px solid transparent; background: transparent; cursor: pointer; font: 600 12px var(--serif); letter-spacing: .03em; color: var(--muted); }
+.log-fam:hover { color: var(--ink); }
+.log-fam.on { border-bottom-color: var(--pc); color: var(--ink); }
+.log-clear { padding: 1px 8px; font-size: 12px; }
+.log .log-body { max-height: 62vh; min-height: 140px; overflow: auto; padding-right: 2px; scroll-behavior: auto; }
+.log-turn { position: sticky; top: 0; z-index: 2; margin: 10px 0 2px; padding: 2px 0; font: 700 14px var(--serif); font-variant: small-caps; letter-spacing: .06em; color: var(--accent); background: var(--paper-2); border-bottom: 1px solid var(--accent); }
+.log-turn:first-child { margin-top: 0; }
+.log-group { margin: 2px 0; }
+.log-ghead { display: flex; align-items: center; gap: 6px; width: 100%; padding: 3px 4px; background: transparent; border: 0; border-radius: 0; text-align: left; cursor: pointer; color: var(--muted); font: 700 11px var(--serif); font-variant: small-caps; text-transform: lowercase; letter-spacing: .12em; }
+.log-ghead:hover { background: var(--paper); color: var(--ink); }
+.log-group.open > .log-ghead { color: var(--ink); } .log-ghead .gname { flex: 1; } .chev { width: 10px; }
+.log-list { list-style: none; margin: 0 0 4px; padding: 0 0 0 4px; border-left: 1px solid var(--line-2); }
+.log-line { display: flex; gap: 7px; align-items: center; padding: 3px 4px 3px 6px; font-size: 12.5px; line-height: 1.35; border-bottom: 1px dotted var(--line); overflow-wrap: anywhere; }
+.log-line .logmark { align-self: flex-start; margin-top: 1px; }
+.log-tx { min-width: 0; flex: 1; }
+.pname { font-weight: 700; color: color-mix(in srgb, var(--pc) 78%, var(--ink)); }
+.lmoney { font-weight: 700; font-variant-numeric: tabular-nums; color: inherit; white-space: nowrap; }
+.lmoney .money { font-weight: 700; }
+.l-place { font-weight: 600; } .l-office { font-style: italic; }
+.log-dice { display: flex; align-items: center; gap: 4px 10px; flex-wrap: wrap; }
+.log-res { font: 700 11px var(--serif); font-variant: small-caps; letter-spacing: .08em; padding: 0 6px; border: 1px solid currentColor; }
+.log-res.r-success { color: var(--ok); } .log-res.r-failure { color: var(--warn); } .log-res.r-catastrophe { color: var(--bad); }
+.k-event, .k-war { background: color-mix(in srgb, var(--warn) 7%, transparent); }
+.k-war .log-tx { color: color-mix(in srgb, var(--bad) 60%, var(--ink)); }
+.k-standing { background: color-mix(in srgb, var(--brass) 12%, transparent); font-weight: 600; }
+.k-law { background: color-mix(in srgb, var(--accent) 5%, transparent); }
+.log-empty { padding: 10px 4px; margin: 0; }
+.log-jump { position: absolute; right: 14px; bottom: 14px; box-shadow: var(--shadow); background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-size: 12px; padding: 4px 10px; border-radius: 2px; }
+
+/* Notices: little printed slips */
+.toasts { position: fixed; z-index: 50; left: 12px; bottom: 12px; width: min(380px, calc(100vw - 24px)); display: flex; flex-direction: column; gap: 6px; align-items: flex-start; pointer-events: none; }
+.toasts > * { pointer-events: auto; }
+.toast { display: flex; gap: 9px; align-items: flex-start; width: 100%; padding: 7px 8px 7px 9px; background: var(--paper-2); border: 1px solid var(--line-2); border-left: 3px solid var(--brass); border-radius: 2px; box-shadow: var(--shadow); animation: toast-in .22s ease-out; font-size: 13px; }
+.toast.tone-good { border-left-color: var(--ok); } .toast.tone-bad { border-left-color: var(--bad); } .toast.tone-warn { border-left-color: var(--warn); }
+.toast .logmark { margin-top: 1px; }
+.toast-tx { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.toast-dice { margin-top: 4px; }
+.toast-x { background: transparent; border: 0; color: var(--muted); cursor: pointer; padding: 6px 10px; margin: -6px -4px -6px 0; font-size: 16px; line-height: 1; } .toast-x:hover { color: var(--ink); }
+.toast-hist-btn { padding: 2px 10px; border-radius: 2px; box-shadow: var(--shadow); font: 600 12px var(--serif); font-variant: small-caps; letter-spacing: .08em; }
+.toast-history { width: 100%; max-height: 40vh; overflow: auto; }
+.toast-hhead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+.toast-h { display: flex; gap: 7px; align-items: center; flex-wrap: wrap; padding: 3px 0 3px 6px; border-left: 2px solid var(--line-2); margin: 2px 0; font-size: 12.5px; } .toast-h.tone-good { border-color: var(--ok); } .toast-h.tone-bad { border-color: var(--bad); }
+@keyframes toast-in { from { opacity: 0; transform: translateY(8px); } }
+@media (max-width: 760px) { .toasts { left: 8px; bottom: 8px; width: calc(100vw - 16px); } }

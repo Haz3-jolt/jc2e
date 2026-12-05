@@ -1,0 +1,337 @@
+{
+ "setup_draft": [
+  "setup_draft-1.json",
+  "setup_draft-2.json",
+  "setup_draft-3.json"
+ ],
+ "family_action": [
+  "family_action-1.json",
+  "family_action-2.json",
+  "family_action-3.json"
+ ],
+ "ops_chairman_action": [
+  "ops_chairman_action-1.json",
+  "ops_chairman_action-2.json",
+  "ops_chairman_action-3.json"
+ ],
+ "ops_shipping_action": [
+  "ops_shipping_action-1.json",
+  "ops_shipping_action-2.json",
+  "ops_shipping_action-3.json"
+ ],
+ "ops_military_transfer": [
+  "ops_military_transfer-1.json",
+  "ops_military_transfer-2.json",
+  "ops_military_transfer-3.json"
+ ],
+ "pres_next": [
+  "pres_next-1.json",
+  "pres_next-2.json",
+  "pres_next-3.json"
+ ],
+ "pres_alliance": [
+  "pres_alliance-1.json",
+  "pres_alliance-2.json",
+  "pres_alliance-3.json"
+ ],
+ "pres_trade_spend": [
+  "pres_trade_spend-1.json",
+  "pres_trade_spend-2.json",
+  "pres_trade_spend-3.json"
+ ],
+ "cards_reroll_offer": [
+  "cards_reroll_offer-1.json",
+  "cards_reroll_offer-2.json",
+  "cards_reroll_offer-3.json"
+ ],
+ "pres_alliance_consent": [
+  "pres_alliance_consent-1.json",
+  "pres_alliance_consent-2.json",
+  "pres_alliance_consent-3.json"
+ ],
+ "pres_deploy": [
+  "pres_deploy-1.json",
+  "pres_deploy-2.json",
+  "pres_deploy-3.json"
+ ],
+ "parl_policy": [
+  "parl_policy-1.json",
+  "parl_policy-2.json",
+  "parl_policy-3.json"
+ ],
+ "parl_vote": [
+  "parl_vote-1.json",
+  "parl_vote-2.json",
+  "parl_vote-3.json"
+ ],
+ "parl_coalition": [
+  "parl_coalition-1.json",
+  "parl_coalition-2.json",
+  "parl_coalition-3.json"
+ ],
+ "parl_continue": [
+  "parl_continue-1.json",
+  "parl_continue-2.json",
+  "parl_continue-3.json"
+ ],
+ "parl_tax_return": [
+  "parl_tax_return-1.json",
+  "parl_tax_return-2.json",
+  "parl_tax_return-3.json"
+ ],
+ "hiring_pick": [
+  "hiring_pick-1.json",
+  "hiring_pick-2.json",
+  "hiring_pick-3.json"
+ ],
+ "ops_director_action": [
+  "ops_director_action-1.json",
+  "ops_director_action-2.json",
+  "ops_director_action-3.json"
+ ],
+ "ops_director_envoy": [
+  "ops_director_envoy-1.json",
+  "ops_director_envoy-2.json",
+  "ops_director_envoy-3.json"
+ ],
+ "pres_deploy_pieces": [
+  "pres_deploy_pieces-1.json",
+  "pres_deploy_pieces-2.json",
+  "pres_deploy_pieces-3.json"
+ ],
+ "parl_law": [
+  "parl_law-1.json",
+  "parl_law-2.json",
+  "parl_law-3.json"
+ ],
+ "london_retire": [
+  "london_retire-1.json",
+  "london_retire-2.json",
+  "london_retire-3.json"
+ ],
+ "hiring_consent": [
+  "hiring_consent-1.json",
+  "hiring_consent-2.json",
+  "hiring_consent-3.json"
+ ],
+ "ops_director_transfer": [
+  "ops_director_transfer-1.json",
+  "ops_director_transfer-2.json",
+  "ops_director_transfer-3.json"
+ ],
+ "pres_trade_regions": [
+  "pres_trade_regions-1.json",
+  "pres_trade_regions-2.json",
+  "pres_trade_regions-3.json"
+ ],
+ "pres_trade_place": [
+  "pres_trade_place-1.json",
+  "pres_trade_place-2.json",
+  "pres_trade_place-3.json"
+ ],
+ "ops_military_assign": [
+  "ops_military_assign-1.json",
+  "ops_military_assign-2.json",
+  "ops_military_assign-3.json"
+ ],
+ "pres_admin_choose": [
+  "pres_admin_choose-1.json",
+  "pres_admin_choose-2.json",
+  "pres_admin_choose-3.json"
+ ],
+ "pres_admin": [
+  "pres_admin-1.json",
+  "pres_admin-2.json",
+  "pres_admin-3.json"
+ ],
+ "firms_action": [
+  "firms_action-1.json",
+  "firms_action-2.json",
+  "firms_action-3.json"
+ ],
+ "firms_consent": [
+  "firms_consent-1.json",
+  "firms_consent-2.json",
+  "firms_consent-3.json"
+ ],
+ "firms_strategy": [
+  "firms_strategy-1.json",
+  "firms_strategy-2.json",
+  "firms_strategy-3.json"
+ ],
+ "ops_gg_action": [
+  "ops_gg_action-1.json",
+  "ops_gg_action-2.json",
+  "ops_gg_action-3.json"
+ ],
+ "ops_gg_choice": [
+  "ops_gg_choice-1.json",
+  "ops_gg_choice-2.json",
+  "ops_gg_choice-3.json"
+ ],
+ "parl_mo_demote": [
+  "parl_mo_demote-1.json",
+  "parl_mo_demote-2.json",
+  "parl_mo_demote-3.json"
+ ],
+ "ops_chairman_consent": [
+  "ops_chairman_consent-1.json",
+  "ops_chairman_consent-2.json",
+  "ops_chairman_consent-3.json"
+ ],
+ "ops_military_commander": [
+  "ops_military_commander-1.json",
+  "ops_military_commander-2.json",
+  "ops_military_commander-3.json"
+ ],
+ "parl_mo_appoint": [
+  "parl_mo_appoint-1.json",
+  "parl_mo_appoint-2.json",
+  "parl_mo_appoint-3.json"
+ ],
+ "parl_mo_consent": [
+  "parl_mo_consent-1.json",
+  "parl_mo_consent-2.json",
+  "parl_mo_consent-3.json"
+ ],
+ "ops_china_action": [
+  "ops_china_action-1.json",
+  "ops_china_action-2.json",
+  "ops_china_action-3.json"
+ ],
+ "crown_setup_keep": [
+  "crown_setup_keep-1.json",
+  "crown_setup_keep-2.json",
+  "crown_setup_keep-3.json"
+ ],
+ "crown_favor": [
+  "crown_favor-1.json",
+  "crown_favor-2.json",
+  "crown_favor-3.json"
+ ],
+ "econ_dividends": [
+  "econ_dividends-1.json",
+  "econ_dividends-2.json",
+  "econ_dividends-3.json"
+ ],
+ "hiring_vote": [
+  "hiring_vote-1.json",
+  "hiring_vote-2.json",
+  "hiring_vote-3.json"
+ ],
+ "parl_fail_policy": [
+  "parl_fail_policy-1.json",
+  "parl_fail_policy-2.json",
+  "parl_fail_policy-3.json"
+ ],
+ "parl_window_return": [
+  "parl_window_return-1.json",
+  "parl_window_return-2.json",
+  "parl_window_return-3.json"
+ ],
+ "london_prestige": [
+  "london_prestige-1.json",
+  "london_prestige-2.json",
+  "london_prestige-3.json"
+ ],
+ "firms_emergency": [
+  "firms_emergency-1.json",
+  "firms_emergency-2.json",
+  "firms_emergency-3.json"
+ ],
+ "events_defend": [
+  "events_defend-1.json",
+  "events_defend-2.json",
+  "events_defend-3.json"
+ ],
+ "econ_royal_protection": [
+  "econ_royal_protection-1.json",
+  "econ_royal_protection-2.json",
+  "econ_royal_protection-3.json"
+ ],
+ "parl_special_call": [
+  "parl_special_call-1.json",
+  "parl_special_call-2.json",
+  "parl_special_call-3.json"
+ ],
+ "hiring_fallback": [
+  "hiring_fallback-1.json",
+  "hiring_fallback-2.json",
+  "hiring_fallback-3.json"
+ ],
+ "crown_choose": [
+  "crown_choose-1.json",
+  "crown_choose-2.json",
+  "crown_choose-3.json"
+ ],
+ "econ_upkeep": [
+  "econ_upkeep-1.json",
+  "econ_upkeep-2.json",
+  "econ_upkeep-3.json"
+ ],
+ "cards_fraud_offer": [
+  "cards_fraud_offer-1.json",
+  "cards_fraud_offer-2.json",
+  "cards_fraud_offer-3.json"
+ ],
+ "parl_war_ship": [
+  "parl_war_ship-1.json",
+  "parl_war_ship-2.json",
+  "parl_war_ship-3.json"
+ ],
+ "parl_war_army": [
+  "parl_war_army-1.json",
+  "parl_war_army-2.json",
+  "parl_war_army-3.json"
+ ],
+ "firms_dividend": [
+  "firms_dividend-1.json",
+  "firms_dividend-2.json",
+  "firms_dividend-3.json"
+ ],
+ "firms_special_retire": [
+  "firms_special_retire-1.json",
+  "firms_special_retire-2.json",
+  "firms_special_retire-3.json"
+ ],
+ "parl_boc": [
+  "parl_boc-1.json",
+  "parl_boc-2.json",
+  "parl_boc-3.json"
+ ],
+ "cards_cancel_offer": [
+  "cards_cancel_offer-1.json",
+  "cards_cancel_offer-2.json",
+  "cards_cancel_offer-3.json"
+ ],
+ "parl_power_swap": [
+  "parl_power_swap-1.json",
+  "parl_power_swap-2.json",
+  "parl_power_swap-3.json"
+ ],
+ "parl_impeach_pick": [
+  "parl_impeach_pick-1.json",
+  "parl_impeach_pick-2.json",
+  "parl_impeach_pick-3.json"
+ ],
+ "pres_trade_tie": [
+  "pres_trade_tie-1.json",
+  "pres_trade_tie-2.json",
+  "pres_trade_tie-3.json"
+ ],
+ "parl_old_ideas": [
+  "parl_old_ideas-1.json",
+  "parl_old_ideas-2.json",
+  "parl_old_ideas-3.json"
+ ],
+ "cards_scandal_take": [
+  "cards_scandal_take-1.json",
+  "cards_scandal_take-2.json",
+  "cards_scandal_take-3.json"
+ ],
+ "cards_force_trade": [
+  "cards_force_trade-1.json",
+  "cards_force_trade-2.json",
+  "cards_force_trade-3.json"
+ ]
+}

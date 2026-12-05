@@ -1,0 +1,130 @@
+{
+  "prizes": [
+    {"id": "prize_1", "position_top_to_bottom": 1, "location": "far left of board, topmost of five prize boxes", "purchase_cost": 2, "victory_points": null, "upkeep": null, "window_tax_icons": 0, "notes": "Image shows only the cost circle (£2); no upkeep circle, no window icon and no VP diamond printed. Treated as 0 upkeep / 0 VP printed-absent."},
+    {"id": "prize_2", "position_top_to_bottom": 2, "location": "far left of board, 2nd prize box", "purchase_cost": 4, "victory_points": 2, "upkeep": 1, "window_tax_icons": 1},
+    {"id": "prize_3", "position_top_to_bottom": 3, "location": "far left of board, 3rd prize box", "purchase_cost": 8, "victory_points": 4, "upkeep": 2, "window_tax_icons": 2},
+    {"id": "prize_4", "position_top_to_bottom": 4, "location": "far left of board, 4th prize box", "purchase_cost": 14, "victory_points": 8, "upkeep": 3, "window_tax_icons": 3},
+    {"id": "prize_5", "position_top_to_bottom": 5, "location": "far left of board, bottom (5th) prize box", "purchase_cost": 20, "victory_points": 12, "upkeep": 4, "window_tax_icons": 4}
+  ],
+  "prize_rules": {
+    "retire": "Pay cost (top-left of box), move pensioner to the box, gain the printed VP.",
+    "upkeep": "Paid per family member on the prize in Upkeep and Refresh (upkeep printed right of cost). If unpaid, return the member and lose that prize's VP.",
+    "window_tax": "Window icons on the prize are paid on window-tax policy results (Parliament Meets)."
+  },
+  "standing_track": [
+    {"index": 0, "id": "standing_f", "type": "failure", "expectation": null, "notes": "Black F space. Marker reaching it = Company failure; game ends, go to Final Scoring."},
+    {"index": 1, "id": "standing_1", "type": "lined_star", "expectation": 4, "notes": "Lined and starred: Prime Minister MUST call Deregulation special session (1758 and long 1710) when Standing or Debt is on a starred space."},
+    {"index": 2, "id": "standing_2", "type": "lined", "expectation": 6},
+    {"index": 3, "id": "standing_3", "type": "lined", "expectation": 8},
+    {"index": 4, "id": "standing_4", "type": "special_s", "expectation": 10, "notes": "Space marked S; Standing placed here after Deregulation passes. Also the starting space (\"above the £10 expectations\")."},
+    {"index": 5, "id": "standing_5", "type": "plain", "expectation": 12},
+    {"index": 6, "id": "standing_6", "type": "plain", "expectation": 14},
+    {"index": 7, "id": "standing_7", "type": "plain", "expectation": 16}
+  ],
+  "standing_rules": {
+    "start_space": "standing_4 (above £10 expectations)",
+    "lowers": [
+      "1-2 emergency loans this turn: lower 1 space left",
+      "3 or more emergency loans this turn: lower 2 spaces left",
+      "Balance less than expectations after expenses: lower 1 space left",
+      "Region loss: lower 1 space for the first region lost this turn, then 2 more for the second, etc. (per rules text: 'additional 2 spaces')"
+    ],
+    "raises": ["Dividends paid exceed expectations: advance 1 space right"],
+    "lined_spaces": ["standing_1", "standing_2", "standing_3"],
+    "starred_spaces": ["standing_1"]
+  },
+  "debt_track": [
+    {"index": 0, "type": "plain"},
+    {"index": 1, "type": "plain"},
+    {"index": 2, "type": "plain"},
+    {"index": 3, "type": "plain"},
+    {"index": 4, "type": "plain"},
+    {"index": 5, "type": "lined"},
+    {"index": 6, "type": "lined"},
+    {"index": 7, "type": "lined"},
+    {"index": 8, "type": "lined_star", "notes": "Starred space forces Deregulation special session; no further advancement beyond end of track."}
+  ],
+  "debt_rules": {
+    "start_space": 0,
+    "expense": "Company Balance lowered by £1 per debt as indicated by the Debt track space number (rules text).",
+    "loan": "Each advance gives +£5 Company Balance. Chairman may advance up to 3 times; more needs majority of shares consent."
+  },
+  "stock_exchange": [
+    {"order_left_to_right": 1, "price": 2, "board_location": "bottom-left oval of the Court area"},
+    {"order_left_to_right": 2, "price": 3, "board_location": "upper-left oval"},
+    {"order_left_to_right": 3, "price": 3, "board_location": "middle-bottom oval"},
+    {"order_left_to_right": 4, "price": 4, "board_location": "upper-right oval"},
+    {"order_left_to_right": 5, "price": 5, "board_location": "bottom-right oval, last; arrow leads down into the Court of Directors"}
+  ],
+  "stock_exchange_notes": "Order inferred from the arrows drawn between ovals (2 -> 3 -> 3 -> 4 -> 5 -> Court). Rightmost member moves into Court when the Company has Debt; remaining members slide rightward.",
+  "court_of_directors": {
+    "capacity": null,
+    "share_vp_token": "Court box shows a share-value token with -1 (Company failure side) and 1 (success side); value can reach +/-3 via failed Deregulation vote."
+  },
+  "power_track": {
+    "tokens": ["social", "shipping", "manufacturing", "company_share"],
+    "shape": "tree: Social at top, Company Share below it, Shipping and Manufacturing side by side at the bottom (joined by a link)",
+    "positions": [
+      {"position": "top", "power_value": 2, "start_token": "social"},
+      {"position": "second", "power_value": 1, "start_token": "company_share"},
+      {"position": "bottom_left", "power_value": 0, "start_token": "shipping"},
+      {"position": "bottom_right", "power_value": 0, "start_token": "manufacturing"}
+    ],
+    "swap_rule": "Power policy: swap the target's token with the next higher token; if already highest, swap any two other tokens.",
+    "uncertain_note": "Start tokens are read from the faint names printed in each box; exact left/right bottom positions of shipping vs manufacturing are as printed (Shipping left, Manufacturing right)."
+  },
+  "power_award": {
+    "sources": ["power track value per enterprise/share", "+1 per passed law token", "+2 Prime Minister", "blackmail cards/one spouse with power", "+1 per trophy"],
+    "by_final_turn": [
+      {"final_turns": [1, 2, 3], "first_vp": 3, "second_vp": 1},
+      {"final_turns": [4, 5, 6], "first_vp": 5, "second_vp": 2},
+      {"final_turns": [7, 8], "first_vp": 8, "second_vp": 4}
+    ],
+    "tie_rule": "Tied for first: take the lower award, no second award. Tied for second: nothing."
+  },
+  "company_failure_summary": {
+    "success": "Final Retirement (attrition rolls, pensioners retire, no prestige cards); each Company share is worth VP shown on the Court.",
+    "failure": "Draw one Company failure card and resolve it; shares cost VP shown on Court instead; workshops still +1 VP each.",
+    "trigger": "Standing marker reaches the F space, ends game immediately (or after finishing Events/vote in some cases)."
+  },
+  "policy_dial": [
+    {"index": 0, "consequence": "tax", "window_tax": true, "target": "social", "icon": "top_hat", "scenario_mark": null, "note": "Top of dial as drawn on punch sheet 8"},
+    {"index": 1, "consequence": "power", "window_tax": false, "target": "company_share", "icon": "heart_shield", "scenario_mark": null},
+    {"index": 2, "consequence": "bonus", "window_tax": false, "target": "manufacturing", "icon": "cog", "scenario_mark": null},
+    {"index": 3, "consequence": "power", "window_tax": false, "target": "shipping", "icon": "anchor", "scenario_mark": "1758"},
+    {"index": 4, "consequence": "power", "window_tax": false, "target": "social", "icon": "top_hat", "scenario_mark": null},
+    {"index": 5, "consequence": "tax", "window_tax": true, "target": "shipping", "icon": "anchor", "scenario_mark": null},
+    {"index": 6, "consequence": "bonus", "window_tax": false, "target": "company_share", "icon": "heart_shield", "scenario_mark": null},
+    {"index": 7, "consequence": "tax", "window_tax": false, "target": "manufacturing", "icon": "cog", "scenario_mark": "1813"},
+    {"index": 8, "consequence": "bonus", "window_tax": false, "target": "manufacturing", "icon": "cog", "scenario_mark": null},
+    {"index": 9, "consequence": "tax", "window_tax": true, "target": "social", "icon": "top_hat", "scenario_mark": null},
+    {"index": 10, "consequence": "tax", "window_tax": false, "target": "shipping", "icon": "anchor", "scenario_mark": null},
+    {"index": 11, "consequence": "power", "window_tax": false, "target": "manufacturing", "icon": "cog", "scenario_mark": "1710"},
+    {"index": 12, "consequence": "tax", "window_tax": false, "target": "company_share", "icon": "heart_shield", "scenario_mark": null},
+    {"index": 13, "consequence": "power", "window_tax": false, "target": "shipping", "icon": "anchor", "scenario_mark": null}
+  ],
+  "policy_dial_notes": {
+    "direction_of_index": "Indices run clockwise as the dial is drawn on punch_front_8.png, starting from the top (12 o'clock) space.",
+    "space_count": 14,
+    "icon_to_target": {"top_hat": "social", "anchor": "shipping", "cog": "manufacturing", "heart_shield": "company_share"},
+    "law_icon_mapping": "The icon printed at the bottom of a law card names a target. The Prime Minister rotates the arm clockwise or counter-clockwise and must stop at the FIRST space whose target icon matches (any consequence: tax, bonus or power). If the law fails, the new Prime Minister (Opposition Leader) moves the policy to either adjacent space and resolves it.",
+    "prize_target": "No dial space shows a prize icon; rules mention prizes as a possible target only through window tax counts.",
+    "color_codes": "tax = salmon/red, power = lilac, bonus = green"
+  },
+  "other_tracks": {
+    "company_balance": {"range": [0, 40], "start": 5, "location": "bottom edge of board; 0 space is black-filled; every 5th space has a decorated frame; visible numbers 0-23 and 39-40"},
+    "victory_points": {"range": [0, 20], "negative_spaces": [-1, -2, -3], "location": "top edge of board", "note": "Scores may drop below zero; track below -3 and above 20 not shown (use extra marker/cash)."},
+    "votes": {"pass_side": "10 down to 1 labelled Pass", "middle": 0, "fail_side": "1 to 10 labelled Fail", "failing_threshold": "Law has -1 support or less fails (i.e. first space on the Fail side); 0 or more passes", "range": [-10, 10], "start": "law's printed support number (bottom right of law)"},
+    "turn_track": {"red_ribbon_numbers": [1, 2, 3, 4, 5, 6, 7, 8], "start_marks": {"1710": 1, "1758": 3, "1813": 5}, "end_marks": {"1710": "after turn 5", "1758": "after turn 7", "1813": "after turn 8"}, "note": "Date tags 1710/1758/1813 sit above turns 1/3/5; end lines labelled 1710/1758/1813 sit after turns 5/7/8. Long 1710 may go to 8 turns."},
+    "phase_ribbon": ["London Season", "Family", "Firms (if Deregulation)", "Hiring", "Chairman", "Director of Trade", "Manager of Shipping", "Military Affairs", "Presidency of Bengal/Madras/Bombay", "China (if opened)", "Bonuses", "Revenue", "Events in India", "Parliament Meets", "Upkeep & Refresh"]
+  },
+  "uncertain": [
+    "Prize 1: no upkeep, VP or window icons are printed in the image; recorded VP and upkeep as null/0 respectively rather than confirmed.",
+    "Court of Directors capacity not printed anywhere readable; set to null.",
+    "Policy dial: indices read from the punch-sheet image; mapping of top_hat=social, anchor=shipping, cog=manufacturing, heart_shield=company_share inferred from the Crown tray icons on punch sheet 7 and the law example in rules. No verification of dial rotation order versus the physical board.",
+    "Power track tree start positions: values 2/1/0/0 taken from the printed numbers beside the tree and the 'bottom two spaces are worth 0' rule; relative placement of Shipping vs Manufacturing at the bottom as printed.",
+    "Turn track date tags (start marks and end lines) interpreted from image positions only.",
+    "Balance track beyond the visible numbers 24-38 not seen; assumed continuous 0-40.",
+    "Standing 'region loss' arrows (<, <<, <<<) were not separately resolved to one space type; rules text used."
+  ]
+}

@@ -1,0 +1,60 @@
+/* Header, menu and the explicit dark theme override (data-theme="dark" must win even when the OS is light). */
+:root[data-theme="dark"] {
+  --paper: #1c1814; --paper-2: #26211a; --ink: #eadfc6; --muted: #a09378; --line: #3a3326; --line-2: #4b4231;
+  --accent: #e0715f; --accent-ink: #1c1814; --brass: #d4b25a; --ok: #7fc08a; --bad: #ef8579; --warn: #e0b060;
+  --shadow: 0 1px 0 rgba(255,255,255,.03), 0 8px 22px -12px rgba(0,0,0,.7); color-scheme: dark;
+}
+header.topbar { display: grid; grid-template-columns: auto auto auto 1fr; gap: 6px 14px; align-items: center; }
+header.topbar .topbar-actions { justify-self: end; flex-wrap: wrap; }
+.ribbon-wrap { grid-column: 1 / -1; min-width: 0; }
+header.topbar .ribbon-wrap .ribbon { min-width: 0; }
+.turnctr { display: inline-flex; align-items: baseline; gap: 4px; white-space: nowrap; }
+.turnctr b { font: 700 17px var(--serif); }
+.pips { display: inline-flex; gap: 3px; margin-left: 6px; align-self: center; }
+.pips i { width: 7px; height: 7px; border-radius: 50%; border: 1px solid var(--line-2); background: transparent; }
+.pips i.past { background: var(--brass); border-color: var(--brass); } .pips i.cur { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 30%, transparent); }
+/* printed-ledger treatment: ruled box, no pill */
+.co-pill { display: inline-flex; align-items: baseline; gap: 6px; padding: 2px 10px; border: 1px solid var(--line-2); border-left: 3px solid var(--ok); border-radius: 2px; background: transparent; white-space: nowrap; cursor: help; }
+.co-pill .co-k { font-size: 10px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+.co-pill.ok { border-left-color: var(--ok); } .co-pill.warn { border-left-color: var(--warn); } .co-pill.bad { border-left-color: var(--bad); }
+.co-bal { font-family: var(--serif); }
+.co-sep { color: var(--muted); }
+.subribbon { display: flex; gap: 4px; list-style: none; padding: 4px 0 0; margin: 0; overflow-x: auto; }
+.subribbon li { display: inline-flex; align-items: center; gap: 5px; padding: 1px 8px 1px 3px; font: italic 12px var(--serif); border-bottom: 2px solid transparent; color: var(--muted); white-space: nowrap; }
+.sub-badge { width: 22px; height: 22px; object-fit: contain; filter: grayscale(.8) opacity(.55); }
+.subribbon li.now .sub-badge { filter: none; } .subribbon li.done .sub-badge { filter: grayscale(.3) opacity(.8); }
+.subribbon li.done { opacity: .75; }
+.subribbon li.done::after { content: '✓'; font-size: 10px; }
+.subribbon li.now { color: var(--accent); border-bottom-color: var(--accent); font-weight: 700; }
+.menu-pop { width: min(330px, calc(100vw - 24px)); }
+.menu-body { display: flex; flex-direction: column; gap: 10px; }
+.menu-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; } .menu-k { min-width: 48px; font-size: 11px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+@media (max-width: 760px) {
+  header.topbar { grid-template-columns: 1fr auto; grid-template-areas: "brand actions" "turn pill" "nav nav"; padding: 6px 10px; gap: 4px 8px; }
+  .topbar .brand { grid-area: brand; } .topbar .turnctr { grid-area: turn; } .topbar .co-pill { grid-area: pill; justify-self: end; } .topbar .topbar-actions { grid-area: actions; gap: 0; flex-wrap: nowrap; }
+  .topbar .ribbon-wrap { grid-area: nav; }
+  .topbar .btn { padding: 4px 8px; } .co-pill .co-k { display: none; } .co-pill { padding: 1px 9px; }
+  .topbar .menu { position: static; } .topbar .menu-pop { position: absolute; left: 8px; right: 8px; top: 100%; width: auto; max-height: 70vh; overflow: auto; }
+  .hide-sm { display: none; }
+}
+
+.topbar { background: color-mix(in srgb, var(--paper) 96%, transparent); backdrop-filter: none; }
+.topbar .brand { flex-direction: row; align-items: center; gap: 8px; } .brand-txt { display: flex; flex-direction: column; line-height: 1.1; }
+.topbar .brand b { font: 700 18px var(--serif); font-variant: small-caps; letter-spacing: .04em; color: var(--accent); }
+.brand-seal { width: 30px; height: 30px; }
+.pips i { border-radius: 50%; }
+@media (max-width: 760px) { .phr li:not(.on) .ph-txt { display: none; } .phr li.on .ph-txt { font-size: 11px; } .brand-seal { width: 24px; height: 24px; } }
+
+/* promise cubes inside the Company pill (solo / two-player) */
+.co-cubes { all: unset; display: inline-flex; align-items: center; gap: 4px; cursor: pointer; font: inherit; }
+.co-cubes:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.co-cubes .ccube { display: inline-flex; }
+
+/* the game menu: actions first, the rest folded; never taller than the window (it scrolls instead of being cut off) */
+.menu-pop { max-height: calc(100vh - var(--topbar-h, 56px) - 16px); overflow-y: auto; overscroll-behavior: contain; }
+.menu-actions { display: flex; flex-direction: column; gap: 8px; }
+.menu-new { width: 100%; min-height: 40px; }
+.menu-confirm { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 8px; border: 1px solid var(--accent); border-radius: var(--radius); }
+.menu-more > summary { cursor: pointer; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); padding: 4px 0; }
+.menu-more[open] > summary { margin-bottom: 6px; }
+.menu-more > * + * { margin-top: 8px; }

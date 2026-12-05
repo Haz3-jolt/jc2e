@@ -1,0 +1,32 @@
+/* Help modal and PhaseTip: printed-aid look (parchment sheets, thin black rules, small caps). */
+.help h2 { font-size: 20px; margin-bottom: 4px; padding-right: 32px; }
+.help p { margin: 6px 0; }
+.help-head { display: flex; gap: 14px; align-items: flex-start; }
+.help-head .help-cover { flex: none; background: #efe6cd; border: 1px solid #b9a77a; box-shadow: var(--shadow); }
+.help-aids .zoomable { background: #efe6cd; }
+.help-turn { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 4px; }
+.help-turn li { display: grid; grid-template-columns: 56px 1fr; gap: 10px; align-items: center; padding: 3px 6px 3px 0; border-bottom: 1px solid var(--line); }
+.help-turn li.now { background: color-mix(in srgb, var(--accent) 9%, transparent); box-shadow: inset 3px 0 0 var(--accent); padding-left: 4px; }
+.help-turn li .phase-badge { justify-self: center; display: flex; gap: 1px; flex-wrap: wrap; justify-content: center; max-width: 56px; }
+.help-here { margin-left: 8px; font: 700 10px var(--serif); font-variant: small-caps; letter-spacing: .1em; color: var(--accent-ink); background: var(--accent); padding: 0 6px; }
+.phase-badge { display: inline-flex; align-items: center; vertical-align: middle; }
+.phase-badge-img { max-width: none; }
+.help-list { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 5px; }
+.help-dice-ex { display: flex; align-items: center; gap: 12px; }
+.help-note { padding: 7px 11px; border: 1px solid var(--line-2); border-left: 3px solid var(--brass); background: var(--paper); font-size: 13px; }
+.help-note.bad { border-left-color: var(--bad); }
+.help-aids { display: flex; gap: 16px; flex-wrap: wrap; } .help-aids figure { margin: 0; display: flex; flex-direction: column; gap: 4px; } .help-aids figcaption { font: italic 12px var(--serif); color: var(--muted); max-width: 190px; }
+.help-aids .zoomable { border: 1px solid var(--line-2); box-shadow: var(--shadow); }
+/* the printed odds table, always on a parchment sheet */
+.help-sheet { background: #efe6cd; border: 1px solid #b9a77a; padding: 8px 10px 10px; color: #2a2118; overflow-x: auto; }
+.oddstable { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.oddstable.printed { font: 13px/1.25 var(--serif); }
+.oddstable.printed caption { font: italic 700 20px var(--serif); letter-spacing: .01em; padding: 0 0 6px; text-align: center; caption-side: top; }
+.oddstable.printed th, .oddstable.printed td { border: 1px solid #2a2118; padding: 3px 5px; text-align: center; font-weight: 400; }
+.oddstable.printed thead th { font-weight: 400; }
+.oddstable.printed td.blank { border-top-color: transparent; border-left-color: transparent; }
+.oddstable.printed tbody th { text-align: center; font-weight: 400; min-width: 86px; }
+.phasetip { margin: 6px 0; font-size: 13px; }
+.phasetip-btn { background: transparent; border: 0; padding: 2px 0; color: var(--muted); cursor: pointer; display: inline-flex; gap: 6px; align-items: center; } .phasetip-btn:hover { color: var(--ink); }
+.phasetip-body { margin-top: 4px; padding: 6px 10px; border-left: 3px solid var(--brass); background: var(--paper); } .phasetip-body p { margin: 2px 0; }
+@media (max-width: 520px) { .oddstable.printed th, .oddstable.printed td { padding: 3px 2px; font-size: 12px; } .oddstable.printed tbody th { min-width: 0; } .oddstable.printed caption { font-size: 17px; } }

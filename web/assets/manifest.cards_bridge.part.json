@@ -1,0 +1,1408 @@
+{
+ "cards": {
+  "bm_prime_ministers_ear": {
+   "file": "cards/bm_prime_ministers_ear.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "blackmail",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p1 r0c0 rect=(63.6,17.6,225.2,269.9)",
+   "alt": "The Prime Minister's Ear"
+  },
+  "back_blackmail": {
+   "file": "cards/back_blackmail.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p1 r0c2 rect=(386.8,17.6,548.4,269.9)",
+   "alt": "Blackmail card back (black marble)"
+  },
+  "bm_company_fraud": {
+   "file": "cards/bm_company_fraud.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "blackmail",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p1 r0c1 rect=(225.2,17.6,386.8,269.9)",
+   "alt": "Company Fraud"
+  },
+  "bm_letters_of_introduction": {
+   "file": "cards/bm_letters_of_introduction.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "blackmail",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p1 r0c2 rect=(386.8,17.6,548.4,269.9)",
+   "alt": "Letters of Introduction"
+  },
+  "bm_scandal_leadenhall_street": {
+   "file": "cards/bm_scandal_leadenhall_street.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "blackmail",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p1 r1c0 rect=(63.6,269.9,225.2,522.1)",
+   "alt": "Scandal on Leadenhall Street"
+  },
+  "bm_scandal_in_india": {
+   "file": "cards/bm_scandal_in_india.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "blackmail",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p1 r1c1 rect=(225.2,269.9,386.8,522.1)",
+   "alt": "Scandal in India"
+  },
+  "bm_hiring_preference": {
+   "file": "cards/bm_hiring_preference.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "blackmail",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p1 r1c2 rect=(386.8,269.9,548.4,522.1)",
+   "alt": "Hiring Preference"
+  },
+  "bm_envoy_to_the_mughals": {
+   "file": "cards/bm_envoy_to_the_mughals.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "blackmail",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p1 r2c0 rect=(63.6,522.1,225.2,774.4)",
+   "alt": "Envoy to the Mughals"
+  },
+  "bm_mercantile_connection": {
+   "file": "cards/bm_mercantile_connection.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "blackmail",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p1 r2c1 rect=(225.2,522.1,386.8,774.4)",
+   "alt": "Mercantile Connection"
+  },
+  "bm_diplomatic_connection": {
+   "file": "cards/bm_diplomatic_connection.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "blackmail",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p1 r2c2 rect=(386.8,522.1,548.4,774.4)",
+   "alt": "Diplomatic Connection"
+  },
+  "bm_man_on_the_inside": {
+   "file": "cards/bm_man_on_the_inside.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "blackmail",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p2 r0c0 rect=(63.6,17.6,225.2,269.9)",
+   "alt": "Man on the Inside"
+  },
+  "spouse_mr_rochester": {
+   "file": "cards/spouse_mr_rochester.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "spouse",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p2 r0c1 rect=(225.2,17.6,386.8,269.9)",
+   "alt": "Mr. Rochester"
+  },
+  "back_prestige": {
+   "file": "cards/back_prestige.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p2 r0c1 rect=(225.2,17.6,386.8,269.9)",
+   "alt": "Prestige card back (red)"
+  },
+  "spouse_esther_summerson": {
+   "file": "cards/spouse_esther_summerson.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "spouse",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p2 r0c2 rect=(386.8,17.6,548.4,269.9)",
+   "alt": "Esther Summerson"
+  },
+  "spouse_john_thorpe": {
+   "file": "cards/spouse_john_thorpe.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "spouse",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p2 r1c0 rect=(63.6,269.9,225.2,522.1)",
+   "alt": "John Thorpe"
+  },
+  "spouse_violet_effingham": {
+   "file": "cards/spouse_violet_effingham.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "spouse",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p2 r1c1 rect=(225.2,269.9,386.8,522.1)",
+   "alt": "Violet Effingham"
+  },
+  "spouse_joseph_sedley": {
+   "file": "cards/spouse_joseph_sedley.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "spouse",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p2 r1c2 rect=(386.8,269.9,548.4,522.1)",
+   "alt": "Joseph Sedley"
+  },
+  "spouse_becky_sharp": {
+   "file": "cards/spouse_becky_sharp.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "spouse",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p2 r2c0 rect=(63.6,522.1,225.2,774.4)",
+   "alt": "Becky Sharp"
+  },
+  "spouse_william_collins": {
+   "file": "cards/spouse_william_collins.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "spouse",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p2 r2c1 rect=(225.2,522.1,386.8,774.4)",
+   "alt": "William Collins"
+  },
+  "spouse_lady_glencora": {
+   "file": "cards/spouse_lady_glencora.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "spouse",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p2 r2c2 rect=(386.8,522.1,548.4,774.4)",
+   "alt": "Lady Glencora"
+  },
+  "spouse_lord_highgate": {
+   "file": "cards/spouse_lord_highgate.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "spouse",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p3 r0c0 rect=(63.6,17.6,225.2,269.9)",
+   "alt": "Lord Highgate"
+  },
+  "spouse_lady_newcome": {
+   "file": "cards/spouse_lady_newcome.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "spouse",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p3 r0c1 rect=(225.2,17.6,386.8,269.9)",
+   "alt": "Lady Newcome"
+  },
+  "ent_shipbuilders": {
+   "file": "cards/ent_shipbuilders.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "enterprise",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p3 r0c2 rect=(386.8,17.6,548.4,269.9)",
+   "alt": "Shipbuilders"
+  },
+  "ent_tax_collectors": {
+   "file": "cards/ent_tax_collectors.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "enterprise",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p3 r1c0 rect=(63.6,269.9,225.2,522.1)",
+   "alt": "Tax Collectors"
+  },
+  "ent_labour_newspaper": {
+   "file": "cards/ent_labour_newspaper.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "enterprise",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p3 r1c1 rect=(225.2,269.9,386.8,522.1)",
+   "alt": "Labour Newspaper"
+  },
+  "ent_foundry": {
+   "file": "cards/ent_foundry.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "enterprise",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p3 r1c2 rect=(386.8,269.9,548.4,522.1)",
+   "alt": "Foundry"
+  },
+  "ent_stock_broker": {
+   "file": "cards/ent_stock_broker.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "enterprise",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p3 r2c0 rect=(63.6,522.1,225.2,774.4)",
+   "alt": "Stock Broker"
+  },
+  "ent_social_magazine": {
+   "file": "cards/ent_social_magazine.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "enterprise",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p3 r2c1 rect=(225.2,522.1,386.8,774.4)",
+   "alt": "Social Magazine"
+  },
+  "ent_scottish_castle": {
+   "file": "cards/ent_scottish_castle.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "enterprise",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p3 r2c2 rect=(386.8,522.1,548.4,774.4)",
+   "alt": "Scottish Castle"
+  },
+  "ent_rotten_borough_1": {
+   "file": "cards/ent_rotten_borough_1.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "enterprise",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p4 r0c0 rect=(63.6,17.6,225.2,269.9)",
+   "alt": "Rotten Borough"
+  },
+  "ent_rotten_borough_2": {
+   "file": "cards/ent_rotten_borough_2.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "enterprise",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p4 r0c1 rect=(225.2,17.6,386.8,269.9)",
+   "alt": "Rotten Borough"
+  },
+  "ent_rotten_borough_3": {
+   "file": "cards/ent_rotten_borough_3.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "enterprise",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p4 r0c2 rect=(386.8,17.6,548.4,269.9)",
+   "alt": "Rotten Borough"
+  },
+  "law_calico_acts": {
+   "file": "cards/law_calico_acts.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p4 r1c0 rect=(63.6,269.9,225.2,522.1)",
+   "alt": "Calico Acts"
+  },
+  "back_law": {
+   "file": "cards/back_law.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p4 r1c2 rect=(386.8,269.9,548.4,522.1)",
+   "alt": "Law card back (green, Parliament wheel)"
+  },
+  "law_envoy_to_china": {
+   "file": "cards/law_envoy_to_china.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p4 r1c1 rect=(225.2,269.9,386.8,522.1)",
+   "alt": "Envoy to China"
+  },
+  "law_army_spending": {
+   "file": "cards/law_army_spending.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p4 r1c2 rect=(386.8,269.9,548.4,522.1)",
+   "alt": "Army Spending"
+  },
+  "law_board_of_control": {
+   "file": "cards/law_board_of_control.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p4 r2c0 rect=(63.6,522.1,225.2,774.4)",
+   "alt": "Board of Control"
+  },
+  "law_debt_restructure": {
+   "file": "cards/law_debt_restructure.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p4 r2c1 rect=(225.2,522.1,386.8,774.4)",
+   "alt": "Debt Restructure"
+  },
+  "law_inclosure_acts": {
+   "file": "cards/law_inclosure_acts.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p4 r2c2 rect=(386.8,522.1,548.4,774.4)",
+   "alt": "Inclosure Acts"
+  },
+  "law_tenure_limits": {
+   "file": "cards/law_tenure_limits.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p5 r0c0 rect=(63.6,17.6,225.2,269.9)",
+   "alt": "Tenure Limits"
+  },
+  "law_sepoy_recruitment": {
+   "file": "cards/law_sepoy_recruitment.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p5 r0c1 rect=(225.2,17.6,386.8,269.9)",
+   "alt": "Sepoy Recruitment"
+  },
+  "law_ship_subsidy": {
+   "file": "cards/law_ship_subsidy.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p5 r0c2 rect=(386.8,17.6,548.4,269.9)",
+   "alt": "Ship Subsidy"
+  },
+  "law_trade_regulations": {
+   "file": "cards/law_trade_regulations.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p5 r1c0 rect=(63.6,269.9,225.2,522.1)",
+   "alt": "Trade Regulations"
+  },
+  "law_zamindar_taxes": {
+   "file": "cards/law_zamindar_taxes.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p5 r1c1 rect=(225.2,269.9,386.8,522.1)",
+   "alt": "Zamindar Taxes"
+  },
+  "law_treasure_reform": {
+   "file": "cards/law_treasure_reform.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p5 r1c2 rect=(386.8,269.9,548.4,522.1)",
+   "alt": "Treasure Reform"
+  },
+  "law_governor_general": {
+   "file": "cards/law_governor_general.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p5 r2c0 rect=(63.6,522.1,225.2,774.4)",
+   "alt": "Governor General"
+  },
+  "law_industry_subsidy": {
+   "file": "cards/law_industry_subsidy.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p5 r2c1 rect=(225.2,522.1,386.8,774.4)",
+   "alt": "Industry Subsidy"
+  },
+  "law_writer_privileges": {
+   "file": "cards/law_writer_privileges.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p5 r2c2 rect=(386.8,522.1,548.4,774.4)",
+   "alt": "Writer Privileges"
+  },
+  "law_window_tax_repeal": {
+   "file": "cards/law_window_tax_repeal.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p6 r0c0 rect=(63.6,17.6,225.2,269.9)",
+   "alt": "Window Tax Repeal"
+  },
+  "law_military_oversight": {
+   "file": "cards/law_military_oversight.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p6 r0c1 rect=(225.2,17.6,386.8,269.9)",
+   "alt": "Military Oversight"
+  },
+  "law_writer_graft_reform": {
+   "file": "cards/law_writer_graft_reform.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p6 r0c2 rect=(386.8,17.6,548.4,269.9)",
+   "alt": "Writer Graft Reform"
+  },
+  "law_company_aids_government": {
+   "file": "cards/law_company_aids_government.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p6 r1c0 rect=(63.6,269.9,225.2,522.1)",
+   "alt": "Company Aids Government"
+  },
+  "law_royal_protection": {
+   "file": "cards/law_royal_protection.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p6 r1c1 rect=(225.2,269.9,386.8,522.1)",
+   "alt": "Royal Protection"
+  },
+  "law_public_demands_impeachment": {
+   "file": "cards/law_public_demands_impeachment.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p6 r1c2 rect=(386.8,269.9,548.4,522.1)",
+   "alt": "Public Demands Impeachment!"
+  },
+  "law_old_ideas_made_new": {
+   "file": "cards/law_old_ideas_made_new.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p6 r2c0 rect=(63.6,522.1,225.2,774.4)",
+   "alt": "Old Ideas Made New!"
+  },
+  "law_relief_demanded_for_indian_famine": {
+   "file": "cards/law_relief_demanded_for_indian_famine.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p6 r2c1 rect=(225.2,522.1,386.8,774.4)",
+   "alt": "Relief Demanded for Indian Famine!"
+  },
+  "law_masses_demand_franchise": {
+   "file": "cards/law_masses_demand_franchise.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p6 r2c2 rect=(386.8,522.1,548.4,774.4)",
+   "alt": "Masses Demand Franchise!"
+  },
+  "law_war_against_france": {
+   "file": "cards/law_war_against_france.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p7 r0c0 rect=(63.6,17.6,225.2,269.9)",
+   "alt": "War Against France!"
+  },
+  "law_deregulation": {
+   "file": "cards/law_deregulation.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "law",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p7 r0c1 rect=(225.2,17.6,386.8,269.9)",
+   "alt": "Deregulation"
+  },
+  "back_deregulation": {
+   "file": "cards/back_deregulation.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p7 r0c1 rect=(225.2,17.6,386.8,269.9)",
+   "alt": "Deregulation card reverse: Debtor's Prison"
+  },
+  "office_chairman": {
+   "file": "cards/office_chairman.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "office",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p7 r0c2 rect=(386.8,17.6,548.4,269.9)",
+   "alt": "Chairman"
+  },
+  "back_office_chairman": {
+   "file": "cards/back_office_chairman.webp",
+   "w": 520,
+   "h": 332,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p7 r0c0 rect=(63.6,17.6,225.2,269.9)",
+   "alt": "Chairman card back (hiring: candidates and chosen-by)",
+   "rotated_from_print": -90
+  },
+  "office_director_of_trade": {
+   "file": "cards/office_director_of_trade.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "office",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p7 r1c0 rect=(63.6,269.9,225.2,522.1)",
+   "alt": "Director Of Trade"
+  },
+  "back_office_director_of_trade": {
+   "file": "cards/back_office_director_of_trade.webp",
+   "w": 520,
+   "h": 332,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p7 r1c2 rect=(386.8,269.9,548.4,522.1)",
+   "alt": "Director Of Trade card back (hiring: candidates and chosen-by)",
+   "rotated_from_print": -90
+  },
+  "office_manager_of_shipping": {
+   "file": "cards/office_manager_of_shipping.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "office",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p7 r1c1 rect=(225.2,269.9,386.8,522.1)",
+   "alt": "Manager Of Shipping"
+  },
+  "back_office_manager_of_shipping": {
+   "file": "cards/back_office_manager_of_shipping.webp",
+   "w": 520,
+   "h": 332,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p7 r1c1 rect=(225.2,269.9,386.8,522.1)",
+   "alt": "Manager Of Shipping card back (hiring: candidates and chosen-by)",
+   "rotated_from_print": -90
+  },
+  "office_military_affairs": {
+   "file": "cards/office_military_affairs.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "office",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p7 r1c2 rect=(386.8,269.9,548.4,522.1)",
+   "alt": "Military Affairs"
+  },
+  "back_office_military_affairs": {
+   "file": "cards/back_office_military_affairs.webp",
+   "w": 520,
+   "h": 332,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p7 r1c0 rect=(63.6,269.9,225.2,522.1)",
+   "alt": "Military Affairs card back (hiring: candidates and chosen-by)",
+   "rotated_from_print": -90
+  },
+  "office_president_bombay": {
+   "file": "cards/office_president_bombay.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "office",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p7 r2c0 rect=(63.6,522.1,225.2,774.4)",
+   "alt": "President of Bombay"
+  },
+  "back_office_president_bombay": {
+   "file": "cards/back_office_president_bombay.webp",
+   "w": 520,
+   "h": 332,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p7 r2c2 rect=(386.8,522.1,548.4,774.4)",
+   "alt": "President of Bombay card back (hiring: candidates and chosen-by)",
+   "rotated_from_print": -90
+  },
+  "office_president_madras": {
+   "file": "cards/office_president_madras.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "office",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p7 r2c1 rect=(225.2,522.1,386.8,774.4)",
+   "alt": "President of Madras"
+  },
+  "back_office_president_madras": {
+   "file": "cards/back_office_president_madras.webp",
+   "w": 520,
+   "h": 332,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p7 r2c1 rect=(225.2,522.1,386.8,774.4)",
+   "alt": "President of Madras card back (hiring: candidates and chosen-by)",
+   "rotated_from_print": -90
+  },
+  "office_president_bengal": {
+   "file": "cards/office_president_bengal.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "office",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p7 r2c2 rect=(386.8,522.1,548.4,774.4)",
+   "alt": "President of Bengal"
+  },
+  "back_office_president_bengal": {
+   "file": "cards/back_office_president_bengal.webp",
+   "w": 520,
+   "h": 332,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p7 r2c0 rect=(63.6,522.1,225.2,774.4)",
+   "alt": "President of Bengal card back (hiring: candidates and chosen-by)",
+   "rotated_from_print": -90
+  },
+  "office_governor_general": {
+   "file": "cards/office_governor_general.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "office",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p8 r0c0 rect=(63.6,17.6,225.2,269.9)",
+   "alt": "Governor General"
+  },
+  "back_office_governor_general": {
+   "file": "cards/back_office_governor_general.webp",
+   "w": 520,
+   "h": 332,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p8 r0c2 rect=(386.8,17.6,548.4,269.9)",
+   "alt": "Governor General card back (hiring: candidates and chosen-by)",
+   "rotated_from_print": -90
+  },
+  "office_superintendent_china": {
+   "file": "cards/office_superintendent_china.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "office",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p8 r0c1 rect=(225.2,17.6,386.8,269.9)",
+   "alt": "Superintendent of Trade in China"
+  },
+  "back_office_superintendent_china": {
+   "file": "cards/back_office_superintendent_china.webp",
+   "w": 520,
+   "h": 332,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p8 r0c1 rect=(225.2,17.6,386.8,269.9)",
+   "alt": "Superintendent of Trade in China card back (hiring: candidates and chosen-by)",
+   "rotated_from_print": -90
+  },
+  "office_governor_bombay": {
+   "file": "cards/office_governor_bombay.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "office",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p8 r0c2 rect=(386.8,17.6,548.4,269.9)",
+   "alt": "Governor of Bombay"
+  },
+  "back_office_governor_bombay": {
+   "file": "cards/back_office_governor_bombay.webp",
+   "w": 520,
+   "h": 332,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p8 r0c0 rect=(63.6,17.6,225.2,269.9)",
+   "alt": "Governor of Bombay card back (hiring: candidates and chosen-by)",
+   "rotated_from_print": -90
+  },
+  "office_governor_madras": {
+   "file": "cards/office_governor_madras.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "office",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p8 r1c0 rect=(63.6,269.9,225.2,522.1)",
+   "alt": "Governor of Madras"
+  },
+  "back_office_governor_madras": {
+   "file": "cards/back_office_governor_madras.webp",
+   "w": 520,
+   "h": 332,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p8 r1c2 rect=(386.8,269.9,548.4,522.1)",
+   "alt": "Governor of Madras card back (hiring: candidates and chosen-by)",
+   "rotated_from_print": -90
+  },
+  "office_governor_bengal": {
+   "file": "cards/office_governor_bengal.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "office",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p8 r1c1 rect=(225.2,269.9,386.8,522.1)",
+   "alt": "Governor of Bengal"
+  },
+  "back_office_governor_bengal": {
+   "file": "cards/back_office_governor_bengal.webp",
+   "w": 520,
+   "h": 332,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p8 r1c1 rect=(225.2,269.9,386.8,522.1)",
+   "alt": "Governor of Bengal card back (hiring: candidates and chosen-by)",
+   "rotated_from_print": -90
+  },
+  "office_governor_punjab": {
+   "file": "cards/office_governor_punjab.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "office",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p8 r1c2 rect=(386.8,269.9,548.4,522.1)",
+   "alt": "Governor of Punjab"
+  },
+  "back_office_governor_punjab": {
+   "file": "cards/back_office_governor_punjab.webp",
+   "w": 520,
+   "h": 332,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p8 r1c0 rect=(63.6,269.9,225.2,522.1)",
+   "alt": "Governor of Punjab card back (hiring: candidates and chosen-by)",
+   "rotated_from_print": -90
+  },
+  "office_governor_delhi": {
+   "file": "cards/office_governor_delhi.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "office",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p8 r2c0 rect=(63.6,522.1,225.2,774.4)",
+   "alt": "Governor of Delhi"
+  },
+  "back_office_governor_delhi": {
+   "file": "cards/back_office_governor_delhi.webp",
+   "w": 520,
+   "h": 332,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p8 r2c2 rect=(386.8,522.1,548.4,774.4)",
+   "alt": "Governor of Delhi card back (hiring: candidates and chosen-by)",
+   "rotated_from_print": -90
+  },
+  "office_governor_maratha": {
+   "file": "cards/office_governor_maratha.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "office",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p8 r2c1 rect=(225.2,522.1,386.8,774.4)",
+   "alt": "Governor of Maratha"
+  },
+  "back_office_governor_maratha": {
+   "file": "cards/back_office_governor_maratha.webp",
+   "w": 520,
+   "h": 332,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p8 r2c1 rect=(225.2,522.1,386.8,774.4)",
+   "alt": "Governor of Maratha card back (hiring: candidates and chosen-by)",
+   "rotated_from_print": -90
+  },
+  "office_governor_hyderabad": {
+   "file": "cards/office_governor_hyderabad.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "office",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p8 r2c2 rect=(386.8,522.1,548.4,774.4)",
+   "alt": "Governor of Hyderabad"
+  },
+  "back_office_governor_hyderabad": {
+   "file": "cards/back_office_governor_hyderabad.webp",
+   "w": 520,
+   "h": 332,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p8 r2c0 rect=(63.6,522.1,225.2,774.4)",
+   "alt": "Governor of Hyderabad card back (hiring: candidates and chosen-by)",
+   "rotated_from_print": -90
+  },
+  "office_governor_mysore": {
+   "file": "cards/office_governor_mysore.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "office",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p9 r0c0 rect=(63.6,17.6,225.2,269.9)",
+   "alt": "Governor of Mysore"
+  },
+  "back_office_governor_mysore": {
+   "file": "cards/back_office_governor_mysore.webp",
+   "w": 520,
+   "h": 332,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p9 r0c2 rect=(386.8,17.6,548.4,269.9)",
+   "alt": "Governor of Mysore card back (hiring: candidates and chosen-by)",
+   "rotated_from_print": -90
+  },
+  "scenario_1710": {
+   "file": "cards/scenario_1710.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "scenario",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p9 r0c1 rect=(225.2,17.6,386.8,269.9)",
+   "alt": "Scenario card 1710"
+  },
+  "back_scenario_1710": {
+   "file": "cards/back_scenario_1710.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p9 r0c1 rect=(225.2,17.6,386.8,269.9)",
+   "alt": "Scenario 1710 card back: Situation in India map"
+  },
+  "scenario_1758": {
+   "file": "cards/scenario_1758.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "scenario",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p9 r0c2 rect=(386.8,17.6,548.4,269.9)",
+   "alt": "Scenario card 1758"
+  },
+  "back_scenario_1758": {
+   "file": "cards/back_scenario_1758.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p9 r0c0 rect=(63.6,17.6,225.2,269.9)",
+   "alt": "Scenario 1758 card back: Situation in India map"
+  },
+  "scenario_1813": {
+   "file": "cards/scenario_1813.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "scenario",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p9 r1c0 rect=(63.6,269.9,225.2,522.1)",
+   "alt": "Scenario card 1813"
+  },
+  "back_scenario_1813": {
+   "file": "cards/back_scenario_1813.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p9 r1c2 rect=(386.8,269.9,548.4,522.1)",
+   "alt": "Scenario 1813 card back: Situation in India map"
+  },
+  "failure_court_of_directors_blameless": {
+   "file": "cards/failure_court_of_directors_blameless.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "failure",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p9 r1c1 rect=(225.2,269.9,386.8,522.1)",
+   "alt": "Company failure: Court of Directors Blameless!"
+  },
+  "back_failure": {
+   "file": "cards/back_failure.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p9 r1c1 rect=(225.2,269.9,386.8,522.1)",
+   "alt": "Company Failure card back"
+  },
+  "failure_careless_shipbuilders_indicted": {
+   "file": "cards/failure_careless_shipbuilders_indicted.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "failure",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p9 r1c2 rect=(386.8,269.9,548.4,522.1)",
+   "alt": "Company failure: Careless Shipbuilders Indicted!"
+  },
+  "failure_industrys_greed_condemned": {
+   "file": "cards/failure_industrys_greed_condemned.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "failure",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p9 r2c0 rect=(63.6,522.1,225.2,774.4)",
+   "alt": "Company failure: Industry's Greed Condemned!"
+  },
+  "failure_parliament_exposed": {
+   "file": "cards/failure_parliament_exposed.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "failure",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p9 r2c1 rect=(225.2,522.1,386.8,774.4)",
+   "alt": "Company failure: Parliament Exposed!"
+  },
+  "failure_military_rebuked": {
+   "file": "cards/failure_military_rebuked.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "failure",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p9 r2c2 rect=(386.8,522.1,548.4,774.4)",
+   "alt": "Company failure: Military Rebuked!"
+  },
+  "failure_british_despots_of_india": {
+   "file": "cards/failure_british_despots_of_india.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "failure",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p10 r0c0 rect=(63.6,17.6,225.2,269.9)",
+   "alt": "Company failure: The British Despots of India!"
+  },
+  "ref_pocket_guide": {
+   "file": "cards/ref_pocket_guide.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "reference",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p10 r0c1 rect=(225.2,17.6,386.8,269.9)",
+   "alt": "Pocket Guide"
+  },
+  "back_ref_pocket_guide": {
+   "file": "cards/back_ref_pocket_guide.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p10 r0c1 rect=(225.2,17.6,386.8,269.9)",
+   "alt": "Pocket Guide reverse: Steps of Region Loss"
+  },
+  "ai_01": {
+   "file": "cards/ai_01.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "ai",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p10 r0c2 rect=(386.8,17.6,548.4,269.9)",
+   "alt": "Crown AI card 1"
+  },
+  "back_ai_01": {
+   "file": "cards/back_ai_01.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p10 r0c0 rect=(63.6,17.6,225.2,269.9)",
+   "alt": "Crown AI card 1 back (presidency order)"
+  },
+  "ai_02": {
+   "file": "cards/ai_02.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "ai",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p10 r1c0 rect=(63.6,269.9,225.2,522.1)",
+   "alt": "Crown AI card 2"
+  },
+  "back_ai_02": {
+   "file": "cards/back_ai_02.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p10 r1c2 rect=(386.8,269.9,548.4,522.1)",
+   "alt": "Crown AI card 2 back (presidency order)"
+  },
+  "ai_03": {
+   "file": "cards/ai_03.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "ai",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p10 r1c1 rect=(225.2,269.9,386.8,522.1)",
+   "alt": "Crown AI card 3"
+  },
+  "back_ai_03": {
+   "file": "cards/back_ai_03.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p10 r1c1 rect=(225.2,269.9,386.8,522.1)",
+   "alt": "Crown AI card 3 back (presidency order)"
+  },
+  "ai_04": {
+   "file": "cards/ai_04.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "ai",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p10 r1c2 rect=(386.8,269.9,548.4,522.1)",
+   "alt": "Crown AI card 4"
+  },
+  "back_ai_04": {
+   "file": "cards/back_ai_04.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p10 r1c0 rect=(63.6,269.9,225.2,522.1)",
+   "alt": "Crown AI card 4 back (presidency order)"
+  },
+  "ai_05": {
+   "file": "cards/ai_05.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "ai",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p10 r2c0 rect=(63.6,522.1,225.2,774.4)",
+   "alt": "Crown AI card 5"
+  },
+  "back_ai_05": {
+   "file": "cards/back_ai_05.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p10 r2c2 rect=(386.8,522.1,548.4,774.4)",
+   "alt": "Crown AI card 5 back (presidency order)"
+  },
+  "ai_06": {
+   "file": "cards/ai_06.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "ai",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p10 r2c1 rect=(225.2,522.1,386.8,774.4)",
+   "alt": "Crown AI card 6"
+  },
+  "back_ai_06": {
+   "file": "cards/back_ai_06.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p10 r2c1 rect=(225.2,522.1,386.8,774.4)",
+   "alt": "Crown AI card 6 back (presidency order)"
+  },
+  "ai_07": {
+   "file": "cards/ai_07.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "ai",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p10 r2c2 rect=(386.8,522.1,548.4,774.4)",
+   "alt": "Crown AI card 7"
+  },
+  "back_ai_07": {
+   "file": "cards/back_ai_07.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p10 r2c0 rect=(63.6,522.1,225.2,774.4)",
+   "alt": "Crown AI card 7 back (presidency order)"
+  },
+  "ai_08": {
+   "file": "cards/ai_08.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "ai",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p11 r0c0 rect=(63.6,17.6,225.2,269.9)",
+   "alt": "Crown AI card 8"
+  },
+  "back_ai_08": {
+   "file": "cards/back_ai_08.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p11 r0c2 rect=(386.8,17.6,548.4,269.9)",
+   "alt": "Crown AI card 8 back (presidency order)"
+  },
+  "ai_09": {
+   "file": "cards/ai_09.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "ai",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p11 r0c1 rect=(225.2,17.6,386.8,269.9)",
+   "alt": "Crown AI card 9"
+  },
+  "back_ai_09": {
+   "file": "cards/back_ai_09.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p11 r0c1 rect=(225.2,17.6,386.8,269.9)",
+   "alt": "Crown AI card 9 back (presidency order)"
+  },
+  "ai_10": {
+   "file": "cards/ai_10.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "ai",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p11 r0c2 rect=(386.8,17.6,548.4,269.9)",
+   "alt": "Crown AI card 10"
+  },
+  "back_ai_10": {
+   "file": "cards/back_ai_10.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p11 r0c0 rect=(63.6,17.6,225.2,269.9)",
+   "alt": "Crown AI card 10 back (presidency order)"
+  },
+  "ref_commander_actions": {
+   "file": "cards/ref_commander_actions.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "reference",
+   "side": "front",
+   "source": "John Company Cards (Bridge, Fronts).pdf p11 r1c0 rect=(63.6,269.9,225.2,522.1)",
+   "alt": "Commander Actions"
+  },
+  "back_ref_commander_actions": {
+   "file": "cards/back_ref_commander_actions.webp",
+   "w": 520,
+   "h": 813,
+   "kind": "back",
+   "side": "back",
+   "source": "John Company Cards (Bridge, Bridge).pdf p11 r1c2 rect=(386.8,269.9,548.4,522.1)",
+   "alt": "Commander Actions reverse: Dividing Loot"
+  }
+ },
+ "by_engine_id": {
+  "blackmail": {
+   "bm_prime_ministers_ear": "bm_prime_ministers_ear",
+   "bm_company_fraud": "bm_company_fraud",
+   "bm_letters_of_introduction": "bm_letters_of_introduction",
+   "bm_scandal_leadenhall_street": "bm_scandal_leadenhall_street",
+   "bm_scandal_in_india": "bm_scandal_in_india",
+   "bm_hiring_preference": "bm_hiring_preference",
+   "bm_envoy_to_the_mughals": "bm_envoy_to_the_mughals",
+   "bm_mercantile_connection": "bm_mercantile_connection",
+   "bm_diplomatic_connection": "bm_diplomatic_connection",
+   "bm_man_on_the_inside": "bm_man_on_the_inside"
+  },
+  "back_of": {
+   "bm_prime_ministers_ear": "back_blackmail",
+   "bm_company_fraud": "back_blackmail",
+   "bm_letters_of_introduction": "back_blackmail",
+   "bm_scandal_leadenhall_street": "back_blackmail",
+   "bm_scandal_in_india": "back_blackmail",
+   "bm_hiring_preference": "back_blackmail",
+   "bm_envoy_to_the_mughals": "back_blackmail",
+   "bm_mercantile_connection": "back_blackmail",
+   "bm_diplomatic_connection": "back_blackmail",
+   "bm_man_on_the_inside": "back_blackmail",
+   "spouse_mr_rochester": "back_prestige",
+   "spouse_esther_summerson": "back_prestige",
+   "spouse_john_thorpe": "back_prestige",
+   "spouse_violet_effingham": "back_prestige",
+   "spouse_joseph_sedley": "back_prestige",
+   "spouse_becky_sharp": "back_prestige",
+   "spouse_william_collins": "back_prestige",
+   "spouse_lady_glencora": "back_prestige",
+   "spouse_lord_highgate": "back_prestige",
+   "spouse_lady_newcome": "back_prestige",
+   "ent_shipbuilders": "back_prestige",
+   "ent_tax_collectors": "back_prestige",
+   "ent_labour_newspaper": "back_prestige",
+   "ent_foundry": "back_prestige",
+   "ent_stock_broker": "back_prestige",
+   "ent_social_magazine": "back_prestige",
+   "ent_scottish_castle": "back_prestige",
+   "ent_rotten_borough_1": "back_prestige",
+   "ent_rotten_borough_2": "back_prestige",
+   "ent_rotten_borough_3": "back_prestige",
+   "law_calico_acts": "back_law",
+   "law_envoy_to_china": "back_law",
+   "law_army_spending": "back_law",
+   "law_board_of_control": "back_law",
+   "law_debt_restructure": "back_law",
+   "law_inclosure_acts": "back_law",
+   "law_tenure_limits": "back_law",
+   "law_sepoy_recruitment": "back_law",
+   "law_ship_subsidy": "back_law",
+   "law_trade_regulations": "back_law",
+   "law_zamindar_taxes": "back_law",
+   "law_treasure_reform": "back_law",
+   "law_governor_general": "back_law",
+   "law_industry_subsidy": "back_law",
+   "law_writer_privileges": "back_law",
+   "law_window_tax_repeal": "back_law",
+   "law_military_oversight": "back_law",
+   "law_writer_graft_reform": "back_law",
+   "law_company_aids_government": "back_law",
+   "law_royal_protection": "back_law",
+   "law_public_demands_impeachment": "back_law",
+   "law_old_ideas_made_new": "back_law",
+   "law_relief_demanded_for_indian_famine": "back_law",
+   "law_masses_demand_franchise": "back_law",
+   "law_war_against_france": "back_law",
+   "law_deregulation": "back_deregulation",
+   "office_chairman": "back_office_chairman",
+   "office_director_of_trade": "back_office_director_of_trade",
+   "office_manager_of_shipping": "back_office_manager_of_shipping",
+   "office_military_affairs": "back_office_military_affairs",
+   "office_president_bombay": "back_office_president_bombay",
+   "office_president_madras": "back_office_president_madras",
+   "office_president_bengal": "back_office_president_bengal",
+   "office_governor_general": "back_office_governor_general",
+   "office_superintendent_china": "back_office_superintendent_china",
+   "office_governor_bombay": "back_office_governor_bombay",
+   "office_governor_madras": "back_office_governor_madras",
+   "office_governor_bengal": "back_office_governor_bengal",
+   "office_governor_punjab": "back_office_governor_punjab",
+   "office_governor_delhi": "back_office_governor_delhi",
+   "office_governor_maratha": "back_office_governor_maratha",
+   "office_governor_hyderabad": "back_office_governor_hyderabad",
+   "office_governor_mysore": "back_office_governor_mysore",
+   "scenario_1710": "back_scenario_1710",
+   "scenario_1758": "back_scenario_1758",
+   "scenario_1813": "back_scenario_1813",
+   "failure_court_of_directors_blameless": "back_failure",
+   "failure_careless_shipbuilders_indicted": "back_failure",
+   "failure_industrys_greed_condemned": "back_failure",
+   "failure_parliament_exposed": "back_failure",
+   "failure_military_rebuked": "back_failure",
+   "failure_british_despots_of_india": "back_failure",
+   "ref_pocket_guide": "back_ref_pocket_guide",
+   "ai_01": "back_ai_01",
+   "ai_02": "back_ai_02",
+   "ai_03": "back_ai_03",
+   "ai_04": "back_ai_04",
+   "ai_05": "back_ai_05",
+   "ai_06": "back_ai_06",
+   "ai_07": "back_ai_07",
+   "ai_08": "back_ai_08",
+   "ai_09": "back_ai_09",
+   "ai_10": "back_ai_10",
+   "ref_commander_actions": "back_ref_commander_actions"
+  },
+  "prestige": {
+   "spouse_mr_rochester": "spouse_mr_rochester",
+   "spouse_esther_summerson": "spouse_esther_summerson",
+   "spouse_john_thorpe": "spouse_john_thorpe",
+   "spouse_violet_effingham": "spouse_violet_effingham",
+   "spouse_joseph_sedley": "spouse_joseph_sedley",
+   "spouse_becky_sharp": "spouse_becky_sharp",
+   "spouse_william_collins": "spouse_william_collins",
+   "spouse_lady_glencora": "spouse_lady_glencora",
+   "spouse_lord_highgate": "spouse_lord_highgate",
+   "spouse_lady_newcome": "spouse_lady_newcome",
+   "ent_shipbuilders": "ent_shipbuilders",
+   "ent_tax_collectors": "ent_tax_collectors",
+   "ent_labour_newspaper": "ent_labour_newspaper",
+   "ent_foundry": "ent_foundry",
+   "ent_stock_broker": "ent_stock_broker",
+   "ent_social_magazine": "ent_social_magazine",
+   "ent_scottish_castle": "ent_scottish_castle",
+   "ent_rotten_borough_1": "ent_rotten_borough_1",
+   "ent_rotten_borough_2": "ent_rotten_borough_2",
+   "ent_rotten_borough_3": "ent_rotten_borough_3"
+  },
+  "law": {
+   "law_calico_acts": "law_calico_acts",
+   "law_envoy_to_china": "law_envoy_to_china",
+   "law_army_spending": "law_army_spending",
+   "law_board_of_control": "law_board_of_control",
+   "law_debt_restructure": "law_debt_restructure",
+   "law_inclosure_acts": "law_inclosure_acts",
+   "law_tenure_limits": "law_tenure_limits",
+   "law_sepoy_recruitment": "law_sepoy_recruitment",
+   "law_ship_subsidy": "law_ship_subsidy",
+   "law_trade_regulations": "law_trade_regulations",
+   "law_zamindar_taxes": "law_zamindar_taxes",
+   "law_treasure_reform": "law_treasure_reform",
+   "law_governor_general": "law_governor_general",
+   "law_industry_subsidy": "law_industry_subsidy",
+   "law_writer_privileges": "law_writer_privileges",
+   "law_window_tax_repeal": "law_window_tax_repeal",
+   "law_military_oversight": "law_military_oversight",
+   "law_writer_graft_reform": "law_writer_graft_reform",
+   "law_company_aids_government": "law_company_aids_government",
+   "law_royal_protection": "law_royal_protection",
+   "law_public_demands_impeachment": "law_public_demands_impeachment",
+   "law_old_ideas_made_new": "law_old_ideas_made_new",
+   "law_relief_demanded_for_indian_famine": "law_relief_demanded_for_indian_famine",
+   "law_masses_demand_franchise": "law_masses_demand_franchise",
+   "law_war_against_france": "law_war_against_france",
+   "law_deregulation": "law_deregulation"
+  },
+  "office": {
+   "chairman": "office_chairman",
+   "director_of_trade": "office_director_of_trade",
+   "manager_of_shipping": "office_manager_of_shipping",
+   "military_affairs": "office_military_affairs",
+   "president_bombay": "office_president_bombay",
+   "president_madras": "office_president_madras",
+   "president_bengal": "office_president_bengal",
+   "governor_general": "office_governor_general",
+   "superintendent_china": "office_superintendent_china",
+   "governor_bombay": "office_governor_bombay",
+   "governor_madras": "office_governor_madras",
+   "governor_bengal": "office_governor_bengal",
+   "governor_punjab": "office_governor_punjab",
+   "governor_delhi": "office_governor_delhi",
+   "governor_maratha": "office_governor_maratha",
+   "governor_hyderabad": "office_governor_hyderabad",
+   "governor_mysore": "office_governor_mysore"
+  },
+  "scenario": {
+   "1710": "scenario_1710",
+   "1758": "scenario_1758",
+   "1813": "scenario_1813"
+  },
+  "failure": {
+   "court_of_directors_blameless": "failure_court_of_directors_blameless",
+   "careless_shipbuilders_indicted": "failure_careless_shipbuilders_indicted",
+   "industrys_greed_condemned": "failure_industrys_greed_condemned",
+   "parliament_exposed": "failure_parliament_exposed",
+   "military_rebuked": "failure_military_rebuked",
+   "british_despots_of_india": "failure_british_despots_of_india"
+  },
+  "ref": {
+   "pocket_guide": "ref_pocket_guide",
+   "commander_actions": "ref_commander_actions"
+  },
+  "ai": {
+   "01": "ai_01",
+   "02": "ai_02",
+   "03": "ai_03",
+   "04": "ai_04",
+   "05": "ai_05",
+   "06": "ai_06",
+   "07": "ai_07",
+   "08": "ai_08",
+   "09": "ai_09",
+   "10": "ai_10"
+  }
+ }
+}

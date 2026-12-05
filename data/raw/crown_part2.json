@@ -1,0 +1,366 @@
+{
+  "source": "Crown Handbook pages 9-16 (crown_p9..p16.png), Crown family board (punch_front_7.png), AI cards (bridge_front_10/11.png). Text dump used for prose.",
+  "climates": [
+    {"id": "bull", "order": 1, "icon": "bull (dark magenta/crimson heptagon)", "note": "leftmost position on the Crown family board; 'shift right' moves toward peacock"},
+    {"id": "stag", "order": 2, "icon": "stag (gold heptagon)"},
+    {"id": "lion", "order": 3, "icon": "lion (bright red heptagon)"},
+    {"id": "bear", "order": 4, "icon": "bear (salmon/light red heptagon)"},
+    {"id": "peacock", "order": 5, "icon": "peacock (lavender/purple heptagon)", "note": "rightmost position"}
+  ],
+  "climate_names_note": "The printed materials give no word names for the climates, only the animal icons, so ids are the animal names. Order left to right is bull, stag, lion, bear, peacock (board circles under the icons; same order in every Handbook column header). The climate marker is an unused opportunity marker placed in the circle under the icon.",
+  "conventions": {
+    "column_spans": "Handbook tables often merge adjacent climate columns under one cell. Each row gives 'by_climate' fully expanded per climate and a 'spans' note showing the printed grouping.",
+    "bribe_cube": "Red cube icon = promise cube. '+N' = player gains N cubes by doing the thing (blue box); '-N' = player pays N cubes to get the effect (pink box).",
+    "dice": "'N dice' means the Crown needs to be able to roll at least N dice."
+  },
+  "tables": [
+    {
+      "id": "military_transfer_priority", "page": 9, "title": "Military Affairs - Transfer Priority (Crown is Military Affairs)",
+      "columns": ["bull","stag","lion","bear","peacock"],
+      "rows": [
+        {"id": "transfer_priority", "spans": "bull+stag | lion | bear+peacock",
+         "by_climate": {
+           "bull": "Player Presidency's Army to a Crown Presidency's Army.",
+           "stag": "Player Presidency's Army to a Crown Presidency's Army.",
+           "lion": "Army of Presidency with fewest ships to Army of Presidency with most ships.",
+           "bear": "Army where a player is Commander to an Army where the Crown is Commander.",
+           "peacock": "Army where a player is Commander to an Army where the Crown is Commander."}}
+      ],
+      "notes": "Crown attempts two army transfers. Transfers regiments first, then Crown officers, then player officers. Skip any transfer that cannot be completed or that undoes a previous transfer this turn. Ties between viable Armies broken by the AI card arrows."
+    },
+    {
+      "id": "military_assign_officers", "page": 9, "title": "Military Affairs - Assign Officers priority (player officers first, then Crown officers, each independently)",
+      "columns": ["bull","stag","lion","bear","peacock"],
+      "rows": [
+        {"id": "assign_officers_list_A", "spans": "printed as left list covering bull, stag, lion",
+         "applies_to": ["bull","stag","lion"],
+         "priority": ["A Crown Presidency","The Presidency with the most ships","A Presidency where Crown is Governor","A Presidency that creates a new Crown majority of pieces","A Presidency that creates a Crown equality with a player holding a majority of pieces","A Presidency where Crown has a majority of pieces and does not lose a Crown majority","A Presidency where the Crown is Commander"]},
+        {"id": "assign_officers_list_B", "spans": "printed as right list covering bear, peacock",
+         "applies_to": ["bear","peacock"],
+         "priority": ["A Presidency that creates a new Crown majority","A Presidency that creates a Crown equality with a player holding a majority of pieces","A Presidency where Crown has a majority of pieces and does not lose a Crown majority","A Presidency where Crown is Governor","A Presidency where Crown is Commander","A Crown Presidency","The Presidency with the most ships"]}
+      ],
+      "notes": "Start at top of list for each assignment; break ties by applying each step that can be applied to reduce candidates to one. Remaining tie: black arrow, then white arrow. After Officers-in-Training are assigned, Crown assigns Commanders; if more than one eligible officer, Crown chooses its own officer."
+    },
+    {
+      "id": "military_favors_text", "page": 9, "title": "Military Affairs favors (see favors list)", "columns": [], "rows": [], "notes": "See favors array."
+    },
+    {
+      "id": "governor_administer_dice", "page": 10, "title": "Governors - Administer: minimum dice required (Crown is Governor)",
+      "columns": ["bull","stag","lion","bear","peacock"],
+      "rows": [
+        {"id": "administer_required_dice", "spans": "bull | stag+lion+bear | peacock",
+         "by_climate": {"bull": 3, "stag": 2, "lion": 2, "bear": 2, "peacock": 1}}
+      ],
+      "notes": "Crown repeats Administer as many times as possible, decreasing the dice pool after each roll, as long as it can roll at least the required number of dice."
+    },
+    {
+      "id": "governor_administer_result", "page": 10, "title": "Governors - Result of a successful Administer action",
+      "columns": ["bull","stag","lion","bear","peacock"],
+      "rows": [
+        {"id": "administer_success_result", "spans": "bull+stag | lion | bear+peacock",
+         "by_climate": {
+           "bull": "Tax (adding funds to Crown Presidency first, then remainder to Company Balance)",
+           "stag": "Tax (adding funds to Crown Presidency first, then remainder to Company Balance)",
+           "lion": "Build Company Ship",
+           "bear": "Commission Regiment",
+           "peacock": "Commission Regiment"}}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "presidency_operations_order", "page": 10, "title": "Presidency Operations order (Crown is President)", "columns": [],
+      "rows": [{"id": "order", "text": "Crown Presidents make Governors act first in order of formation, then Commander, then attempt Trade."}],
+      "notes": "Favor -1 changes order once."
+    },
+    {
+      "id": "commander_local_alliance_consent_bribes", "page": 11, "title": "Commanders - (player is Commander) cube gain/cost to consent to purchase a Local Alliance from a Crown President",
+      "columns": ["bull","stag","lion","bear","peacock"],
+      "rows": [
+        {"id": "consent_local_alliance_from_crown_president", "spans": "bull+stag | lion | bear+peacock",
+         "by_climate": {"bull": -2, "stag": -2, "lion": -1, "bear": 0, "peacock": 0},
+         "note": "These are cube values on a pink (cost) box, printed as -2, -1, 0."}
+      ],
+      "notes": "Interpreted as a favor the player pays in cubes; printed as -2/-1/0 in pink favor style."
+    },
+    {
+      "id": "commander_deploy_favors", "page": 11, "title": "Commanders - (player is Commander) Deploy favor cube gains",
+      "columns": ["bull","stag","lion","bear","peacock"],
+      "rows": [
+        {"id": "deploy_non_company_region_with_crown_officers", "text": "Successfully complete a Deploy action in a non-Company region using one or more Crown officers.", "spans": "bull+stag | lion+bear+peacock",
+         "by_climate": {"bull": null, "stag": null, "lion": 1, "bear": 1, "peacock": 1}, "null_means": "printed as an em dash: no cubes earned"},
+        {"id": "deploy_company_region_crown_presidency_with_crown_writer", "text": "Successfully complete a Deploy action in a Company-controlled region associated with a Crown Presidency that has at least one Crown writer.", "spans": "bull+stag+lion | bear+peacock",
+         "by_climate": {"bull": 1, "stag": 1, "lion": 1, "bear": null, "peacock": null}, "null_means": "printed as an em dash: no cubes earned"}
+      ],
+      "notes": "Blue (+) favors, cubes gained."
+    },
+    {
+      "id": "crown_commander_local_alliance_purchase", "page": 11, "title": "Commanders - Local Alliance purchase rule (Crown is Commander)",
+      "columns": ["bull","stag","lion","bear","peacock"],
+      "rows": [
+        {"id": "local_alliance_rule", "spans": "bull+stag | lion | bear+peacock",
+         "by_climate": {
+           "bull": "Will not purchase a Local Alliance.",
+           "stag": "Will not purchase a Local Alliance.",
+           "lion": "If the Crown's Army strength is 3+ they will attempt to purchase the cheapest affordable Local Alliance (requires presidential consent).",
+           "bear": "If the Crown's Army strength is 2+ they will attempt to purchase the most expensive affordable Local Alliance (requires presidential consent).",
+           "peacock": "If the Crown's Army strength is 2+ they will attempt to purchase the most expensive affordable Local Alliance (requires presidential consent)."}},
+        {"id": "favor_additional_local_alliance", "text": "Will purchase an additional Local Alliance of your choice, and you must give consent to the Crown if they purchase Local Alliances in your Presidency.", "spans": "bull+stag+lion | bear+peacock",
+         "cube_cost_by_climate": {"bull": -2, "stag": -2, "lion": -2, "bear": -1, "peacock": -1}},
+        {"id": "favor_more_or_less_expensive", "spans": "bull+stag (none) | lion | bear+peacock",
+         "by_climate": {
+           "bull": {"effect": null, "cube_cost": null},
+           "stag": {"effect": null, "cube_cost": null},
+           "lion": {"effect": "The Crown must purchase a more expensive Local Alliance.", "cube_cost": -1},
+           "bear": {"effect": "The Crown must purchase a less expensive Local Alliance.", "cube_cost": -1},
+           "peacock": {"effect": "The Crown must purchase a less expensive Local Alliance.", "cube_cost": -1}}},
+        {"id": "favor_crown_has_presidency_no_purchase", "text": "If the Crown has the Presidency, the Crown will not purchase a Local Alliance.", "spans": "bull+stag (none) | lion | bear+peacock",
+         "cube_cost_by_climate": {"bull": null, "stag": null, "lion": -1, "bear": -2, "peacock": -2}}
+      ],
+      "notes": "Crown Presidents always give consent to Crown Commanders purchasing Local Alliances. Dash cells (null) mean no favor available in that climate. Column boundaries for this table are unequal in print (lion column is double width); mapping taken from the printed vertical dividers."
+    },
+    {
+      "id": "deploy_target_regions", "page": 12, "title": "Commanders - Deploy Target Regions (Crown is Commander)",
+      "columns": ["bull","stag","lion","bear","peacock"],
+      "rows": [
+        {"id": "deploy_target_priority", "spans": "bull+stag | lion+bear+peacock",
+         "by_climate": {
+           "bull": ["Presidency's home region with closed orders","Company-controlled regions associated with this Presidency with closed orders","Presidency's home region if not Company-controlled","any non-Company-controlled regions adjacent to Company-controlled Regions"],
+           "stag": ["Presidency's home region with closed orders","Company-controlled regions associated with this Presidency with closed orders","Presidency's home region if not Company-controlled","any non-Company-controlled regions adjacent to Company-controlled Regions"],
+           "lion": ["Presidency's home region if not Company-controlled","any regions not Company-controlled and adjacent to Company-controlled Regions associated with this Presidency","Company-controlled regions associated with this Presidency with closed orders"],
+           "bear": ["Presidency's home region if not Company-controlled","any regions not Company-controlled and adjacent to Company-controlled Regions associated with this Presidency","Company-controlled regions associated with this Presidency with closed orders"],
+           "peacock": ["Presidency's home region if not Company-controlled","any regions not Company-controlled and adjacent to Company-controlled Regions associated with this Presidency","Company-controlled regions associated with this Presidency with closed orders"]}}
+      ],
+      "notes": "Favor -2: choose a valid region in which the Crown will attempt to Deploy."
+    },
+    {
+      "id": "deploy_required_dice", "page": 12, "title": "Commanders - Deploy: required dice",
+      "columns": ["bull","stag","lion","bear","peacock"],
+      "rows": [
+        {"id": "non_company_controlled_region", "by_climate": {"bull": 6, "stag": 5, "lion": 4, "bear": 3, "peacock": 2}},
+        {"id": "company_controlled_region", "by_climate": {"bull": 2, "stag": 3, "lion": 4, "bear": 5, "peacock": 6}}
+      ],
+      "notes": "Crown exhausts all available Local Alliances first, then Crown officers, then player officers, then regiments, to match the exact number of dice. Only Deploys if it can roll the required number of dice. Favor -1: increase or decrease required dice by 1. Favor -X: once pieces exhausted and before rolling, exchange X value of exhausted pieces for pieces that were not (Local Alliance of strength X counts as X pieces)."
+    },
+    {
+      "id": "deploy_again", "page": 12, "title": "Commanders - Deploy Again?",
+      "columns": ["bull","stag","lion","bear","peacock"],
+      "rows": [
+        {"id": "deploy_again_default", "spans": "bull+stag+lion | bear+peacock",
+         "by_climate": {
+           "bull": "The Crown will not attempt to take the Deploy action again.",
+           "stag": "The Crown will not attempt to take the Deploy action again.",
+           "lion": "The Crown will not attempt to take the Deploy action again.",
+           "bear": "The Crown will attempt to take the Deploy action again.",
+           "peacock": "The Crown will attempt to take the Deploy action again."}},
+        {"id": "deploy_again_favor", "spans": "bull+stag | lion | bear+peacock",
+         "by_climate": {
+           "bull": {"effect": "The Crown takes the Deploy action again.", "cube_cost": -2},
+           "stag": {"effect": "The Crown takes the Deploy action again.", "cube_cost": -2},
+           "lion": {"effect": "The Crown takes the Deploy action again.", "cube_cost": -1},
+           "bear": {"effect": "The Crown will not take the Deploy action again.", "cube_cost": -1},
+           "peacock": {"effect": "The Crown will not take the Deploy action again.", "cube_cost": -1}}}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "trade_required_dice", "page": 13, "title": "Presidents - Trade: required dice (Crown is President)",
+      "columns": ["bull","stag","lion","bear","peacock"],
+      "rows": [
+        {"id": "trade_required_dice", "by_climate": {"bull": 2, "stag": 3, "lion": 4, "bear": 5, "peacock": 6}}
+      ],
+      "notes": "Crown spends the funds needed to roll the required number of dice. First tries for the highest value trade route but trades in fewer regions if that is the only way to reach the minimum. Favor -1: change required dice by 1. Additional Funds: if treasury has funds left, Crown spends up to an additional 3 pounds on the Trade action. Filling Orders: highest value route first; ties prefer home region orders, then orders closest to home region, then most southerly equidistant orders. Crown places its own writers first, then player writers. Favor -1: Crown places your writer instead of another. [2P ONLY] player priority per writer placed by Player Button. Player favor +X: place X Crown writers when filling orders (always applies)."
+    },
+    {
+      "id": "trade_in_china_required_dice", "page": 13, "title": "Superintendent of Trade in China - Trade in China: required dice (Crown is Superintendent)",
+      "columns": ["bull","stag","lion","bear","peacock"],
+      "rows": [
+        {"id": "china_required_dice", "spans": "bull | stag+lion | bear+peacock",
+         "by_climate": {"bull": 1, "stag": 2, "lion": 2, "bear": 3, "peacock": 3}}
+      ],
+      "notes": "Crown rolls as many dice as possible to take a valid Trade in China action, so long as it can roll the required number of dice. Favor -1: change required dice by 1."
+    },
+    {
+      "id": "chairman_dividend_leave_amount", "page": 14, "title": "Revenue - Chairman dividend: amount left in Company Balance",
+      "columns": ["bull","stag","lion","bear","peacock"],
+      "rows": [
+        {"id": "leave_pounds", "by_climate": {"bull": 0, "stag": 2, "lion": 4, "bear": 6, "peacock": 8}, "unit": "pounds"}
+      ],
+      "notes": "Crown pays 1 dividend minimum, then more if able to leave this amount in Company Balance."
+    },
+    {
+      "id": "chairman_dividend_favors", "page": 14, "title": "Revenue - Chairman dividend favors",
+      "columns": ["bull","stag","lion","bear","peacock"],
+      "rows": [
+        {"id": "pay_one_less_dividend", "spans": "bull+stag | lion+bear+peacock",
+         "cube_cost_by_climate": {"bull": -2, "stag": -2, "lion": -1, "bear": -1, "peacock": -1}},
+        {"id": "pay_one_more_dividend", "spans": "bull+stag | lion+bear+peacock",
+         "cube_cost_by_climate": {"bull": -1, "stag": -1, "lion": -2, "bear": -2, "peacock": -2}}
+      ],
+      "notes": "Royal Protection: if there are emergency loans, Crown always discards Royal Protection if available. Emergency Investments: Crown will not invest in a firm seeking emergency investment; favor -4 makes Crown invest in your firm with Company shares (unless weak), then workshops, regardless of majority of Company shares; players cannot use this if it results in Crown having more firm shares than the manager. Firm Dividends favor +X: if you pay Crown firm share dividends equal to or more than any other player in the firm (not counting manager dividend), X = number of Crown firm shares (max 3). Events in India: if the Crown is Commander and must defend a Crisis, the player chooses which pieces are exhausted ([2P] holder of Player Button)."
+    },
+    {
+      "id": "parliament_treasury_votes", "page": 14, "title": "Parliament Meets - extra Crown votes by treasury size",
+      "columns": ["treasury","extra_votes"],
+      "rows": [
+        {"treasury": "0-3", "extra_votes": 0},
+        {"treasury": "4-6", "extra_votes": 1},
+        {"treasury": "7-10", "extra_votes": 2},
+        {"treasury": "11-14", "extra_votes": 3},
+        {"treasury": "15+", "extra_votes": 4}
+      ],
+      "notes": "Crown always votes first, per Voting Plan, and uses all available votes from its Enterprises to influence its vote."
+    },
+    {
+      "id": "climate_shift_rules", "page": 15, "title": "Climate Shift (applies at law selection; Prime Minister player or Crown)",
+      "columns": [],
+      "rows": [
+        {"step": 1, "text": "After the law is chosen and before voting begins, roll 6 dice."},
+        {"step": 2, "text": "If number of successes >= Company Standing (0-7, Company Failure = 0), shift Crown Climate one position right, if able."},
+        {"step": 3, "text": "Then if successes > Company Standing, shift once more right, if able."},
+        {"step": 4, "text": "Then if failures + catastrophic failures <= Company Standing, shift Crown Climate left, if able."},
+        {"step": 5, "text": "Finally if failures + catastrophic failures < Company Standing, shift once more left, if able."}
+      ],
+      "notes": "Right = toward peacock, left = toward bull (per the climate order). Shifts clamp at the ends of the track ('if able')."
+    },
+    {
+      "id": "crown_prime_minister_rules", "page": 15, "title": "Crown as Prime Minister",
+      "columns": [],
+      "rows": [
+        {"text": "Perform Climate Shift first."},
+        {"text": "Crown draws Law cards according to position of shaded card at top of AI card (left/middle/right). If a Dilemma is drawn, must stop and vote on the Dilemma."},
+        {"text": "Crown may vote against the current law even as PM; can hold both PM dial and Opposition Leader."},
+        {"text": "Favor -2: Crown stops drawing and selects the law just drawn."},
+        {"text": "Favor -2: Crown skips the law drawn and draws again (must select 3rd law drawn)."},
+        {"text": "Policy Marker Movement: compare the two policy space choices; Crown total = Crown entities minus affected Player entities... as printed: count affected Player entities (workshops, shipyards, shares, luxuries, windows) and compare against Crown entities to get Crown total; multiply by -1 if the choice is tax. Choose option with highest Crown total (-1 better than -2). Ties: AI card clockwise/counterclockwise arrows. If Crown chooses a Power policy whose Power marker is already highest, swap the two bottom Power markers."},
+        {"text": "Favor -4: Crown moves the policy marker to the alternative policy."},
+        {"text": "Royal Privilege: if Crown cannot afford a tax or family expenses, it uses extra Company treasury funds, then takes emergency loans if needed (may cause Company failure). If Crown is Chairman, Royal Protection is always discarded if available."},
+        {"text": "Upkeep and Refresh: Crown pays family expenses, using Royal Privilege if short. Favor +1 [SOLO]: you have writers in a Crown Presidency but not at least one writer returned from filling an order in that Presidency."}
+      ],
+      "notes": "Policy marker computation sentence ('compare the total against the number of Crown entities') is ambiguous as printed; kept paraphrased from text."
+    },
+    {
+      "id": "solo_failure_penalty", "page": 15, "title": "Game End [SOLO ONLY] - victory point adjustment if the Company failed, by turn of failure and scenario",
+      "columns": ["scenario","turn_1","turn_2","turn_3","turn_4","turn_5","turn_6","turn_7","turn_8"],
+      "rows": [
+        {"scenario": "1710", "by_turn": {"1": -5, "2": -4, "3": -3, "4": -2, "5": -1, "6": 0, "7": 0, "8": 0}},
+        {"scenario": "1758", "by_turn": {"1": null, "2": null, "3": -5, "4": -4, "5": -3, "6": -2, "7": -1, "8": null}},
+        {"scenario": "1813", "by_turn": {"1": null, "2": null, "3": null, "4": null, "5": -4, "6": -3, "7": -2, "8": -1}}
+      ],
+      "notes": "null = blacked-out cell (that game turn does not exist in that scenario). Soloist adjusts only their own VP. Solo only awards VP for first place for the Power Award."
+    },
+    {
+      "id": "ai_card_climate_charts", "page": null, "title": "AI cards (bridge_front_10/11, ten numbered cards): chart that sets the Crown climate when the card is flipped",
+      "columns": ["card","shaded_card_position","measure","thresholds"],
+      "rows": [
+        {"card": 1, "shaded_card_position": "left", "measure": "Company Expectations", "thresholds": [{"value":"4","climate":"peacock"},{"value":"6","climate":"lion"},{"value":"8+","climate":"bull"}]},
+        {"card": 2, "shaded_card_position": "middle", "measure": "Presidencies with Control of a Region", "thresholds": [{"value":"0-1","climate":"peacock"},{"value":"2","climate":"bear"},{"value":"3","climate":"bull"}]},
+        {"card": 3, "shaded_card_position": "right", "measure": "Company Debt", "thresholds": [{"value":"0","climate":"stag"},{"value":"1-4","climate":"bull"},{"value":"5+","climate":"peacock"}]},
+        {"card": 4, "shaded_card_position": "left", "measure": "Company Expectations", "thresholds": [{"value":"4 or 6","climate":"bear"},{"value":"8","climate":"stag"},{"value":"10+","climate":"bull"}]},
+        {"card": 5, "shaded_card_position": "middle", "measure": "Seas with >=2 Ships", "thresholds": [{"value":"0-1","climate":"lion"},{"value":"2","climate":"stag"},{"value":"3","climate":"bull"}]},
+        {"card": 6, "shaded_card_position": "right", "measure": "Total Company Shares", "thresholds": [{"value":"0-6","climate":"bull"},{"value":"0-6 (Deregulation)","climate":"peacock"},{"value":"7-8","climate":"bear"},{"value":"9+","climate":"lion"}]},
+        {"card": 7, "shaded_card_position": "left", "measure": "Crown Treasury", "thresholds": [{"value":"0-7","climate":"bear"},{"value":"8-16","climate":"peacock"},{"value":"17+","climate":"stag"}]},
+        {"card": 8, "shaded_card_position": "middle", "measure": "Presidencies with >=2 Crown Writers", "thresholds": [{"value":"0","climate":"peacock"},{"value":"1-2","climate":"stag"},{"value":"3","climate":"lion"}]},
+        {"card": 9, "shaded_card_position": "right", "measure": "Crown Commanders", "thresholds": [{"value":"0","climate":"lion"},{"value":"1-2","climate":"bear"},{"value":"3","climate":"peacock"}]},
+        {"card": 10, "shaded_card_position": "middle", "measure": "Fitted Ships", "thresholds": [{"value":"0-5","climate":"lion"},{"value":"6-8","climate":"stag"},{"value":"9+","climate":"bear"}]}
+      ],
+      "notes": "Card number is printed under the shaded-card strip. Black/white arrows (Presidency tie-break pointers), the region priority strip at the bottom, and the clockwise/counterclockwise finger are not captured here (out of scope; not read). Shaded-card position read from which of the three top slots is the blue filled one. In the card 1 'Company Expectations' chart the unit is pounds."
+    }
+  ],
+  "voting_plan": [
+    {"law": "Army Spending", "by_climate": {"bull":"against","stag":"against","lion":"against","bear":"for","peacock":"for"}, "conditions": null},
+    {"law": "Board of Control", "by_climate": {"bull":"conditional","stag":"conditional","lion":"conditional","bear":"conditional","peacock":"conditional"}, "conditions": {"for": "If the Crown is PM. They will remove a player from office at first opportunity.", "against": "Otherwise."}},
+    {"law": "Calico Acts", "by_climate": {"bull":"conditional","stag":"conditional","lion":"conditional","bear":"conditional","peacock":"conditional"}, "conditions": {"for": "If the Crown has most workshops.", "against": "Otherwise."}},
+    {"law": "Company Aids Government", "by_climate": {"bull":"against","stag":"against","lion":"against","bear":"for","peacock":"for"}, "conditions": null},
+    {"law": "Debt Restructure", "by_climate": {"bull":"for","stag":"for","lion":"against","bear":"against","peacock":"against"}, "conditions": null},
+    {"law": "Envoy to China", "by_climate": {"bull":"against","stag":"against","lion":"for","bear":"for","peacock":"for"}, "conditions": null},
+    {"law": "Governor General", "by_climate": {"bull":"conditional","stag":"conditional","lion":"conditional","bear":"conditional","peacock":"conditional"}, "conditions": {"for": "If the Crown is Director of Trade.", "against": "Otherwise."}},
+    {"law": "Inclosure Acts", "by_climate": {"bull":"conditional","stag":"conditional","lion":"conditional","bear":"conditional","peacock":"conditional"}, "conditions": {"for": "If the Crown has most prizes.", "against": "Otherwise."}},
+    {"law": "Industry Subsidy", "by_climate": {"bull":"against","stag":"against","lion":"for","bear":"for","peacock":"for"}, "conditions": null},
+    {"law": "Masses Demand Franchise!", "by_climate": {"bull":"conditional","stag":"conditional","lion":"conditional","bear":"conditional","peacock":"conditional"}, "conditions": {"for": "Otherwise.", "against": "If the Crown has most Rotten Boroughs."}},
+    {"law": "Military Oversight", "by_climate": {"bull":"conditional","stag":"conditional","lion":"conditional","bear":"conditional","peacock":"conditional"}, "conditions": {"for": "If the Crown is Prime Minister. A Crown MA will always demote a non-Crown Commander if a Crown Officer is available in that Army.", "against": "Otherwise."}},
+    {"law": "Old Ideas Made New!", "by_climate": {"bull":"conditional","stag":"conditional","lion":"conditional","bear":"conditional","peacock":"conditional"}, "conditions": {"both_columns_merged": "If the Crown is Prime Minister, choose the Law randomly."}},
+    {"law": "Public Demands Impeachment!", "by_climate": {"bull":"conditional","stag":"conditional","lion":"conditional","bear":"conditional","peacock":"conditional"}, "conditions": {"for": "If the Crown is Prime Minister, they will select first player office from left to right on ribbon. If all Crown offices, then randomly.", "against": "Otherwise."}},
+    {"law": "Relief Demanded for Indian Famine!", "by_climate": {"bull":"conditional","stag":"conditional","lion":"conditional","bear":"conditional","peacock":"conditional"}, "conditions": {"for": "Otherwise.", "against": "The Crown has most of given policy."}},
+    {"law": "Royal Protection", "by_climate": {"bull":"conditional","stag":"conditional","lion":"conditional","bear":"conditional","peacock":"conditional"}, "conditions": {"for": "If the Crown has most luxuries.", "against": "Otherwise."}},
+    {"law": "Sepoy Recruitment", "by_climate": {"bull":"against","stag":"against","lion":"for","bear":"for","peacock":"for"}, "conditions": null},
+    {"law": "Ship Subsidy", "by_climate": {"bull":"for","stag":"for","lion":"for","bear":"against","peacock":"against"}, "conditions": null},
+    {"law": "Tenure Limits", "by_climate": {"bull":"conditional","stag":"conditional","lion":"conditional","bear":"conditional","peacock":"conditional"}, "conditions": {"for": "Otherwise.", "against": "If the Crown is Chairman."}},
+    {"law": "Trade Regulations", "by_climate": {"bull":"against","stag":"against","lion":"against","bear":"for","peacock":"for"}, "conditions": null},
+    {"law": "Treasure Reform", "by_climate": {"bull":"for","stag":"for","lion":"against","bear":"against","peacock":"against"}, "conditions": null},
+    {"law": "War Against France!", "by_climate": {"bull":"conditional","stag":"conditional","lion":"conditional","bear":"conditional","peacock":"conditional"}, "conditions": {"for": "If the Crown is Prime Minister. They will select player ships/officers, then Company ships, then Crown ships/officers.", "against": "Otherwise."}},
+    {"law": "Window Tax Repeal", "by_climate": {"bull":"against","stag":"against","lion":"against","bear":"against","peacock":"for"}, "conditions": null},
+    {"law": "Writer Graft Reform", "by_climate": {"bull":"for","stag":"against","lion":"against","bear":"against","peacock":"against"}, "conditions": null},
+    {"law": "Writer Privileges", "by_climate": {"bull":"conditional","stag":"conditional","lion":"conditional","bear":"conditional","peacock":"conditional"}, "conditions": {"for": "If the Crown has most writers currently on Orders.", "against": "Otherwise."}},
+    {"law": "Zamindar Taxes", "by_climate": {"bull":"conditional","stag":"conditional","lion":"conditional","bear":"conditional","peacock":"conditional"}, "conditions": {"for": "If the Crown has most Governors.", "against": "Otherwise."}}
+  ],
+  "voting_plan_notes": "'conditional' laws apply the same text condition in every climate. Reminder printed on page: for the Crown the word 'most' includes ties so long as the Crown has at least one. Crown always votes first and uses all Enterprise votes plus treasury bonus votes. The Crown does not initiate The Vote to Deregulate as PM (page 2, out of scope). Note the Handbook text dump shows 'Writer Graft Reform' with no conditions, consistent with the icon row.",
+  "favors": [
+    {"source": "Crown family board (punch_front_7.png)", "timing": "Anytime between the start of the Firms phase and the end of the Revenue phase", "items": [
+      {"id": "board_unfitted_shipyard", "text": "Give (or take) an unfitted shipyard.", "give_gain_cubes": 2, "take_cost_cubes": 4},
+      {"id": "board_fitted_shipyard", "text": "Give (or take) a fitted shipyard.", "give_gain_cubes": 3, "take_cost_cubes": 5},
+      {"id": "board_uninvested_workshop", "text": "Give (or take) an uninvested workshop.", "give_gain_cubes": 4, "take_cost_cubes": 6},
+      {"id": "board_invested_workshop", "text": "Give (or take) an invested workshop.", "give_gain_cubes": 1, "take_cost_cubes": 3},
+      {"id": "board_luxury", "text": "Give (or take) a luxury.", "give_gain_cubes": 5, "take_cost_cubes": 7},
+      {"id": "board_give_prestige_enterprise", "text": "Give an enterprise from a prestige card.", "give_gain_cubes": 4, "take_cost_cubes": null},
+      {"id": "board_give_3_pounds", "text": "Give 3 pounds.", "give_gain_cubes": 2, "take_cost_cubes": null},
+      {"id": "board_easy_mode_remove_promise", "text": "[EASY MODE ONLY] Remove a promise card from the game.", "give_gain_cubes": "X = Turn/2 rounded up", "take_cost_cubes": null}
+    ]},
+    {"source": "Handbook p9 Military Affairs", "items": [
+      {"id": "ma_assign_crown_commander", "role": "player is Military Affairs", "effect": "Assign the Crown as Commander of an Army when able (always applies).", "cubes": 1, "sign": "gain"},
+      {"id": "ma_transfer_one", "role": "Crown is MA", "effect": "Transfer 1 officer or regiment from a Presidency to another Presidency (counts as one of Crown's two transfers).", "cubes": 1, "sign": "cost"},
+      {"id": "ma_prevent_transfer", "role": "Crown is MA", "effect": "Prevent any transfer from happening this round (counts as one of the Crown's two transfers).", "cubes": 1, "sign": "cost"},
+      {"id": "ma_assign_officer_choice", "role": "Crown is MA", "effect": "Assign 1 officer to a Presidency of your choice.", "cubes": 1, "sign": "cost"}
+    ]},
+    {"source": "Handbook p10 Presidency Operations and Governors", "items": [
+      {"id": "pres_change_order", "role": "Crown is President", "effect": "Make a single change in the order of Presidency operations.", "cubes": 1, "sign": "cost"},
+      {"id": "gov_tax_to_crown_presidency", "role": "player is Governor", "effect": "Add money from a Tax Administer action to a Crown Presidency (once per turn per Presidency).", "cubes": 1, "sign": "gain"},
+      {"id": "gov_move_company_ship_to_crown_sea", "role": "player is Governor", "effect": "Move a Company ship into the sea zone associated with a Crown Presidency.", "cubes": 1, "sign": "gain"},
+      {"id": "gov_commission_regiment_crown_army", "role": "player is Governor", "effect": "Commission Regiment into an Army associated with a Crown Presidency (once per turn per Presidency).", "cubes": 1, "sign": "gain"},
+      {"id": "gov_administer_dice_adjust", "role": "Crown is Governor", "effect": "Increase or decrease the required number of dice by 1.", "cubes": 1, "sign": "cost"},
+      {"id": "gov_no_administer", "role": "Crown is Governor", "effect": "Take no Administer actions.", "cubes": 3, "sign": "cost"},
+      {"id": "gov_different_administer_result", "role": "Crown is Governor", "effect": "Choose a different result for a successful Administer action.", "cubes": 2, "sign": "cost"}
+    ]},
+    {"source": "Handbook p11 Commanders", "items": [
+      {"id": "cmd_consent_local_alliance", "role": "player is Commander", "effect": "Consent to purchase a Local Alliance from a Crown President.", "cubes_by_climate": {"bull": -2, "stag": -2, "lion": -1, "bear": 0, "peacock": 0}},
+      {"id": "cmd_deploy_non_company_crown_officers", "role": "player is Commander", "effect": "Successfully Deploy in a non-Company region using one or more Crown officers.", "cubes_by_climate": {"bull": null, "stag": null, "lion": 1, "bear": 1, "peacock": 1}},
+      {"id": "cmd_deploy_company_region_crown_writer", "role": "player is Commander", "effect": "Successfully Deploy in a Company-controlled region associated with a Crown Presidency that has at least one Crown writer.", "cubes_by_climate": {"bull": 1, "stag": 1, "lion": 1, "bear": null, "peacock": null}},
+      {"id": "cmd_additional_local_alliance", "role": "Crown is Commander", "effect": "Crown purchases an additional Local Alliance of your choice; you must consent if in your Presidency.", "cubes_by_climate": {"bull": -2, "stag": -2, "lion": -2, "bear": -1, "peacock": -1}},
+      {"id": "cmd_more_or_less_expensive", "role": "Crown is Commander", "effect": "lion: Crown must buy a more expensive Local Alliance; bear/peacock: a less expensive one.", "cubes_by_climate": {"bull": null, "stag": null, "lion": -1, "bear": -1, "peacock": -1}},
+      {"id": "cmd_crown_presidency_no_purchase", "role": "Crown is Commander", "effect": "If the Crown has the Presidency, the Crown will not purchase a Local Alliance.", "cubes_by_climate": {"bull": null, "stag": null, "lion": -1, "bear": -2, "peacock": -2}},
+      {"id": "cmd_give_consent_unpaid", "role": "player is President", "effect": "Give consent to the Crown purchasing Local Alliances in your Presidency if you did not pay promises to make them purchase Local Alliances.", "cubes": 1, "sign": "gain"}
+    ]},
+    {"source": "Handbook p12 Deploy", "items": [
+      {"id": "dep_choose_region", "effect": "Choose a valid region in which the Crown will attempt to Deploy.", "cubes": 2, "sign": "cost"},
+      {"id": "dep_dice_adjust", "effect": "Increase or decrease the required number of dice by 1.", "cubes": 1, "sign": "cost"},
+      {"id": "dep_exchange_pieces", "effect": "Once pieces exhausted and before rolling, exchange X value of exhausted pieces for non-exhausted pieces (Local Alliance of strength X counts as X pieces).", "cubes": "X", "sign": "cost"},
+      {"id": "dep_again", "effect": "Deploy again / not again (see deploy_again table).", "cubes_by_climate": {"bull": -2, "stag": -2, "lion": -1, "bear": -1, "peacock": -1}}
+    ]},
+    {"source": "Handbook p13 Presidents and Superintendent", "items": [
+      {"id": "pres_place_crown_writers", "role": "player is President", "effect": "Place X Crown writers when filling orders (always applies).", "cubes": "X", "sign": "gain"},
+      {"id": "pres_trade_dice_adjust", "role": "Crown is President", "effect": "Increase or decrease the required number of dice by 1.", "cubes": 1, "sign": "cost"},
+      {"id": "pres_crown_places_your_writer", "role": "Crown is President", "effect": "The Crown places your writer instead of another.", "cubes": 1, "sign": "cost"},
+      {"id": "china_dice_adjust", "role": "Crown is Superintendent", "effect": "Increase or decrease the required number of dice by 1.", "cubes": 1, "sign": "cost"}
+    ]},
+    {"source": "Handbook p14 Revenue", "items": [
+      {"id": "rev_pay_one_less", "effect": "The Crown pays out 1 less dividend.", "cubes_by_climate": {"bull": -2, "stag": -2, "lion": -1, "bear": -1, "peacock": -1}},
+      {"id": "rev_pay_one_more", "effect": "The Crown pays out 1 more dividend.", "cubes_by_climate": {"bull": -1, "stag": -1, "lion": -2, "bear": -2, "peacock": -2}},
+      {"id": "rev_emergency_investment", "effect": "The Crown invests in your firm with Company shares (unless weak), then workshops, regardless of majority of Company shares.", "cubes": 4, "sign": "cost"},
+      {"id": "rev_firm_dividends", "effect": "If you pay the Crown firm share dividends equal to or more than any other player in the firm, gain X cubes (X = number of Crown firm shares, max 3).", "cubes": "X (max 3)", "sign": "gain"}
+    ]},
+    {"source": "Handbook p15 Parliament / Upkeep", "items": [
+      {"id": "pm_stop_drawing", "role": "Crown is PM", "effect": "The Crown stops drawing and selects the law just drawn.", "cubes": 2, "sign": "cost"},
+      {"id": "pm_skip_law", "role": "Crown is PM", "effect": "The Crown skips the law drawn and draws again (must select 3rd law drawn).", "cubes": 2, "sign": "cost"},
+      {"id": "pm_policy_alternative", "role": "Crown is PM", "effect": "The Crown moves the policy marker to the alternative policy.", "cubes": 4, "sign": "cost"},
+      {"id": "solo_writer_not_returned", "role": "SOLO", "effect": "You have writer(s) in a Crown Presidency but do not have at least one writer return from filling an order in that Presidency.", "cubes": 1, "sign": "gain"}
+    ]}
+  ],
+  "uncertain": [
+    "Climate names: the materials show only animal icons (bull, stag, lion, bear, peacock) and no word names; ids are the animal names.",
+    "Column grouping on p9 Assign Officers: two lists are printed, the left spanning three columns (bull, stag, lion) and the right two (bear, peacock); the bar shows light dividers between bull/stag/lion, so the left list covering all three is inferred from text placement.",
+    "p11 Local Alliance (Crown is Commander) table has unequal column widths (lion appears double width); the mapping bull+stag / lion / bear+peacock was taken from the printed vertical dividers and cell placement.",
+    "p11 player Local Alliance consent row prints -2, -1, 0 in pink favor style; whether the sign means cost to the player is inferred from the pink colour convention.",
+    "p15 Policy Marker Movement text is ambiguously worded in the print; only paraphrased.",
+    "AI card chart data (bridge_front_10/11) was read from images only; arrows, finger direction and region priority strips were not extracted; card shaded-slot positions read visually.",
+    "Favors on handbook pages 2-8 are out of scope (pages 9-16) and not included; board favor semantic 'Give (or take)' read as: give = gain first number, take = pay second (parenthesised) number."
+  ]
+}

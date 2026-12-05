@@ -1,0 +1,218 @@
+{
+ "tiles": [
+  {
+   "id": "punjab_crisis",
+   "type": "crisis",
+   "modifier": -1,
+   "windfall_value": null,
+   "region": "Punjab",
+   "shape": "circle",
+   "back_text": "RESOLVE CRISIS -1. Imperial Ambitions? OTHERWISE Top of Stack: Invade or Rebel?",
+   "back_sheet_position": "back1 r1c2"
+  },
+  {
+   "id": "punjab_turmoil",
+   "type": "turmoil",
+   "modifier": null,
+   "windfall_value": null,
+   "region": "Punjab",
+   "shape": "none",
+   "back_text": "TURMOIL. Close northernmost open order. If all are closed, perform Cascade (close orders in connected regions).",
+   "back_sheet_position": "back2 r2c2"
+  },
+  {
+   "id": "punjab_leader",
+   "type": "leader",
+   "modifier": 3,
+   "windfall_value": null,
+   "region": "Punjab",
+   "shape": "circle",
+   "back_text": "LEADER +3. Strengthen if sovereign (+ strength token icon). Rebellion if dominated (modifier +3).",
+   "back_sheet_position": "back4 r1c1"
+  },
+  {
+   "id": "delhi_crisis",
+   "type": "crisis",
+   "modifier": 0,
+   "windfall_value": null,
+   "region": "Delhi",
+   "shape": "triangle",
+   "back_text": "RESOLVE CRISIS +0. Imperial Ambitions? OTHERWISE Top of Stack: Invade or Rebel?",
+   "back_sheet_position": "back1 r1c1"
+  },
+  {
+   "id": "delhi_turmoil",
+   "type": "turmoil",
+   "modifier": null,
+   "windfall_value": null,
+   "region": "Delhi",
+   "shape": "none",
+   "back_text": "TURMOIL. Close northernmost open order. If all are closed, perform Cascade (close orders in connected regions).",
+   "back_sheet_position": "back2 r2c1"
+  },
+  {
+   "id": "bombay_crisis",
+   "type": "crisis",
+   "modifier": 1,
+   "windfall_value": null,
+   "region": "Bombay",
+   "shape": "square",
+   "back_text": "RESOLVE CRISIS +1. Imperial Ambitions? OTHERWISE Top of Stack: Invade or Rebel?",
+   "back_sheet_position": "back1 r2c2"
+  },
+  {
+   "id": "bombay_turmoil",
+   "type": "turmoil",
+   "modifier": null,
+   "windfall_value": null,
+   "region": "Bombay",
+   "shape": "none",
+   "back_text": "TURMOIL. Close northernmost open order. If all are closed, perform Cascade (close orders in connected regions).",
+   "back_sheet_position": "back2 r3c2"
+  },
+  {
+   "id": "bombay_leader",
+   "type": "leader",
+   "modifier": 2,
+   "windfall_value": null,
+   "region": "Bombay",
+   "shape": "square",
+   "back_text": "LEADER +2. Strengthen if sovereign (+ strength token icon). Rebellion if dominated (modifier +2).",
+   "back_sheet_position": "back4 r1c2"
+  },
+  {
+   "id": "maratha_crisis",
+   "type": "crisis",
+   "modifier": 3,
+   "windfall_value": null,
+   "region": "Maratha",
+   "shape": "circle",
+   "back_text": "RESOLVE CRISIS +3. Imperial Ambitions? OTHERWISE Top of Stack: Invade or Rebel?",
+   "back_sheet_position": "back1 r2c1"
+  },
+  {
+   "id": "maratha_turmoil",
+   "type": "turmoil",
+   "modifier": null,
+   "windfall_value": null,
+   "region": "Maratha",
+   "shape": "none",
+   "back_text": "TURMOIL. Close northernmost open order. If all are closed, perform Cascade (close orders in connected regions).",
+   "back_sheet_position": "back2 r3c1"
+  },
+  {
+   "id": "maratha_foreign_invasion",
+   "type": "foreign_invasion",
+   "modifier": null,
+   "windfall_value": null,
+   "region": "Maratha",
+   "shape": "none",
+   "back_text": "FOREIGN INVASION. Roll storm die and resolve an Invasion in each region linked to a storm. (If none, use top event card.) For each, roll a die to determine strength. If this region falls, close every order there and set its strength to half of the die roll (round down).",
+   "back_sheet_position": "back3 r3c2"
+  },
+  {
+   "id": "bengal_crisis",
+   "type": "crisis",
+   "modifier": 1,
+   "windfall_value": null,
+   "region": "Bengal",
+   "shape": "triangle",
+   "back_text": "RESOLVE CRISIS +1. Imperial Ambitions? OTHERWISE Top of Stack: Invade or Rebel?",
+   "back_sheet_position": "back1 r3c2"
+  },
+  {
+   "id": "bengal_leader",
+   "type": "leader",
+   "modifier": 2,
+   "windfall_value": null,
+   "region": "Bengal",
+   "shape": "triangle",
+   "back_text": "LEADER +2. Strengthen if sovereign (+ strength token icon). Rebellion if dominated (modifier +2).",
+   "back_sheet_position": "back3 r1c2"
+  },
+  {
+   "id": "hyderabad_windfall",
+   "type": "windfall",
+   "modifier": null,
+   "windfall_value": 1,
+   "region": "Hyderabad",
+   "shape": "none",
+   "back_text": "WINDFALL. Gain for writers here and in adjacent regions. (£1)",
+   "back_sheet_position": "back1 r3c1"
+  },
+  {
+   "id": "hyderabad_leader",
+   "type": "leader",
+   "modifier": 4,
+   "windfall_value": null,
+   "region": "Hyderabad",
+   "shape": "triangle",
+   "back_text": "LEADER +4. Strengthen if sovereign (+ strength token icon). Rebellion if dominated (modifier +4).",
+   "back_sheet_position": "back3 r1c1"
+  },
+  {
+   "id": "mysore_crisis",
+   "type": "crisis",
+   "modifier": 2,
+   "windfall_value": null,
+   "region": "Mysore",
+   "shape": "square",
+   "back_text": "RESOLVE CRISIS +2. Imperial Ambitions? OTHERWISE Top of Stack: Invade or Rebel?",
+   "back_sheet_position": "back2 r1c1"
+  },
+  {
+   "id": "mysore_peace",
+   "type": "peace",
+   "modifier": null,
+   "windfall_value": null,
+   "region": "Mysore",
+   "shape": "square",
+   "back_text": "PEACE. If the Elephant is fully in a Company-controlled region, clear unrest and open all orders instead. Top of Stack: Invade or Rebel?",
+   "back_sheet_position": "back3 r2c1"
+  },
+  {
+   "id": "madras_windfall",
+   "type": "windfall",
+   "modifier": null,
+   "windfall_value": 1,
+   "region": "Madras",
+   "shape": "none",
+   "back_text": "WINDFALL. Gain for writers here and in adjacent regions. (£1)",
+   "back_sheet_position": "back2 r1c2"
+  },
+  {
+   "id": "madras_peace",
+   "type": "peace",
+   "modifier": null,
+   "windfall_value": null,
+   "region": "Madras",
+   "shape": "triangle",
+   "back_text": "PEACE. If the Elephant is fully in a Company-controlled region, clear unrest and open all orders instead. Top of Stack: Invade or Rebel?",
+   "back_sheet_position": "back3 r2c2"
+  },
+  {
+   "id": "madras_shuffle",
+   "type": "shuffle",
+   "modifier": null,
+   "windfall_value": null,
+   "region": "Madras",
+   "shape": "circle",
+   "back_text": "SHUFFLE. Top of Stack: Invade or Rebel? Shuffle this tile in with the deck. Then shuffle the discards and place them on top.",
+   "back_sheet_position": "back3 r3c1"
+  }
+ ],
+ "pairing_method": "Each back has a small circle in its top-right corner showing a miniature of the paired front (printed note: 'Small circle indicates front pair for each back'). Verified by viewing every marker against the fronts (Punjab=bearded sword figure, Delhi=purple horseman, Bombay=fish, Maratha=orange horseman, Bengal=tiger, Hyderabad=hookah smoker, Mysore=two-headed bird, Madras=deity in pavilion). Fronts repeat per region (e.g. Bombay front appears on 3 tiles), so a tile is identified by region+type. Cross-checked against the Pocket Guide to India (bridge_front_10): per-region list of types, modifiers and shapes matches all 20 tiles; type counts crisis6 turmoil4 windfall2 leader4 peace2 shuffle1 foreign_invasion1 = 20.",
+ "region_counts_by_type": {
+  "crisis": 6,
+  "turmoil": 4,
+  "windfall": 2,
+  "leader": 4,
+  "peace": 2,
+  "shuffle": 1,
+  "foreign_invasion": 1
+ },
+ "uncertain": [
+  "Windfall backs (Hyderabad vs Madras) are textually identical; assignment is from the marker miniatures (green hookah smoker on back1, pavilion deity on back2) and the Pocket Guide, so it is effectively certain.",
+  "Shape icons are printed on the back (bottom-right of crisis/peace/shuffle 'Invade or Rebel?' icon; small mark under leader modifier). Windfall, turmoil and foreign invasion have none."
+ ]
+}

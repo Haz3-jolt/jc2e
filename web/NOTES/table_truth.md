@@ -1,0 +1,26 @@
+# Table truth review (task: review:rules-vs-board)
+
+Question: does the board ever lie? `test/table_truth.test.tsx` plays bot games with the real engine, renders every layer `TableShell` mounts (`LAYERS`: map, armies, court, prizes, offices, tracks, ghost, spectate) with `renderToString`, reads the pieces back out of the html and compares them with the `GameState` and the printed anchors of `boardLayout.ts`.
+
+## How it works
+- `test/table_truth_dom.ts`: a small tolerant html reader (no DOM library in the repo). Every `.t-at` / `.t-box` becomes a `Piece` {x, y, w, h, title, imgs (src + alt), roles (aria-label, class, `--pc-bg`), text, STL masks}.
+- Expectations come from the state and from `boardLayout.ts` anchors, not from the layers' own planners (family identity: `--pc-bg` colour of the piece; towers: number of `tower.webp` masks; art: `asset()` file of the manifest key).
+- 30 games by default (all four scenarios, 3-6 seats, draft setup, Crown solo and two-player at all difficulties), checked every 2nd step plus the final position, about 8 s. `TRUTH_GAMES=150 TRUTH_STRIDE=1 npx vitest run test/table_truth.test.tsx` is the wide sweep (about 2.5 min; 150 games, every step, was clean after the fixes below).
+- Checked: Standing / Debt / Balance / Turn / votes / phase pawns; one VP disc per family (space, fan, flipped side); the four Power tokens; Chairman, Director of Trade / Governor General, Manager of Shipping, Military Affairs, three Presidents (holder family, card in box, fatigue cubes, treasury coin total, writers, officers in training), China office (tile, holder, ships, cubes), Governors, vacant card backs; Army boxes (commander, officers / regiments / bought alliances by exhausted flag, unbought alliances on the hexagon, no two pieces on one spot); prizes; Stock Exchange ovals, Court slots (+ dimmed immature shares), Chairman slot, Pensioners, Debtors' Prison; London display (card per slot, blackmail face-down) and the four pile counts; every region (tower levels, dome, capital flag colour, dominated flag, unrest cubes, loot / control token, half-built ship, Company control vs loot state); every order (open oval / Closed / Filled chip, writer + Presidency); ships per sea zone by exact token art (name, fresh / fatigued, Company, leased), the "In port" box, every ship drawn exactly once; storm dice; the Elephant (inside its region or on the border, facing); the next-event tile; the Tray's Parliament (laws in force, PM, Opposition Leader, law on the floor, dial); nothing off the board and no two physical pieces of different layers on one spot.
+- Extreme states (beyond what bots reach): balance 63, VP 27 / 21 / 20 / negative, 17 writers, 10 officers in training, 30 army pieces, 14 on a prize, 25 Court shares, 20 pensioners, 16 prisoners, unrest 11, tower 8, 36 ships, Elephant on a border: overflow must be printed as a number, nothing dropped.
+- "Not vacuous" tests: about 40 single-quantity mutations (debt, tower level, one order, one ship, ...) applied to the state after rendering must each be reported by `checkAll`.
+
+## Mismatches found and fixed (layers)
+1. **VP above 20 was shown as 20** (`TracksLayer`). Bot games reach 21-26 VP at final scoring. The printed VP track ends at 20; the family's marker is turned to its printed "+20" side and goes round again. Now `vpSpace()`: 21 VP = "+20" disc on space 1, 41 VP = "+40" disc on space 1; the hover title says so.
+2. **Company Balance above 40 was shown as 40** (`TracksLayer`). Balances of 42-78 happen in bot games. The pawn still stops on the last printed square, and the real figure ("£63") is now printed in ink above it.
+3. **More than 15 writers in a Presidency (and more than 8 officers in training) piled up silently** (`offices_geom.ts`). The pieces were all drawn but offset by 3 pt with no count (bot games reach 20 writers). A "×n" is now printed on the last slot, like the Army boxes and prizes do.
+
+Everything else passed in all 150 swept games: no other mismatch between state and board was found. Notable things that are right: Governor General replaces the Director of Trade box (never both in play), Governor General treasury goes on the Director's coin spot, no ship is ever at location `china`, the Chairman slot piece is drawn once (OfficesLayer), blackmail in the London display never renders its face, overflow in the Court / Pensioners / prison / prizes / Army boxes always prints a count.
+
+## Known limits (not changed)
+- Balance above 40 and VP above 40 are shown by ink / "+40" on the end of the printed track, not on printed squares (the board has none).
+- Tower levels above 6 show 6 drawn levels plus the number in ink (existing design).
+- Cash, shipyards / workshops / luxuries and laws are not on the board (family mats and the Tray), so they are outside this check (only the Tray's Parliament row is checked).
+- The storm dice follow the log text (`stormZones`), because the engine keeps no storm state; the test only checks the number of dice against the same log line.
+- Positions are checked to 0.75 pt (pawns, pieces on slots) or to the printed rectangle (boxes); a piece covering a printed number is not detected (that is the visual review's job).
+- `agents_view_adversarial.test.ts` (another engineer's file) fails in the full run: "expected 16 to be greater than 20" for the draft view. Not touched.

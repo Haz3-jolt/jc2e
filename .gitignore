@@ -1,0 +1,30 @@
+# secrets (the Anthropic key lives in .env.local, server-side only)
+.env
+.env.*
+!.env.example
+
+# dependencies and build output
+node_modules/
+web/dist-player/
+*.tsbuildinfo
+
+# the original print-and-play download (318 MB of PDFs); the extracted art the game uses is in web/assets/
+assests/
+
+# design review scratch (screenshots, specimens, feedback rounds); decisions are recorded in web/DESIGN.md
+.design-review/
+
+# local Claude Code settings
+.claude/settings.local.json
+
+# OS and editor
+.DS_Store
+*.log
+
+# generated run output kept locally (persona eval runs, audit screenshots)
+web/NOTES/eval_runs/
+web/NOTES/ux_audit/
+web/NOTES/flow_verify/
+web/NOTES/cinema_review/
+# generated scratch preview (NOTES/table_pieces.md)
+web/pieces-preview.*

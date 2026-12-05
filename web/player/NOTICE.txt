@@ -1,0 +1,48 @@
+JOHN COMPANY (digital adaptation, player-only edition)
+======================================================
+
+An unofficial, fan-made, free and NON-COMMERCIAL digital adaptation of
+
+    John Company: Second Edition
+    Game design, graphic design and research: Cole Wehrle
+    Published by Wehrlegig Games LLC
+
+Credits as printed in the official rulebook (Rules of Play, p. 47):
+
+    Game Design, Graphic Design, and Research: Cole Wehrle
+    Development: Drew Wehrle (Second Edition), Chas Threlkeld (First Edition)
+    Design of the Crown: Richard Wilkins
+    Art: Janek Lipinski (board, portraits, icons, textures), Amita Pai (ganjifa paintings),
+         Amarjeet Bitke (sculpts), Corey DeVore (sculpts)
+    Editor: Travis D. Hill
+    Tabletop Simulator Module: Drew Wehrle
+    Playtesting: the many testers named in the rulebook
+
+Licence
+-------
+The game, its print-and-play files and this adaptation are licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International licence (CC BY-NC-SA 4.0):
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+  * Attribution:   keep these credits and this notice, link the licence, say what you changed.
+  * NonCommercial: no selling, no paywall, no advertising.
+  * ShareAlike:    anything you build on this must be shared under the same licence.
+
+Changes made
+------------
+This is a digital adaptation: the rules are re-implemented as software (including the Crown automaton from the
+Crown Handbook); the artwork is cropped from the print-and-play files, laid out afresh and re-encoded as smaller
+WebP images; the two rulebook PDFs in assets/rules/ are smaller page-by-page re-renderings of the official files.
+See assets/rules/NOTICE.txt for the rulebook files.
+
+This adaptation is not made, reviewed, endorsed or sponsored by Wehrlegig Games or by anyone credited above.
+If the rulebook and this app disagree, the rulebook is right.
+
+Third-party software
+--------------------
+Preact (MIT licence, Copyright (c) 2015-present Jason Miller and contributors): https://github.com/preactjs/preact
+
+Privacy
+-------
+No accounts, no analytics, no advertising, no network requests while you play (a Content-Security-Policy in
+index.html enforces this in the browser). Saved games live only in this browser's local storage.

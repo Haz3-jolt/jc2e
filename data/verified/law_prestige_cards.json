@@ -1,0 +1,873 @@
+{
+  "meta": {
+    "source_images": "bridge_front_1..7, 9, 10 and punch_front_8",
+    "law_card_label_meaning": "The POWER / BONUS / TAX label at the bottom-left of a law face is used in place of an enterprise/share/prize icon. Per rules (Parliament Meets, Selecting a Law and Policy) the PM rotates the policy dial either direction and must stop at the first space matching the icon printed on the law. Punchboard sheet 8 shows the Prime Minister wheel: its spaces are coloured TAX (red, some 'TAX & WINDOW TAX'), POWER (purple) or BONUS (green), each with a target icon (shipping anchor, manufacturing gear, social top hat, Company share shield). So a labelled law matches the first dial space of that consequence type regardless of target; an icon law matches the first dial space whose target is that enterprise type / Company share (any consequence). Consequences: Tax = each player pays 1 per target owned (window tax variant pays per window icon); Bonus = each player takes 1 per target owned; Power = swap that target's power marker with the next higher one.",
+    "law_support_note": "Starting support is the number printed at bottom right of the law (Votes marker start). Law fails at -1 support or less.",
+    "verified": true
+  },
+  "laws": [
+    {
+      "id": "law_calico_acts",
+      "name": "Calico Acts",
+      "number": 31,
+      "dilemma": false,
+      "policy_icon": {
+        "kind": "enterprise_type",
+        "value": "manufacturing"
+      },
+      "card_label": null,
+      "starting_support": 1,
+      "extra_action": {
+        "icon": "gear",
+        "family_action": "purchase_workshop",
+        "text": "After taking any family action(s), you may buy a workshop."
+      },
+      "text": "When passed, players gain \u00a32 for each manufacturing enterprise they own. At the start of the Revenue phase, lower the Company Balance by \u00a31 for every \u00a37. Skip this penalty after deregulation.",
+      "if_passed": null,
+      "if_failed": null
+    },
+    {
+      "id": "law_envoy_to_china",
+      "name": "Envoy to China",
+      "number": 32,
+      "dilemma": false,
+      "policy_icon": {
+        "kind": "enterprise_type",
+        "value": "shipping"
+      },
+      "card_label": null,
+      "starting_support": -3,
+      "extra_action": null,
+      "text": "Trade in China is worth \u00a35 per export icon. If the office has not been created, create the Superintendent of Trade in China office.",
+      "if_passed": null,
+      "if_failed": null
+    },
+    {
+      "id": "law_army_spending",
+      "name": "Army Spending",
+      "number": 33,
+      "dilemma": false,
+      "policy_icon": null,
+      "card_label": "TAX",
+      "starting_support": -4,
+      "extra_action": {
+        "icon": "musket",
+        "family_action": "enlist_officer",
+        "text": "After taking any family action(s), you may enlist an officer."
+      },
+      "text": "Place 2 regiments in each Army.",
+      "if_passed": null,
+      "if_failed": null
+    },
+    {
+      "id": "law_board_of_control",
+      "name": "Board of Control",
+      "number": 34,
+      "dilemma": false,
+      "policy_icon": null,
+      "card_label": "POWER",
+      "starting_support": 0,
+      "extra_action": null,
+      "text": "Once per turn, after any office except the Chairman has finished acting, the Prime Minister may remove its officeholder. The piece is returned to its supply and the office card is added to the Vacant Offices box.",
+      "if_passed": null,
+      "if_failed": null
+    },
+    {
+      "id": "law_debt_restructure",
+      "name": "Debt Restructure",
+      "number": 35,
+      "dilemma": false,
+      "policy_icon": null,
+      "card_label": "TAX",
+      "starting_support": -3,
+      "extra_action": {
+        "icon": "company_share",
+        "family_action": "seek_share",
+        "text": "After taking any family action(s), you may seek a share."
+      },
+      "text": "Lower the Company Debt marker to the leftmost space.",
+      "if_passed": null,
+      "if_failed": null
+    },
+    {
+      "id": "law_inclosure_acts",
+      "name": "Inclosure Acts",
+      "number": 36,
+      "dilemma": false,
+      "policy_icon": null,
+      "card_label": "BONUS",
+      "starting_support": -4,
+      "extra_action": null,
+      "text": "Each family member on a prize now earns their family \u00a31 during the Bonuses phase.",
+      "if_passed": null,
+      "if_failed": null
+    },
+    {
+      "id": "law_tenure_limits",
+      "name": "Tenure Limits",
+      "number": 37,
+      "dilemma": false,
+      "policy_icon": null,
+      "card_label": "POWER",
+      "starting_support": 0,
+      "extra_action": {
+        "icon": "writer_quill_hand",
+        "family_action": "enlist_writer",
+        "text": "After taking any family action(s) other than enlist writer, you may gain a single writer."
+      },
+      "text": "The Chairman will always retire during the first step of the London Season.",
+      "if_passed": null,
+      "if_failed": null
+    },
+    {
+      "id": "law_sepoy_recruitment",
+      "name": "Sepoy Recruitment",
+      "number": 38,
+      "dilemma": false,
+      "policy_icon": null,
+      "card_label": "BONUS",
+      "starting_support": -3,
+      "extra_action": null,
+      "text": "Regiments no longer add to Company expenses. In attacks against the Company, each unrest is worth +1 strength.",
+      "if_passed": null,
+      "if_failed": null
+    },
+    {
+      "id": "law_ship_subsidy",
+      "name": "Ship Subsidy",
+      "number": 39,
+      "dilemma": false,
+      "policy_icon": null,
+      "card_label": "TAX",
+      "starting_support": -3,
+      "extra_action": {
+        "icon": "anchor",
+        "family_action": "purchase_shipyard",
+        "text": "After taking any family action(s), you may buy a shipyard."
+      },
+      "text": "Fitting player ships now costs \u00a32 for the Manager of Shipping and for private firms.",
+      "if_passed": null,
+      "if_failed": null
+    },
+    {
+      "id": "law_trade_regulations",
+      "name": "Trade Regulations",
+      "number": 40,
+      "dilemma": false,
+      "policy_icon": {
+        "kind": "enterprise_type",
+        "value": "shipping"
+      },
+      "card_label": null,
+      "starting_support": -1,
+      "extra_action": null,
+      "text": "Each President's bonus is added to the Company Balance.",
+      "if_passed": null,
+      "if_failed": null
+    },
+    {
+      "id": "law_zamindar_taxes",
+      "name": "Zamindar Taxes",
+      "number": 41,
+      "dilemma": false,
+      "policy_icon": {
+        "kind": "company_share",
+        "value": "company_share"
+      },
+      "card_label": null,
+      "starting_support": -2,
+      "extra_action": null,
+      "text": "All Governors add one die to their dice pool. Failed Administer actions place 2 unrest instead of 1. If the Governor General is in play, they earn an additional \u00a33 as part of their bonus for a successful Govern action. Failed Govern actions place 2 unrest in each region instead of 1.",
+      "if_passed": null,
+      "if_failed": null
+    },
+    {
+      "id": "law_treasure_reform",
+      "name": "Treasure Reform",
+      "number": 42,
+      "dilemma": false,
+      "policy_icon": {
+        "kind": "company_share",
+        "value": "company_share"
+      },
+      "card_label": null,
+      "starting_support": -3,
+      "extra_action": null,
+      "text": "All loot is now added to the Company Balance.",
+      "if_passed": null,
+      "if_failed": null
+    },
+    {
+      "id": "law_governor_general",
+      "name": "Governor General",
+      "number": 43,
+      "dilemma": false,
+      "policy_icon": {
+        "kind": "enterprise_type",
+        "value": "shipping"
+      },
+      "card_label": null,
+      "starting_support": 1,
+      "extra_action": null,
+      "text": "The Director of Trade becomes the Governor General. All Governors become pensioners. Return the Director of Trade and Governor cards to the box. Any Company ships on regions (those unfinished by Governors) are returned to the supply.",
+      "if_passed": null,
+      "if_failed": null
+    },
+    {
+      "id": "law_industry_subsidy",
+      "name": "Industry Subsidy",
+      "number": 44,
+      "dilemma": false,
+      "policy_icon": null,
+      "card_label": "TAX",
+      "starting_support": -3,
+      "extra_action": null,
+      "text": "If your opportunity token is not on the workshop space and you take the purchase workshop action, pay only \u00a33 (not \u00a35). Note: this does not apply to a workshop purchased with Calico Acts. Furthermore, a player (or the Crown) without an opportunity token will always benefit from this law. Discard this law if deregulation occurs. Note: If deregulation has already occurred, this law may still be passed.",
+      "if_passed": null,
+      "if_failed": null
+    },
+    {
+      "id": "law_writer_privileges",
+      "name": "Writer Privileges",
+      "number": 45,
+      "dilemma": false,
+      "policy_icon": {
+        "kind": "enterprise_type",
+        "value": "manufacturing"
+      },
+      "card_label": null,
+      "starting_support": -3,
+      "extra_action": null,
+      "text": "Players gain an additional \u00a31 for each of their writers placed on an order in India. If the Writer Graft Reform law is in effect, discard it. If voting on deregulation, add 5 to its initial support. Historical note: relaxed restrictions led to cheaper prices on Indian goods in Britain and popular support for broader deregulation.",
+      "if_passed": null,
+      "if_failed": null
+    },
+    {
+      "id": "law_window_tax_repeal",
+      "name": "Window Tax Repeal",
+      "number": 46,
+      "dilemma": false,
+      "policy_icon": {
+        "kind": "enterprise_type",
+        "value": "social"
+      },
+      "card_label": null,
+      "starting_support": -5,
+      "extra_action": {
+        "icon": "top_hat",
+        "family_action": "purchase_luxury",
+        "text": "After taking any family action(s), you may buy a luxury."
+      },
+      "text": "Players no longer pay window taxes. However, a player with the Tax Collector enterprise may still add a single window tax exempt from this law as per the rules on that card.",
+      "if_passed": null,
+      "if_failed": null
+    },
+    {
+      "id": "law_military_oversight",
+      "name": "Military Oversight",
+      "number": 47,
+      "dilemma": false,
+      "policy_icon": {
+        "kind": "company_share",
+        "value": "company_share"
+      },
+      "card_label": null,
+      "starting_support": 5,
+      "extra_action": null,
+      "text": "Immediately after Military Affairs acts, the Prime Minister may demote one Commander to an officer and then appoint a Commander from officers in that army following the rules for hiring and Nepotism.",
+      "if_passed": null,
+      "if_failed": null
+    },
+    {
+      "id": "law_writer_graft_reform",
+      "name": "Writer Graft Reform",
+      "number": 48,
+      "dilemma": false,
+      "policy_icon": null,
+      "card_label": "POWER",
+      "starting_support": 0,
+      "extra_action": null,
+      "text": "Writer bonuses are paid to the Company Balance track instead. Note: writers still make money from the Windfall event. If the Writer Privileges law is in effect, discard it.",
+      "if_passed": null,
+      "if_failed": null
+    },
+    {
+      "id": "law_company_aids_government",
+      "name": "Company Aids Government",
+      "number": 49,
+      "dilemma": false,
+      "policy_icon": null,
+      "card_label": "POWER",
+      "starting_support": 1,
+      "extra_action": null,
+      "text": "Advance the value of Company Shares if possible e.g. from +1/-1 VP to +2/-2 VP. Each Company Debt now costs \u00a32 during Expenses.",
+      "if_passed": null,
+      "if_failed": null
+    },
+    {
+      "id": "law_royal_protection",
+      "name": "Royal Protection",
+      "number": 50,
+      "dilemma": false,
+      "policy_icon": {
+        "kind": "enterprise_type",
+        "value": "social"
+      },
+      "card_label": null,
+      "starting_support": -3,
+      "extra_action": null,
+      "text": "If the Company would take any emergency loans the Chairman may discard this card to avoid those loans and cancel any remaining expenses. Note: this means that Standing will not be reduced from emergency loans, but will still be reduced from the Company not meeting expectations.",
+      "if_passed": null,
+      "if_failed": null
+    },
+    {
+      "id": "law_public_demands_impeachment",
+      "name": "Public Demands Impeachment!",
+      "number": 51,
+      "dilemma": true,
+      "policy_icon": null,
+      "card_label": "POWER",
+      "starting_support": 1,
+      "extra_action": null,
+      "text": "First, the Prime Minister picks one officeholder. If passed: Return officeholder to supply, and add office card to the Vacant Offices box. If failed: Company Standing falls one space. This may cause Company failure.",
+      "if_passed": "Return officeholder to supply, and add office card to the Vacant Offices box.",
+      "if_failed": "Company Standing falls one space. This may cause Company failure."
+    },
+    {
+      "id": "law_old_ideas_made_new",
+      "name": "Old Ideas Made New!",
+      "number": 52,
+      "dilemma": true,
+      "policy_icon": null,
+      "card_label": null,
+      "starting_support": null,
+      "extra_action": null,
+      "text": "Immediately search the discard pile and select one law (you may select a dilemma). Note: cards drawn this turn are not yet in the discard pile. After resolving the vote, shuffle all discards, cards drawn this turn, and this law into the deck. If there are no cards in the discard pile, ignore this card, shuffle it back into the deck, and draw a new law.",
+      "if_passed": null,
+      "if_failed": null,
+      "note": "Face shows no label/icon and no support number in the image (the selected law supplies them)."
+    },
+    {
+      "id": "law_relief_demanded_for_indian_famine",
+      "name": "Relief Demanded for Indian Famine!",
+      "number": 53,
+      "dilemma": true,
+      "policy_icon": null,
+      "card_label": "TAX",
+      "starting_support": 1,
+      "extra_action": null,
+      "text": "If passed: Enact this policy consequence a second time. If failed: The Turmoil event occurs in each home region. Add 1 unrest to every Company-controlled region.",
+      "if_passed": "Enact this policy consequence a second time.",
+      "if_failed": "The Turmoil event occurs in each home region. Add 1 unrest to every Company-controlled region."
+    },
+    {
+      "id": "law_masses_demand_franchise",
+      "name": "Masses Demand Franchise!",
+      "number": 54,
+      "dilemma": true,
+      "policy_icon": {
+        "kind": "enterprise_type",
+        "value": "social"
+      },
+      "card_label": null,
+      "starting_support": 1,
+      "extra_action": null,
+      "text": "If passed: Rotten Boroughs are now only worth one vote each. Votes now cost \u00a32 instead of \u00a31. If failed: Nothing happens.",
+      "if_passed": "Rotten Boroughs are now only worth one vote each. Votes now cost \u00a32 instead of \u00a31.",
+      "if_failed": "Nothing happens."
+    },
+    {
+      "id": "law_war_against_france",
+      "name": "War Against France!",
+      "number": 55,
+      "dilemma": true,
+      "policy_icon": null,
+      "card_label": "TAX",
+      "starting_support": 1,
+      "extra_action": null,
+      "text": "If passed: The Prime Minister selects 3 non-extra ships and 3 officers/regiments. Return ships to shipyards or their supply. Officers/regiments are returned to their supplies. If failed: Roll the storm die and resolve a Foreign Invasion event in the home region(s) associated with any sea zone shown (if none, no invasion occurs).",
+      "if_passed": "The Prime Minister selects 3 non-extra ships and 3 officers/regiments. Return ships to shipyards or their supply. Officers/regiments are returned to their supplies.",
+      "if_failed": "Roll the storm die and resolve a Foreign Invasion event in the home region(s) associated with any sea zone shown (if none, no invasion occurs)."
+    },
+    {
+      "id": "law_deregulation",
+      "name": "Deregulation",
+      "number": 56,
+      "dilemma": false,
+      "card_kind": "Special Session of Parliament (Debtor's Prison on back)",
+      "policy_icon": null,
+      "card_label": null,
+      "starting_support": {
+        "values": [
+          {
+            "support": 2,
+            "standing_debt_icons": [
+              "plain",
+              "lined"
+            ],
+            "note": "one plain circle and one lined circle printed"
+          },
+          {
+            "support": 6,
+            "standing_debt_icons": [
+              "lined",
+              "lined"
+            ],
+            "note": "two lined circles printed"
+          }
+        ],
+        "note": "Two circle icons (Standing, Debt) each plain or lined; +2 shown with one plain+one lined, +6 with both lined. Which circle is Standing vs Debt not determinable, though the rule text implies +6 when both are on lined spaces."
+      },
+      "extra_action": null,
+      "text": "At the start of a turn, the Prime Minister may call a session of Parliament to vote on this law if either Standing or Debt is on a lined space. If either piece is on a space with a star, the session must be called. In either case, no policy is proposed. The initial support of the law depends on the status of Standing and Debt: +2 / +6. The Company loses its trade monopoly. Players may now start a firm. Clear half (rounding down) of Company Debt and place the Standing marker on the \"S\" space on the track. Flip this card. If this law fails, set it aside. The Prime Minister will remain in power and the value of Company shares is advanced.",
+      "if_passed": "The Company loses its trade monopoly. Players may now start a firm. Clear half (rounding down) of Company Debt and place the Standing marker on the \"S\" space on the track. Flip this card.",
+      "if_failed": "Set it aside. The Prime Minister will remain in power and the value of Company shares is advanced."
+    }
+  ],
+  "prestige": [
+    {
+      "id": "spouse_mr_rochester",
+      "name": "Mr. Rochester",
+      "number": 11,
+      "kind": "spouse",
+      "victory_points": 2,
+      "retirement_discount_gbp": 2,
+      "vote_icons": 0,
+      "power_value": null,
+      "enterprise_type": null,
+      "cost_gbp": null,
+      "transferable": false,
+      "text": "You may no longer enlist writers as your family action. Note: the extra writer from the Tenure Limits law is still permitted."
+    },
+    {
+      "id": "spouse_esther_summerson",
+      "name": "Esther Summerson",
+      "number": 12,
+      "kind": "spouse",
+      "victory_points": 2,
+      "retirement_discount_gbp": 1,
+      "vote_icons": 0,
+      "power_value": null,
+      "enterprise_type": null,
+      "cost_gbp": null,
+      "transferable": false,
+      "text": "You may no longer take or own blackmail cards. Any you currently have facedown must be traded or discarded. Faceup blackmail cards must be discarded."
+    },
+    {
+      "id": "spouse_john_thorpe",
+      "name": "John Thorpe",
+      "number": 13,
+      "kind": "spouse",
+      "victory_points": 2,
+      "retirement_discount_gbp": 2,
+      "vote_icons": 0,
+      "power_value": null,
+      "enterprise_type": null,
+      "cost_gbp": null,
+      "transferable": false,
+      "text": "You may no longer purchase or own workshops. Any you currently have must be traded or discarded."
+    },
+    {
+      "id": "spouse_violet_effingham",
+      "name": "Violet Effingham",
+      "number": 14,
+      "kind": "spouse",
+      "victory_points": 3,
+      "retirement_discount_gbp": 1,
+      "vote_icons": 0,
+      "power_value": null,
+      "enterprise_type": null,
+      "cost_gbp": null,
+      "transferable": false,
+      "text": "You may no longer purchase or own shipyards. Any you currently have must be traded or discarded. (Fitted ships associated with discarded shipyards remain in play.)"
+    },
+    {
+      "id": "spouse_joseph_sedley",
+      "name": "Joseph Sedley",
+      "number": 15,
+      "kind": "spouse",
+      "victory_points": 2,
+      "retirement_discount_gbp": 1,
+      "vote_icons": 0,
+      "power_value": null,
+      "enterprise_type": null,
+      "cost_gbp": null,
+      "transferable": false,
+      "text": "You may no longer seek or own Company shares. If you are Chairman, move your family member back into the Court as a share and vacate the office. Any shares you have must be traded or removed."
+    },
+    {
+      "id": "spouse_becky_sharp",
+      "name": "Becky Sharp",
+      "number": 16,
+      "kind": "spouse",
+      "victory_points": 2,
+      "retirement_discount_gbp": 0,
+      "vote_icons": 0,
+      "power_value": null,
+      "enterprise_type": null,
+      "cost_gbp": null,
+      "transferable": false,
+      "text": "When taking prestige cards, you may take a card from the top of the deck instead as long as there is at least one card in the display.",
+      "note": "No retirement discount badge is printed on this card."
+    },
+    {
+      "id": "spouse_william_collins",
+      "name": "William Collins",
+      "number": 17,
+      "kind": "spouse",
+      "victory_points": 2,
+      "retirement_discount_gbp": 1,
+      "vote_icons": 0,
+      "power_value": null,
+      "enterprise_type": null,
+      "cost_gbp": null,
+      "transferable": false,
+      "text": "You may no longer enlist officers as your family action. Note: the extra officer from the Army Spending law is still permitted."
+    },
+    {
+      "id": "spouse_lady_glencora",
+      "name": "Lady Glencora",
+      "number": 18,
+      "kind": "spouse",
+      "victory_points": 2,
+      "retirement_discount_gbp": 2,
+      "vote_icons": 0,
+      "power_value": null,
+      "enterprise_type": null,
+      "cost_gbp": null,
+      "transferable": false,
+      "text": "Remove your opportunity marker from the game. It is never placed when you take an action. Note: you may still gain extra actions from laws and an extra writer when there are 4+ vacancies."
+    },
+    {
+      "id": "spouse_lord_highgate",
+      "name": "Lord Highgate",
+      "number": 19,
+      "kind": "spouse",
+      "victory_points": 3,
+      "retirement_discount_gbp": 2,
+      "vote_icons": 0,
+      "power_value": null,
+      "enterprise_type": null,
+      "cost_gbp": null,
+      "transferable": false,
+      "text": "You may only retire to the 8 or 12 victory point prizes."
+    },
+    {
+      "id": "spouse_lady_newcome",
+      "name": "Lady Newcome",
+      "number": 20,
+      "kind": "spouse",
+      "victory_points": 3,
+      "retirement_discount_gbp": 2,
+      "vote_icons": 0,
+      "power_value": null,
+      "enterprise_type": null,
+      "cost_gbp": null,
+      "transferable": false,
+      "text": "Act as if your enterprises no longer have vote icons. Remove your \"Vote with my Enterprises\" promise from the game, even if it is owned by another player. Any enterprises you transfer to another player cannot be used to vote with that turn."
+    },
+    {
+      "id": "ent_shipbuilders",
+      "name": "Shipbuilders",
+      "number": 21,
+      "kind": "enterprise",
+      "victory_points": 0,
+      "retirement_discount_gbp": null,
+      "vote_icons": 0,
+      "power_value": null,
+      "enterprise_type": "shipping",
+      "icon": "anchor",
+      "window_icons": 0,
+      "cost_gbp": null,
+      "transferable": true,
+      "text": "Whenever the Manager of Shipping buys an extra ship or Company ship, take \u00a31 from the bank for each."
+    },
+    {
+      "id": "ent_tax_collectors",
+      "name": "Tax Collectors",
+      "number": 22,
+      "kind": "enterprise",
+      "victory_points": 0,
+      "retirement_discount_gbp": null,
+      "vote_icons": 0,
+      "power_value": null,
+      "enterprise_type": "manufacturing",
+      "icon": "gear",
+      "window_icons": 0,
+      "cost_gbp": null,
+      "transferable": true,
+      "text": "With the Prime Minister's consent, you may treat the proposed policy as if it includes an additional window tax. This must be decided before voting begins. If you win a vote as the Opposition Leader, you may add an additional window tax to the policy you decide."
+    },
+    {
+      "id": "ent_labour_newspaper",
+      "name": "Labour Newspaper",
+      "number": 23,
+      "kind": "enterprise",
+      "victory_points": 0,
+      "retirement_discount_gbp": null,
+      "vote_icons": 4,
+      "vote_condition": "Only when voting on a manufacturing or shipping policy",
+      "power_value": null,
+      "enterprise_type": "manufacturing",
+      "icon": "gear",
+      "window_icons": 0,
+      "cost_gbp": null,
+      "transferable": true,
+      "text": "If voting on a manufacturing or shipping policy: [4 vote icons]."
+    },
+    {
+      "id": "ent_foundry",
+      "name": "Foundry",
+      "number": 24,
+      "kind": "enterprise",
+      "victory_points": 0,
+      "retirement_discount_gbp": null,
+      "vote_icons": 0,
+      "power_value": null,
+      "enterprise_type": "manufacturing",
+      "icon": "gear",
+      "window_icons": 0,
+      "cost_gbp": null,
+      "transferable": true,
+      "text": "Each time any player purchases a workshop or a regiment is added to an Army, you take \u00a31 from the bank."
+    },
+    {
+      "id": "ent_stock_broker",
+      "name": "Stock Broker",
+      "number": 25,
+      "kind": "enterprise",
+      "victory_points": 0,
+      "retirement_discount_gbp": null,
+      "vote_icons": 0,
+      "power_value": null,
+      "enterprise_type": "social",
+      "icon": "top_hat",
+      "window_icons": 0,
+      "cost_gbp": null,
+      "transferable": true,
+      "text": "When seeking shares, treat every space as if it costs \u00a31. Other players may use this power with your permission."
+    },
+    {
+      "id": "ent_social_magazine",
+      "name": "Social Magazine",
+      "number": 26,
+      "kind": "enterprise",
+      "victory_points": 0,
+      "retirement_discount_gbp": null,
+      "vote_icons": 4,
+      "vote_condition": "Only when voting on a Social or Company share policy",
+      "power_value": null,
+      "enterprise_type": "social",
+      "icon": "top_hat",
+      "window_icons": 0,
+      "cost_gbp": null,
+      "transferable": true,
+      "text": "If voting on a Social or Company share policy: [4 vote icons]."
+    },
+    {
+      "id": "ent_scottish_castle",
+      "name": "Scottish Castle",
+      "number": 27,
+      "kind": "enterprise",
+      "victory_points": 3,
+      "retirement_discount_gbp": null,
+      "vote_icons": 0,
+      "power_value": null,
+      "enterprise_type": "social",
+      "icon": "top_hat",
+      "window_icons": 2,
+      "cost_gbp": null,
+      "transferable": true,
+      "text": "(No text; 3 VP and 2 window tax icons.)"
+    },
+    {
+      "id": "ent_rotten_borough_1",
+      "name": "Rotten Borough",
+      "number": 28,
+      "kind": "enterprise",
+      "victory_points": 0,
+      "retirement_discount_gbp": null,
+      "vote_icons": 3,
+      "power_value": null,
+      "enterprise_type": "social",
+      "icon": "top_hat",
+      "window_icons": 0,
+      "cost_gbp": null,
+      "transferable": true,
+      "text": "(No text; 3 vote icons.) Reduced to 1 vote each if Masses Demand Franchise! passes."
+    },
+    {
+      "id": "ent_rotten_borough_2",
+      "name": "Rotten Borough",
+      "number": 29,
+      "kind": "enterprise",
+      "victory_points": 0,
+      "retirement_discount_gbp": null,
+      "vote_icons": 3,
+      "power_value": null,
+      "enterprise_type": "social",
+      "icon": "top_hat",
+      "window_icons": 0,
+      "cost_gbp": null,
+      "transferable": true,
+      "text": "(No text; 3 vote icons.) Reduced to 1 vote each if Masses Demand Franchise! passes."
+    },
+    {
+      "id": "ent_rotten_borough_3",
+      "name": "Rotten Borough",
+      "number": 30,
+      "kind": "enterprise",
+      "victory_points": 0,
+      "retirement_discount_gbp": null,
+      "vote_icons": 3,
+      "power_value": null,
+      "enterprise_type": "social",
+      "icon": "top_hat",
+      "window_icons": 0,
+      "cost_gbp": null,
+      "transferable": true,
+      "text": "(No text; 3 vote icons.) Reduced to 1 vote each if Masses Demand Franchise! passes."
+    }
+  ],
+  "blackmail": [
+    {
+      "id": "bm_prime_ministers_ear",
+      "name": "The Prime Minister's Ear",
+      "number": 1,
+      "power_icon_value": 2,
+      "text": "Play anytime on a turn before the Family phase to swap two adjacent power markers."
+    },
+    {
+      "id": "bm_company_fraud",
+      "name": "Company Fraud",
+      "number": 2,
+      "power_icon_value": 2,
+      "text": "Play at the start of the Revenue phase. Roll one die for each of your officeholders. Lower the Company Balance equal to twice the highest roll (to a minimum of zero) and take that much from the bank."
+    },
+    {
+      "id": "bm_letters_of_introduction",
+      "name": "Letters of Introduction",
+      "number": 3,
+      "power_icon_value": 1,
+      "text": "Play when retiring one or more pieces (in London Season or Final Scoring). Act as if you also have retirement discounts equal to those on all other players' spouses."
+    },
+    {
+      "id": "bm_scandal_leadenhall_street",
+      "name": "Scandal on Leadenhall Street",
+      "number": 4,
+      "power_icon_value": 2,
+      "text": "Play when taken from the display or anytime after the Revenue phase on a turn to force any office that is not President or Governor (or Governor General) to vacate their office without retirement."
+    },
+    {
+      "id": "bm_scandal_in_india",
+      "name": "Scandal in India",
+      "number": 5,
+      "power_icon_value": 2,
+      "text": "Play when taken from the display or anytime after the Revenue phase on a turn to force a President or Governor (or Governor General) to vacate their office without retirement."
+    },
+    {
+      "id": "bm_hiring_preference",
+      "name": "Hiring Preference",
+      "number": 6,
+      "power_icon_value": 1,
+      "text": "Play during hiring if you are a candidate. The hiring player must choose you. You may use this to ignore the Nepotism rule."
+    },
+    {
+      "id": "bm_envoy_to_the_mughals",
+      "name": "Envoy to the Mughals",
+      "number": 7,
+      "power_icon_value": null,
+      "text": "Play anytime on a turn before the Events in India phase. Move the Elephant to any legal position and then take \u00a3 equal to the highest open order in the region with the Elephant's tail.",
+      "note": "No power icon is printed on this card face in the image."
+    },
+    {
+      "id": "bm_mercantile_connection",
+      "name": "Mercantile Connection",
+      "number": 8,
+      "power_icon_value": 1,
+      "text": "Play after a check to force a President or firm to reroll any Trade roll with half as many dice, rounding down. If reduced to zero dice, treat roll as failure."
+    },
+    {
+      "id": "bm_diplomatic_connection",
+      "name": "Diplomatic Connection",
+      "number": 9,
+      "power_icon_value": 2,
+      "text": "Play after a check to force a Commander to reroll any Deploy roll with half as many dice, rounding down. If reduced to zero dice, treat roll as failure."
+    },
+    {
+      "id": "bm_man_on_the_inside",
+      "name": "Man on the Inside",
+      "number": 10,
+      "power_icon_value": 1,
+      "text": "Play this card to cancel the effect of a blackmail card when played. The canceled card should be taken into your play area face up. You cannot play this card to cancel Letters of Introduction during Final Scoring."
+    }
+  ],
+  "enterprises_small": {
+    "counts": {
+      "shipyard": 22,
+      "workshop": 20,
+      "luxury": 16
+    },
+    "shipyard": {
+      "enterprise_type": "shipping",
+      "cost_gbp": 2,
+      "bonus_gbp_per_turn_if_ship_fitted": 1,
+      "votes": 1,
+      "victory_points": 0,
+      "window_icons": 0,
+      "has_matching_ship_token": true,
+      "names": [
+        "Atlas",
+        "Britannia",
+        "Constant Friend",
+        "Diligence",
+        "Eliza",
+        "Fortitude",
+        "Ganges",
+        "Hampshire",
+        "Indefatigable",
+        "James",
+        "King George",
+        "Lady Flora",
+        "Neptune",
+        "Obra Dinn",
+        "Queen Charlotte",
+        "Recovery",
+        "Samaritan",
+        "Thistleworth",
+        "Union",
+        "Walpole",
+        "York",
+        "Zenobia"
+      ]
+    },
+    "workshop": {
+      "enterprise_type": "manufacturing",
+      "cost_gbp": 5,
+      "bonus_gbp_per_turn": 1,
+      "votes": 2,
+      "victory_points": 0,
+      "victory_points_if_company_fails": 1,
+      "window_icons": 0,
+      "invested_side_note": "Flipping to its invested side removes the bonus and the fail-score."
+    },
+    "luxury": {
+      "enterprise_type": "social",
+      "cost_gbp": 4,
+      "victory_points": 2,
+      "votes": 0,
+      "window_icons": 1,
+      "note": "Each luxury has a window tax icon. Starting luxuries add 2 VP each at setup."
+    }
+  },
+  "uncertain": [
+    "Which single spouse is worth power at final scoring (rules text says 'one spouse' is) is not visible on any spouse face in the render and not in text; power_value left null for all spouses.",
+    "Law card 'type label' (POWER/BONUS/TAX) meaning is inferred from the Parliament Meets rules and the Prime Minister wheel on punch_front_8 (labelled laws match the first dial space of that consequence type); not stated explicitly by a rule sentence.",
+    "Old Ideas Made New! (law 52) shows no policy label/icon and no starting support number; both left null.",
+    "Prestige enterprise cards have no printed power value (power comes from the Power track); power_value left null. Enterprise cost_gbp null because prestige cards are won, not bought.",
+    "Window icons on prestige enterprises other than Scottish Castle (2) are recorded as 0 because none are visible on the faces.",
+    "Becky Sharp shows no retirement-discount badge, recorded as 0 (no discount).",
+    "Deregulation starting support: +2 is shown with one plain and one lined circle (the other combination order is ambiguous), +6 with two lined circles; the Standing/Debt assignment of each circle was not resolved.",
+    "Envoy to the Mughals blackmail card shows no power icon in the image; power_icon_value null (likely 0 or intentionally blank)."
+  ]
+}

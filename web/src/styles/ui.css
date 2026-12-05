@@ -1,0 +1,53 @@
+/* Shared primitives (components/ui.tsx). Printed-ledger treatment: hairline rules, flat bars, square corners. */
+.money { font-variant-numeric: lining-nums tabular-nums; font-weight: 600; }
+.good { color: var(--ok); } .bad { color: var(--bad); }
+/* dice are drawn like the printed ones: red body, ivory pips (the print only has faces 1, 3, 5; see Marks.tsx for the log dice). The lucky low rolls get a brass ring, high rolls fade. */
+.dice { display: inline-flex; gap: 3px; font-size: 24px; line-height: 1; vertical-align: middle; } .dice.small { font-size: 17px; }
+.die { display: inline-block; flex: none; filter: drop-shadow(0 1px 0 rgba(40, 25, 5, .35)); }
+.die .die-face { fill: #bc1f2d; stroke: #6e0f18; stroke-width: 1.2; } .die .die-pip { fill: #f7eed7; } .die .die-num { fill: #f7eed7; font-family: var(--serif); font-weight: 700; }
+.die.good .die-face { stroke: #d8b04a; stroke-width: 2.4; } .die.bad { opacity: .6; }
+.odds-bar { display: flex; height: 7px; overflow: hidden; background: var(--line); border: 1px solid var(--line-2); border-radius: 1px; } .odds-bar .s { background: var(--ok); } .odds-bar .f { background: var(--warn); } .odds-bar .c { background: var(--bad); }
+.odds-txt { margin-top: 2px; }
+.meter { height: 7px; background: var(--line); border: 1px solid var(--line-2); border-radius: 1px; overflow: hidden; } .meter i { display: block; height: 100%; background: var(--brass); } .meter.ok i { background: var(--ok); } .meter.bad i { background: var(--bad); }
+.choicecard { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; text-align: left; padding: 7px 11px; background: var(--paper); border: 1px solid var(--line-2); border-radius: var(--radius); cursor: pointer; transition: border-color .12s, background .12s; }
+.choicecard:hover:not(:disabled) { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 4%, var(--paper)); } .choicecard.on { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); background: color-mix(in srgb, var(--accent) 6%, var(--paper-2)); }
+.choicecard:disabled { opacity: .5; cursor: not-allowed; } .choicecard.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); } .choicecard.danger:hover:not(:disabled) { border-color: var(--bad); }
+.cc-title { font-weight: 600; } .cc-cost { font-weight: 700; color: var(--brass); font-variant-numeric: lining-nums tabular-nums; } .cc-sub, .cc-reason { grid-column: 1 / -1; font-size: var(--fs-sm); color: var(--muted); } .cc-reason { color: var(--bad); } .choicecard.primary .cc-sub { color: inherit; opacity: .85; }
+.vslider { display: grid; grid-template-columns: auto 1fr auto; gap: 8px; align-items: center; } .vslider input[type=range] { width: 100%; accent-color: var(--accent); } .vslider output { min-width: 42px; text-align: right; font-weight: 700; font-variant-numeric: lining-nums tabular-nums; }
+.seg button[disabled] { opacity: .4; }
+/* an annotation in the margin of the ledger: a heavy rule on the left carries the tone */
+.callout { display: flex; gap: 8px; align-items: flex-start; padding: 6px 10px; border-radius: var(--radius-sm); border: 1px solid var(--line); border-left: 3px solid var(--rule); background: var(--paper); font-size: 13px; }
+.callout.warn { border-left-color: var(--warn); } .callout.bad { border-left-color: var(--bad); } .callout.good { border-left-color: var(--ok); } .callout.info { border-left-color: var(--brass); }
+.callout-icon { margin-top: 1px; flex: none; }
+.vsection { margin: 8px 0; } .vsection-title { font-size: var(--fs-sm); font-variant-caps: all-small-caps; letter-spacing: .11em; font-weight: 600; color: var(--muted); margin-bottom: 4px; padding-bottom: 2px; border-bottom: 1px solid var(--line); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+/* real art */
+.art { display: block; max-width: 100%; height: auto; user-select: none; -webkit-user-drag: none; }
+.icon, .coin { display: inline-block; vertical-align: -0.2em; }
+
+/* Money: real coin art inline, and stacked coins for treasuries */
+.money { white-space: nowrap; }
+.coin-inline { display: inline-block; vertical-align: -0.2em; margin-right: .18em; width: 1.12em; height: 1.12em; filter: drop-shadow(0 1px 0 rgba(0,0,0,.25)); }
+.moneystack { display: inline-flex; align-items: flex-end; gap: 7px; vertical-align: middle; }
+.ms-coins { display: inline-flex; align-items: flex-end; gap: 3px; }
+.ms-stack { position: relative; display: block; flex: none; }
+.ms-stack .ms-coin { position: absolute; left: 0; line-height: 0; filter: drop-shadow(0 1px 1px rgba(0,0,0,.35)); }
+.ms-more { position: absolute; right: -4px; top: -6px; font: 700 10px var(--serif); font-style: normal; color: var(--ink); background: var(--paper-2); border: 1px solid var(--line-2); padding: 0 3px; }
+.ms-empty { display: block; border: 1px dashed var(--line-2); border-radius: 50%; }
+.ms-total { font: 700 1.05em var(--serif); }
+
+/* dev galleries (?assets=, ?gallery) */
+.agal { padding: 12px 16px 40px; max-width: 1840px; margin: 0 auto; }
+.agal-head { display: flex; flex-direction: column; gap: 8px; margin-bottom: 10px; } .agal h1 { font-size: 22px; }
+.agal-nav { display: flex; flex-wrap: wrap; gap: 4px; } .agal-nav a { padding: 2px 9px; border: 1px solid var(--line-2); border-radius: var(--radius-sm); color: var(--muted); text-decoration: none; font-size: 13px; } .agal-nav a.on { color: var(--accent-ink); background: var(--accent); border-color: var(--accent); } .agal-nav a:hover:not(.on) { border-color: var(--accent); color: var(--ink); }
+.agal-tools { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+.agal-grid { display: flex; flex-wrap: wrap; gap: 14px; padding: 14px; border: 1px solid var(--line-2); border-radius: var(--radius); align-items: flex-start; }
+.agal-tile { margin: 0; text-align: center; font-size: 10px; line-height: 1.25; word-break: break-all; } .agal-img { display: block; width: 100%; background: none; border: 0; padding: 0; cursor: copy; } .agal-img img { display: block; margin: 0 auto 4px; }
+.gal-table td { vertical-align: baseline; } .gal-links { display: flex; flex-wrap: wrap; gap: 2px; }
+
+/* a11y: skip link (visible only when focused), decision panel as a programmatic focus target */
+.skip-link { position: absolute; left: 8px; top: -60px; z-index: 200; background: var(--paper); color: var(--ink); border: 2px solid var(--accent); padding: 8px 12px; font: 600 var(--fs-md) var(--serif); text-decoration: none; }
+.skip-link:focus { top: 8px; }
+.decision:focus, .gameover:focus { outline: none; }
+.decision:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

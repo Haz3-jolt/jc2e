@@ -1,0 +1,289 @@
+=== PAGE 1 ===
+[591,763] 12
+[12,22] Bridge Cards (Backs)
+=== PAGE 2 ===
+[591,763] 13
+[12,22] Bridge Cards (Backs)
+=== PAGE 3 ===
+[591,763] 14
+[12,22] Bridge Cards (Backs)
+=== PAGE 4 ===
+[591,763] 15
+[12,22] Bridge Cards (Backs)
+=== PAGE 5 ===
+[591,763] 16
+[12,22] Bridge Cards (Backs)
+=== PAGE 6 ===
+[591,763] 17
+[12,22] Bridge Cards (Backs)
+=== PAGE 7 ===
+[591,763] 18
+[83,738] 7
+[139,687] Chosen by:
+[152,683] Director of Trade.
+[77,585] PRESIDENT OF
+[96,603] BENGAL
+[139,539] Candidates:
+[152,538] Consider writers
+[163,541] and Governors
+[174,541] associated with
+[185,543] this Presidency.
+[244,738] 6
+[300,687] Chosen by:
+[314,683] Director of Trade.
+[239,585] PRESIDENT OF
+[258,601] MADRAS
+[300,539] Candidates:
+[314,538] Consider writers
+[325,541] and Governors
+[336,541] associated with
+[346,543] this Presidency.
+[406,738] 5
+[462,687] Chosen by:
+[476,683] Director of Trade.
+[400,585] PRESIDENT OF
+[419,600] BOMBAY
+[462,539] Candidates:
+[476,538] Consider writers
+[486,541] and Governors
+[497,541] associated with
+[508,543] this Presidency.
+[76,340] 4 | MILITARY
+[97,350] AFFAIRS
+[139,287] Candidates:
+[152,301] Consider
+[163,286] Commanders. If
+[174,290] none, consider
+[185,286] oﬃ  cers. If none,
+[196,288] consider oﬃ  cers-
+[206,299] in-training.
+[139,435] Chosen by:
+[152,446] Chairman.
+[244,486] 3
+[300,435] Chosen by:
+[314,446] Chairman.
+[239,340] MANAGER OF
+[258,340] SHIPPING
+[300,287] Candidates:
+[314,287] Consider writers.
+[406,486] 2
+[462,435] Chosen by:
+[476,446] Chairman.
+[400,337] DIRECTOR OF
+[419,358] TRADE
+[462,287] Candidates:
+[476,280] Consider any oﬃ  ce
+[486,283] except Governors
+[497,284] or the Chairman.
+[508,289] If none, writers.
+[83,234] 1
+[139,183] Chosen by:
+[152,176] Court of Directors.
+[87,80] CHAIRMAN
+[139,35] Candidates:
+[152,35] Consider pieces
+[163,37] in the Court of
+[174,50] Directors.
+[258,63] The Deregulation rules
+[280,73] are in effect.
+[238,36] Deregulation
+[301,125] -1
+[274,98] Debtor’s Prison
+[12,22] Bridge Cards (Backs)
+=== PAGE 8 ===
+[591,763] 19
+[83,732] 15
+[139,687] Chosen by:
+[152,694] Its President
+[77,587] GOVERNOR OF
+[96,578] HYDERABAD
+[139,539] Candidates:
+[152,538] Consider writers
+[163,543] and oﬃ  cers in
+[174,543] this Presidency.
+[244,732] 14
+[300,687] Chosen by:
+[314,694] Its President
+[239,587] GOVERNOR OF
+[258,592] MARATHA
+[300,539] Candidates:
+[314,538] Consider writers
+[325,543] and oﬃ  cers in
+[336,543] this Presidency.
+[406,732] 13
+[462,687] Chosen by:
+[476,694] Its President
+[400,587] GOVERNOR OF
+[419,612] DELHI
+[462,539] Candidates:
+[476,538] Consider writers
+[486,543] and oﬃ  cers in
+[497,543] this Presidency.
+[83,479] 12
+[139,435] Chosen by:
+[152,441] Its President
+[77,335] GOVERNOR OF
+[96,352] PUNJAB
+[139,287] Candidates:
+[152,286] Consider writers
+[163,291] and oﬃ  cers in
+[174,290] this Presidency.
+[244,479] 11
+[300,435] Chosen by:
+[314,427] President of Bengal
+[239,335] GOVERNOR OF
+[258,350] BENGAL
+[300,287] Candidates:
+[314,286] Consider writers
+[325,291] and oﬃ  cers in
+[336,290] this Presidency.
+[406,479] 10
+[462,435] Chosen by:
+[476,426] President of Madras
+[400,335] GOVERNOR OF
+[419,349] MADRAS
+[462,287] Candidates:
+[476,286] Consider writers
+[486,291] and oﬃ  cers in
+[497,290] this Presidency.
+[82,234] 9
+[139,183] Chosen by:
+[152,172] President of Bombay
+[77,83] GOVERNOR OF
+[96,96] BOMBAY
+[139,35] Candidates:
+[152,33] Consider writers
+[163,39] and oﬃ  cers in
+[174,38] this Presidency.
+[244,234] 8
+[300,35] Candidates:
+[300,35] Consider writers. | Chosen by:
+[314,193] Chairman.
+[246,76] SUPERINTENDENT OF
+[260,75] TRADE IN CHINA
+[406,234] 2
+[462,183] Chosen by:
+[476,193] Chairman.
+[399,79] GOVERNOR
+[421,90] GENERAL
+[462,35] Candidates:
+[476,40] Consider any
+[486,34] oﬃ  ce except the
+[497,41] Chairman. If
+[508,42] none, writers.
+[12,22] Bridge Cards (Backs)
+=== PAGE 9 ===
+[591,763] 20
+[78,548] COMPANY
+[84,713] FAILURE
+[240,548] COMPANY
+[246,713] FAILURE
+[401,548] COMPANY
+[408,713] FAILURE
+[78,296] COMPANY
+[84,461] FAILURE
+[240,296] COMPANY
+[246,461] FAILURE
+[408,300] 2
+[455,362] 1
+[438,393] 2
+[466,317] 2
+[491,296] 1
+[429,277] Situation in India
+[401,459] X
+[417,453] Dome with  | tower levels  | equal to X.
+[417,482] Closed Order.
+[417,494] Elephant
+[498,459] Empire  | ﬂ ags.
+[498,482] Governor  | overlay.
+[454,444] Legend
+[106,24] Situation in India
+[86,46] 1
+[132,110] 1
+[114,141] 2
+[107,111] 2
+[146,162] 1
+[143,65] 2
+[163,41] 1
+[77,207] X
+[94,200] Dome with  | tower levels  | equal to X.
+[94,230] Closed Order.
+[94,241] Elephant
+[175,207] Empire  | ﬂ ags.
+[175,230] Governor  | overlay.
+[131,191] Legend
+[249,46] 0
+[293,110] 1
+[359,65] 1
+[276,141] 1
+[269,111] 1
+[308,162] 1
+[239,207] X
+[306,68] 2
+[329,43] 1
+[255,200] Dome with  | tower levels  | equal to X.
+[255,230] Closed Order.
+[255,242] Elephant
+[337,207] Empire  | ﬂ ags.
+[337,230] Governor  | overlay.
+[268,24] Situation in India
+[292,191] Legend
+[406,227] 16
+[462,183] Chosen by:
+[476,189] Its President
+[400,83] GOVERNOR OF
+[419,96] MYSORE
+[462,35] Candidates:
+[476,33] Consider writers
+[486,39] and oﬃ  cers in
+[497,38] this Presidency.
+[12,22] Bridge Cards (Backs)
+=== PAGE 10 ===
+[591,763] 21
+[108,537] MADRAS
+[111,622] BENGAL
+[107,708] BOMBAY
+[270,537] MADRAS
+[272,622] BENGAL
+[269,708] BOMBAY
+[431,537] MADRAS
+[434,622] BENGAL
+[430,708] BOMBAY
+[107,284] BOMBAY
+[111,370] BENGAL
+[108,456] MADRAS
+[269,284] BOMBAY
+[270,370] MADRAS
+[272,456] BENGAL
+[430,284] BOMBAY
+[431,370] MADRAS
+[434,456] BENGAL
+[107,32] BOMBAY
+[108,118] MADRAS
+[111,203] BENGAL
+[243,24] Steps of Region Loss
+[234,55] 1. Tarnish the Commander’s Name.  |  e Commander returns half  | (rounding up) of their trophies and  | is removed.  | 2. Oﬃ  cer Rout. Roll a die for every  | oﬃ  cer in the Army and remove it if  | the roll is a 6. | 3. Governor Elimination. Remove the  | Governor and its oﬃ  ce card.  | 4. Restore Local Authority. Remove  | any Company pieces in the region  | (including unrest). Place a dome  | back in the region with one tower  | level. Place the region’s control  | token back in its region. Close every  | open order in the region. If all are  | already closed, resolve a Cascade. | 5. Company Humiliation. Lower the  | Company’s Standing by one to the  | le  for each region lost this turn  | (including this region).
+[401,43] COMPANY
+[408,208] FAILURE
+[12,22] Bridge Cards (Backs)
+=== PAGE 11 ===
+[591,763] 22
+[432,277] Dividing Loot
+[421,414] Easy to Miss Rules
+[395,302] First, take cash from the bank  | equal to value on loot token +  | £4 for each tower level.  en,  | starting with the Commander and  | going clockwise players take:
+[395,355] £1 if they are Commander.
+[395,369] £1 for each oﬃ  cer used.
+[395,384] A er going around, pay £1 for  | each regiment and local alliance to  | bank.  en repeat if loot remains.
+[395,438] Minimum loot is equal to oﬃ  cers +1.
+[395,452] Commanders gain a trophy  | when they successfully defend  | against Rebellion or Invasion.
+[395,484] If the Commander is vacant during  | Events, Military Aﬀ airs acts instead  | but does not gain trophies.
+[111,32] BENGAL
+[107,118] BOMBAY
+[108,203] MADRAS
+[272,32] BENGAL
+[269,118] BOMBAY
+[270,203] MADRAS
+[434,32] BENGAL
+[430,118] BOMBAY
+[431,203] MADRAS
+[12,22] Bridge Cards (Backs)

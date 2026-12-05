@@ -1,0 +1,35 @@
+/* The rulebook popover (rules/RulesPopover.tsx). Tokens only: parchment in light, ink in dark (base.css decides). */
+.rules-pop {
+  position: fixed; z-index: calc(var(--z-popover, 60) + 5); width: min(400px, calc(100vw - 16px)); max-height: min(78vh, 640px); overflow: auto;
+  background: var(--paper, #f5ecd6); color: var(--ink, #2a2118); border: 1px solid var(--line, #c9b98f); border-top: 3px solid var(--accent, #8a2a1f);
+  border-radius: 6px; padding: 12px 14px 10px; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); font-family: var(--sans, system-ui, sans-serif); font-size: 13.5px; line-height: 1.45; outline: none;
+  overscroll-behavior: contain;
+}
+.rules-pop:focus-visible { box-shadow: 0 0 0 3px var(--accent, #8a2a1f), 0 10px 30px rgba(0, 0, 0, .35); }
+.rules-pop .rp-x { position: absolute; top: 4px; right: 6px; width: 32px; height: 32px; border: 0; background: transparent; color: var(--muted, #6b5d47); font-size: 24px; line-height: 1; cursor: pointer; border-radius: 4px; }
+.rules-pop .rp-x:hover { color: var(--ink, #2a2118); background: color-mix(in srgb, var(--ink, #000) 8%, transparent); }
+.rules-pop .rp-x:focus-visible, .rp-chip:focus-visible, .rp-link:focus-visible { outline: 3px solid var(--accent, #8a2a1f); outline-offset: 1px; }
+.rp-head { padding-right: 30px; }
+.rp-kicker { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted, #6b5d47); }
+.rp-title { margin: 2px 0 6px; font-family: var(--serif, Georgia, serif); font-size: 19px; line-height: 1.2; font-weight: 700; }
+.rp-summary { margin: 0 0 8px; }
+.rp-summary b { color: var(--accent, #8a2a1f); }
+.rp-quote { margin: 0 0 10px; padding: 8px 10px; background: color-mix(in srgb, var(--brass, #b08d3e) 14%, transparent); border-left: 3px solid var(--brass, #b08d3e); border-radius: 3px; }
+.rp-quote blockquote { margin: 0; font-family: var(--serif, Georgia, serif); font-size: 13.5px; }
+.rp-quote blockquote p { margin: 0 0 4px; }
+.rp-quote blockquote ul { margin: 2px 0 0; padding-left: 18px; }
+.rp-quote figcaption { margin-top: 6px; font-size: 11.5px; color: var(--muted, #6b5d47); }
+.rp-actions { display: flex; gap: 8px; align-items: center; margin: 0 0 8px; flex-wrap: wrap; }
+.rp-actions .btn { min-height: 36px; display: inline-flex; align-items: center; text-decoration: none; }
+.rp-rel { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 0 0 8px; }
+.rp-rel-k { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted, #6b5d47); margin-right: 2px; }
+.rp-chip { border: 1px solid var(--line, #c9b98f); background: var(--paper-2, #efe4c6); color: var(--ink, #2a2118); border-radius: 999px; padding: 4px 12px; font-size: 12.5px; cursor: pointer; min-height: 32px; }
+.rp-chip:hover { border-color: var(--accent, #8a2a1f); }
+.rp-attr, .rp-hint { margin: 4px 0 0; font-size: 11px; color: var(--muted, #6b5d47); }
+.rp-link { border: 0; background: transparent; padding: 0; margin-left: 6px; color: var(--accent, #8a2a1f); text-decoration: underline dotted; cursor: pointer; font: inherit; font-size: .9em; }
+@media (max-width: 640px) {
+  /* a phone: a sheet along the bottom edge */
+  .rules-pop { left: 8px !important; right: 8px; top: auto !important; bottom: 8px; width: auto; max-height: 70vh; }
+}
+@media (prefers-reduced-motion: no-preference) { .rules-pop { animation: rp-in .12s ease-out; } @keyframes rp-in { from { opacity: 0; transform: translateY(4px); } } }
+.gd-gloss-rule { display: block; margin-top: 3px; font-size: 11px; color: var(--muted, #6b5d47); }

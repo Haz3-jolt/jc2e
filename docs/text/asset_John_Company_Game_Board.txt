@@ -1,0 +1,64 @@
+=== PAGE 1 ===
+[160,86] End Game Scoring
+[576,196] EMERGENCY LOANS | DURING THIS TURN
+[571,164] EXPECTATIONS:
+[675,196] LESS THAN EXPECTATIONS
+[695,204] AFTER EXPENSES
+[807,196] REGION LOSS | DURING THIS TURN | MORE THAN EXPECTATIONS
+[835,204] IN DIVIDENDS
+[654,322] London Season Display
+[688,641] Pensioners | Vacant Offices
+[455,806] Court of Directors
+[125,108] Power Award | Score Shares & Workshops
+[96,122] Total power from the Power tree, Prime  | Minister, passed laws, blackmail cards,
+[99,140] and trophies. Gain vp based on turn.
+[100,207] If tied for first, take the lower award.
+[251,198] Company Failure Card
+[260,176] Final Retirement
+[252,190] COMPANY FAILURE
+[251,168] COMPANY SUCCESS
+[452,130] Social
+[446,195] Company
+[452,203] Share
+[408,267] Shipping | Manufacturing
+[2289,41] Pass
+[2287,1130] Fail
+[757,221] Company Debt
+[742,85] Company Standing
+[749,1039] Governor General
+[1157,154] ARMY OF | BOMBAY
+[1157,459] ARMY OF | MADRAS
+[1157,761] ARMY OF | BENGAL
+[301,650] London
+[304,664] Season
+[305,764] Family
+[305,981] Hiring
+[304,875] Firms | if Deregulation
+[294,691] Attrition, Retirement
+[301,701] & Prestige Cards
+[297,797] Family Actions | & Company Shares
+[1288,860] Awadh | Jagat Seths
+[1297,884] Orissa
+[1296,564] Nizam
+[1299,576] Arcot
+[1284,263] Rajput Prince
+[1296,274] Sikhs
+[453,1065] CHAIRMAN
+[726,1062] DIRECTOR OF
+[727,1070] TRADE
+[942,1062] MANAGER OF | SHIPPING | AFFAIRS | BOMBAY
+[1372,1062] PRESIDENCY OF | PRESIDENCY OF
+[1669,1070] MADRAS
+[1156,1060] PRESIDENCY OF | BENGAL | MILITARY
+[2199,448] Upkeep
+[2200,462] & | Refresh
+[2189,563] Parliament
+[2206,577] Meets
+[2199,669] Events | in India
+[2198,890] Bonuses
+[2206,981] China
+[2212,999] if opened
+[2197,765] Revenue
+[2186,794] Expenses (Debts, Armies,
+[2194,805] Ships), Expectations
+[2206,815] & Dividends

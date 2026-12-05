@@ -1,0 +1,12 @@
+/* Hot-seat shield: a printed card on the table. Overrides the generic .shield rules in base.css. */
+.shield { background: color-mix(in srgb, var(--paper) 97%, black); overflow: auto; padding: 16px; }
+.shield .shield-card { position: relative; display: flex; gap: 14px; width: min(520px, 100%); padding: 22px 22px 22px 14px; border: 1px solid var(--art-line); border-top: 5px solid var(--pc); border-radius: 3px; background: var(--art-paper); color: var(--art-ink); box-shadow: 0 0 0 1px var(--art-line) inset, 0 18px 40px -22px rgba(0, 0, 0, .6); text-align: left; }
+.shield .shield-orn { flex: none; width: 54px; height: auto; align-self: stretch; object-fit: contain; object-position: top; opacity: .9; clip-path: polygon(0 0, 100% 0, 100% 100%, 14% 100%, 14% 96%, 0 96%); }
+.shield .shield-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.shield .shield-card .shield-kicker { font: 600 11px var(--sans); text-transform: uppercase; letter-spacing: .24em; color: #7a6c55; }
+.shield .shield-card h1 { font: 600 34px/1.1 var(--serif); color: var(--art-ink); margin: 0; font-variant: small-caps; letter-spacing: .02em; }
+.shield .shield-fam { font: italic 15px var(--serif); color: var(--pc); margin-bottom: 4px; }
+.shield .shield-board { margin: 6px 0 4px; }
+.shield .shield-card p { margin: 4px 0 8px; font: 14px/1.45 var(--serif); }
+.shield .shield-card .btn.primary { align-self: flex-start; border-radius: 3px; background: #7e1b16; border-color: #7e1b16; color: #fff6ec; }
+@media (max-width: 480px) { .shield .shield-orn { display: none; } .shield .shield-card { padding: 16px; } .shield .shield-card h1 { font-size: 28px; } }

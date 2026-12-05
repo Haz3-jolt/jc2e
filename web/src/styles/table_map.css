@@ -1,0 +1,46 @@
+/* The map layer of the table. Colours of pieces are physical; only the hit areas and the decision rings are styled here. */
+.tm-root { position: absolute; left: 0; top: 0; width: 0; height: 0; }
+.tm-region, .tm-order, .tm-zone, .tm-elephant { display: contents; }
+.tm-hit-svg, .tm-hot-svg { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+.tm-hit { fill: transparent; stroke: none; pointer-events: all; cursor: pointer; outline: none; }
+.tm-hit:hover { fill: rgba(255, 250, 235, .10); stroke: rgba(58, 42, 28, .55); stroke-width: 2.5; stroke-linejoin: round; }
+.tm-hit:focus-visible { stroke: #b22a1e; stroke-width: 3; fill: rgba(255, 250, 235, .12); }
+.tm-piece { cursor: pointer; }
+.tm-piece img.art { display: block; }
+/* a tower is drawn on its base; keep its shadow soft and the piece above the printed octagon */
+.tm-stack { filter: drop-shadow(0 2px 2px rgba(40, 25, 10, .35)); }
+.tm-loot img, .tm-order-token img, .tm-ship img { filter: drop-shadow(0 1.5px 1.5px rgba(40, 25, 10, .4)); }
+.tm-order-open { background: transparent; border-radius: 50%; }
+/* half of a Company ship: the first of two Administer successes */
+.tm-half { display: inline-block; line-height: 0; clip-path: inset(0 50% 0 0); filter: drop-shadow(0 1px 1px rgba(40, 25, 10, .4)); }
+.tm-storm { filter: drop-shadow(0 3px 3px rgba(20, 30, 70, .45)); }
+
+/* decision rings */
+.tm-hot-poly { fill: rgba(178, 42, 30, .13); stroke: #b22a1e; stroke-width: 4; stroke-linejoin: round; pointer-events: all; cursor: pointer; outline: none; animation: tm-poly 1.6s ease-in-out infinite; }
+.tm-hot-poly:hover, .tm-hot-poly:focus-visible { fill: rgba(178, 42, 30, .30); stroke-width: 6; }
+@keyframes tm-poly { 0%, 100% { stroke-opacity: 1; } 50% { stroke-opacity: .45; } }
+.tm-hot-order { width: 70px; height: 80px; border-radius: 50%; }
+@media (prefers-reduced-motion: reduce) { .tm-hot-poly { animation: none; } }
+
+/* visual_fixes: Order chips, the In port box and the next-event tile */
+.tm-port-box { box-sizing: border-box; border: 1px solid rgba(90, 62, 40, .5); border-radius: 2px; background: none; pointer-events: none; }
+.t-ink.tm-title { font-style: italic; font-weight: 500; opacity: .85; }
+.tm-next-tile img { border-radius: 50%; filter: drop-shadow(0 2px 2px rgba(40, 25, 10, .5)); }
+
+/* the Presidency divider: a physical token lying across a connection between two orders (rotated by the link's angle) */
+.tm-divider { line-height: 0; }
+.tm-divider-turn { display: block; line-height: 0; filter: drop-shadow(0 1.5px 1.5px rgba(40, 25, 10, .5)); }
+.tm-divider-turn img.art { display: block; }
+/* a Closed token covers its order; hovering lifts it so the order beneath shows */
+.tm-order-closed img { transition: opacity 220ms ease, translate 220ms cubic-bezier(.2,.7,.2,1); }
+.tm-order-closed:hover img { opacity: .14; translate: 0 -6px; }
+@media (prefers-reduced-motion: reduce) { .tm-order-closed:hover img { translate: none; } }
+
+/* Round 13 (owner: "cant you use the orange towers from the actual game? what about the elephant why it transparent"): the tower levels and domes are
+   the game's orange wooden pieces, solid, lit from the upper left, the engraving over them as their edges; the Elephant is the solid grey resin piece. */
+.table-stage .pc-stack .pc-inkmask.pc-wash { background-color: #d9782a; background-image: linear-gradient(100deg, rgb(255 220 170 / .45) 0%, transparent 38%, rgb(90 30 0 / .28) 100%); }
+.table-stage .pc-stack .pc-inkmask:not(.pc-wash) { background-color: #4a1f06; }
+.table-stage .tm-stack { filter: drop-shadow(0 3px 2px rgba(40, 20, 5, .45)); }
+.table-stage .pc-elephant .pc-inkmask.pc-wash { background-color: #9c968c; background-image: linear-gradient(170deg, rgb(255 255 255 / .35) 0%, transparent 45%, rgb(0 0 0 / .25) 100%); }
+.table-stage .pc-elephant .pc-inkmask:not(.pc-wash) { background-color: #26201a; }
+.table-stage .pc-elephant { filter: drop-shadow(0 4px 3px rgba(30, 20, 8, .5)); }

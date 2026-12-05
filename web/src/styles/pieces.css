@@ -1,0 +1,77 @@
+/* Table pieces (components/TablePieces.tsx, PiecesGallery.tsx). Pieces keep their physical colours in both themes; only the
+   outline, the ink-only STL art and the cast shadow follow the theme. Scope classes .pc-scope-light / .pc-scope-dark force a theme
+   (used by the gallery to show both side by side). Owner: table_pieces. */
+:root {
+  --pc-edge: rgba(36, 27, 18, .62);
+  --pc-ink: var(--ink, #241b12);
+  --pc-wash: rgba(255, 250, 235, .55);
+  --pc-shadow: rgba(45, 28, 6, .22);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --pc-edge: rgba(235, 224, 200, .5);
+    --pc-ink: var(--ink, #ebe0c8);
+    --pc-wash: rgba(235, 224, 200, .1);
+    --pc-shadow: rgba(0, 0, 0, .5);
+  }
+}
+:root[data-theme="dark"] {
+  --pc-edge: rgba(235, 224, 200, .5);
+  --pc-ink: var(--ink, #ebe0c8);
+  --pc-wash: rgba(235, 224, 200, .1);
+  --pc-shadow: rgba(0, 0, 0, .5);
+}
+.pc-scope-light { --pc-edge: rgba(36, 27, 18, .62); --pc-ink: #241b12; --pc-wash: rgba(255, 250, 235, .55); --pc-shadow: rgba(45, 28, 6, .22); }
+.pc-scope-dark { --pc-edge: rgba(235, 224, 200, .5); --pc-ink: #ebe0c8; --pc-wash: rgba(235, 224, 200, .1); --pc-shadow: rgba(0, 0, 0, .5); }
+
+.pc { display: inline-block; flex: none; vertical-align: middle; overflow: visible; }
+.pc-shadow { fill: var(--pc-shadow); }
+.pc-dim { opacity: .45; filter: saturate(.5); }
+
+/* family member: an oval slab of wood; the face is the black-ink portrait tinted with the design colour through a mask */
+.pc-fam { position: relative; width: calc(var(--pc-s) * .854); height: var(--pc-s); }
+.pc-fam-body {
+  position: absolute; inset: 0 0 calc(var(--pc-s) * .05); border-radius: 50% / 50%;
+  background: var(--pc-bg);
+  box-shadow: 0 0 0 .5px var(--pc-edge), 0 calc(var(--pc-s) * .05) 0 0 var(--pc-side), 0 calc(var(--pc-s) * .05) 0 .5px var(--pc-edge), 0 calc(var(--pc-s) * .09) calc(var(--pc-s) * .06) var(--pc-shadow);
+}
+.pc-fam-ink {
+  position: absolute; inset: 5.2% 5.5%;
+  background-color: var(--pc-fg);
+  -webkit-mask: var(--pc-mask) center / 100% 100% no-repeat; mask: var(--pc-mask) center / 100% 100% no-repeat;
+}
+
+/* VP / text */
+.pc-vp-text { font-family: "Bodoni 72", "Didot", "Bodoni MT", "Playfair Display", "Iowan Old Style", Georgia, serif; font-weight: 500; letter-spacing: -.02em; }
+.pc-die-text { font-family: "Bodoni 72", "Didot", "Bodoni MT", "Iowan Old Style", Georgia, serif; font-weight: 500; }
+
+/* STL ink pieces: absolutely positioned masks coloured with the theme ink */
+.pc-stl { position: relative; width: var(--pc-w); height: var(--pc-h); }
+.pc-flip { transform: scaleX(-1); }
+.pc-inkmask {
+  position: absolute; inset: 0; background-color: var(--pc-ink);
+  -webkit-mask: var(--pc-mask) center / 100% 100% no-repeat; mask: var(--pc-mask) center / 100% 100% no-repeat;
+}
+.pc-inkmask.pc-wash { background-color: var(--pc-wash); }
+.pc-inkmask.pc-wash-tower { -webkit-mask: none; mask: none; background-color: var(--pc-wash); }
+.pc-abs { position: absolute; display: block; }
+.pc-stack-flag { line-height: 0; }
+.pc-stack-flag .pc-shadow { display: none; }
+
+/* ── gallery (PiecesGallery.tsx) ── */
+.pcg { max-width: 1180px; margin: 0 auto; padding: 24px 16px 64px; font-family: var(--serif, Georgia, serif); color: var(--ink, #241b12); }
+.pcg h1 { font-size: 24px; margin: 0 0 6px; }
+.pcg h3 { font-size: 15px; margin: 22px 0 4px; }
+.pcg-note { color: var(--muted, #6b5e47); font-size: 13px; margin: 0 0 8px; max-width: 70ch; }
+.pcg-panels { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+@media (max-width: 720px) { .pcg-panels { grid-template-columns: 1fr; } }
+.pcg-panel { border: 1px solid rgba(120, 100, 60, .35); border-radius: 3px; padding: 8px 10px; }
+.pcg-panel.pc-scope-light { background: #efe6cf; color: #241b12; }
+.pcg-panel.pc-scope-dark { background: #191612; color: #ebe0c8; }
+.pcg-row { display: flex; align-items: flex-end; gap: 10px; padding: 4px 0; }
+.pcg-size { flex: none; width: 38px; font: 11px/1 ui-sans-serif, system-ui, sans-serif; opacity: .6; padding-bottom: 4px; }
+.pcg-items { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px 12px; }
+.pcg-table { border-collapse: collapse; font-size: 13px; width: 100%; }
+.pcg-table th, .pcg-table td { border-bottom: 1px solid rgba(120, 100, 60, .3); padding: 5px 8px; text-align: left; vertical-align: middle; }
+.pcg-sw { display: inline-block; width: 18px; height: 18px; border: 1px solid rgba(0, 0, 0, .35); vertical-align: middle; }
+.pcg-inline { display: flex; gap: 14px; align-items: center; }

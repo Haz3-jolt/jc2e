@@ -1,0 +1,40 @@
+/* Family identity art (components/FamilyArt.tsx). Real art is light: it always sits on printed parchment, in both themes. */
+:root { --art-line: #c6b78f; }
+/* printed icons keep their own proportions inside the square box Icon gives them */
+img.art.icon { object-fit: contain; }
+
+.fam-head, .fam-thumb { display: block; position: relative; background: var(--art-paper); border: 1px solid var(--art-line); border-left: 4px solid var(--pc, var(--art-line)); overflow: hidden; line-height: 0; }
+.fam-head img, .fam-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 600 / 163; object-fit: cover; object-position: 50% 0; }
+.fam-thumb img { aspect-ratio: 640 / 264; }
+.fam-head.crown img { aspect-ratio: 760 / 177; }
+.fam-head.crown.compact { aspect-ratio: auto; height: 54px; } .fam-head.crown.compact img { height: 100%; width: 100%; aspect-ratio: auto; object-fit: contain; }
+.fam-thumb.crown img { aspect-ratio: 760 / 177; }
+/* collapsed: only the family name line of the printed board shows */
+.fam-head.compact { aspect-ratio: 600 / 114; } .fam-head.compact img { width: 100%; height: auto; aspect-ratio: 600 / 163; object-fit: fill; }
+
+.act-roundel { display: block; border-radius: 50%; background: var(--art-paper); }
+.disc { display: inline-flex; align-items: center; justify-content: center; flex: none; border-radius: 50%; background: var(--art-paper); border: 2px solid var(--pc, var(--art-line)); color: var(--art-ink); font: 700 11px/1 var(--serif); font-variant-numeric: tabular-nums; vertical-align: middle; }
+.disc.solid { background: var(--pc); color: #fff; }
+.disc .icon { display: block; }
+
+.purse { display: inline-flex; align-items: center; gap: 6px; }
+.purse-coins { display: inline-flex; align-items: center; gap: 3px; min-height: 20px; }
+.pcoin { display: inline-flex; align-items: center; } .pcoin i { font: 600 10px var(--sans); font-style: normal; color: var(--muted); margin-left: 1px; }
+.purse .coin, .pcoin img { border-radius: 50%; }
+.purse-n { font: 700 14px var(--serif); font-variant-numeric: tabular-nums; }
+
+.ccube { display: inline-flex; align-items: center; gap: 2px; } .ccube b { font: 700 12px var(--serif); font-variant-numeric: tabular-nums; }
+.crown-climate { position: relative; display: block; background: var(--art-paper); border: 1px solid var(--art-line); line-height: 0; max-width: 100%; }
+.crown-climate > img:first-child { display: block; width: 100%; height: auto; aspect-ratio: 700 / 211; }
+.crown-climate .cc-cube { position: absolute; width: 11%; height: auto; transform: translate(-50%, -52%); pointer-events: none; }
+.climate-hex { display: inline-block; vertical-align: middle; } .climate-hex.dim { opacity: .45; filter: grayscale(.6); }
+
+/* Crown panel */
+.cp-title { margin: 0 0 4px; font: inherit; } .cp-head { max-width: 250px; }
+.cp .cp-climate { display: grid; grid-template-columns: repeat(5, 18.75%); margin: 3px 0 0 3.375%; gap: 0; }
+.cp .cp-climate > div { display: block; text-align: center; padding: 0; border: 0; background: transparent; box-shadow: none; border-radius: 0; font: 600 10px var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.cp .cp-climate > div.on { color: var(--accent); font-weight: 700; border: 0; background: transparent; box-shadow: none; }
+
+/* the cover flourish lies on a small parchment plate so the maroon ink reads in both themes */
+.orn-plate { display: flex; flex: none; align-self: stretch; background: var(--art-paper); border: 1px solid var(--art-line); padding: 6px 7px; }
+.orn-plate .art { display: block; width: 100%; height: auto; object-fit: contain; object-position: top; filter: none; clip-path: polygon(0 0, 100% 0, 100% 100%, 14% 100%, 14% 96%, 0 96%); }

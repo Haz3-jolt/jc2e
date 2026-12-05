@@ -1,0 +1,210 @@
+{
+ "hastings_head": {
+  "file": "families/hastings_head.webp",
+  "w": 600,
+  "h": 163,
+  "bytes": 12142
+ },
+ "hastings_thumb": {
+  "file": "families/hastings_thumb.webp",
+  "w": 640,
+  "h": 264,
+  "bytes": 33890
+ },
+ "benyon_head": {
+  "file": "families/benyon_head.webp",
+  "w": 600,
+  "h": 163,
+  "bytes": 9762
+ },
+ "benyon_thumb": {
+  "file": "families/benyon_thumb.webp",
+  "w": 640,
+  "h": 264,
+  "bytes": 33366
+ },
+ "paxton_head": {
+  "file": "families/paxton_head.webp",
+  "w": 600,
+  "h": 163,
+  "bytes": 9392
+ },
+ "paxton_thumb": {
+  "file": "families/paxton_thumb.webp",
+  "w": 640,
+  "h": 264,
+  "bytes": 33020
+ },
+ "larkins_head": {
+  "file": "families/larkins_head.webp",
+  "w": 600,
+  "h": 163,
+  "bytes": 9976
+ },
+ "larkins_thumb": {
+  "file": "families/larkins_thumb.webp",
+  "w": 640,
+  "h": 264,
+  "bytes": 33262
+ },
+ "walsh_head": {
+  "file": "families/walsh_head.webp",
+  "w": 600,
+  "h": 163,
+  "bytes": 10246
+ },
+ "walsh_thumb": {
+  "file": "families/walsh_thumb.webp",
+  "w": 640,
+  "h": 264,
+  "bytes": 33122
+ },
+ "sykes_head": {
+  "file": "families/sykes_head.webp",
+  "w": 600,
+  "h": 163,
+  "bytes": 10224
+ },
+ "sykes_thumb": {
+  "file": "families/sykes_thumb.webp",
+  "w": 640,
+  "h": 264,
+  "bytes": 33182
+ },
+ "crown_head": {
+  "file": "families/crown_head.webp",
+  "w": 760,
+  "h": 177,
+  "bytes": 12212
+ },
+ "act_enlist_writer": {
+  "file": "families/act_enlist_writer.webp",
+  "w": 96,
+  "h": 96,
+  "bytes": 3712
+ },
+ "act_enlist_officer": {
+  "file": "families/act_enlist_officer.webp",
+  "w": 96,
+  "h": 96,
+  "bytes": 3756
+ },
+ "act_seek_share": {
+  "file": "families/act_seek_share.webp",
+  "w": 96,
+  "h": 96,
+  "bytes": 4186
+ },
+ "act_purchase_shipyard": {
+  "file": "families/act_purchase_shipyard.webp",
+  "w": 96,
+  "h": 96,
+  "bytes": 3432
+ },
+ "act_purchase_workshop": {
+  "file": "families/act_purchase_workshop.webp",
+  "w": 96,
+  "h": 96,
+  "bytes": 3850
+ },
+ "act_purchase_luxury": {
+  "file": "families/act_purchase_luxury.webp",
+  "w": 96,
+  "h": 96,
+  "bytes": 3510
+ },
+ "coin_1": {
+  "file": "families/coin_1.webp",
+  "w": 64,
+  "h": 64,
+  "bytes": 2514
+ },
+ "coin_2": {
+  "file": "families/coin_2.webp",
+  "w": 64,
+  "h": 64,
+  "bytes": 2118
+ },
+ "coin_5": {
+  "file": "families/coin_5.webp",
+  "w": 64,
+  "h": 64,
+  "bytes": 2450
+ },
+ "coin_10": {
+  "file": "families/coin_10.webp",
+  "w": 64,
+  "h": 64,
+  "bytes": 2128
+ },
+ "pm_dial": {
+  "file": "families/pm_dial.webp",
+  "w": 128,
+  "h": 128,
+  "bytes": 7426
+ },
+ "crown_cube": {
+  "file": "families/crown_cube.webp",
+  "w": 90,
+  "h": 99,
+  "bytes": 3724
+ },
+ "crown_climate": {
+  "file": "families/crown_climate.webp",
+  "w": 700,
+  "h": 211,
+  "bytes": 15640,
+  "centers": {
+   "0": [
+    0.1273,
+    0.7245
+   ],
+   "1": [
+    0.3148,
+    0.7245
+   ],
+   "2": [
+    0.5,
+    0.7245
+   ],
+   "3": [
+    0.6875,
+    0.7245
+   ],
+   "4": [
+    0.8739,
+    0.7245
+   ]
+  }
+ },
+ "climate_0": {
+  "file": "families/climate_0.webp",
+  "w": 64,
+  "h": 64,
+  "bytes": 4410
+ },
+ "climate_1": {
+  "file": "families/climate_1.webp",
+  "w": 64,
+  "h": 64,
+  "bytes": 3904
+ },
+ "climate_2": {
+  "file": "families/climate_2.webp",
+  "w": 64,
+  "h": 64,
+  "bytes": 4508
+ },
+ "climate_3": {
+  "file": "families/climate_3.webp",
+  "w": 64,
+  "h": 64,
+  "bytes": 4178
+ },
+ "climate_4": {
+  "file": "families/climate_4.webp",
+  "w": 64,
+  "h": 64,
+  "bytes": 4524
+ }
+}

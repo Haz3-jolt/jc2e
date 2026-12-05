@@ -1,0 +1,80 @@
+/* Real-art building blocks + the "printed ledger" treatment used by the decision views (components/ArtKit.tsx).
+   Real art is light: it always sits on parchment ("plate"), in both themes. Thin rules, serif headings, small caps, no glow. */
+:root {
+  --plate: #efe6cc; --plate-2: #e4d8b6; --plate-ink: #2a2118; --plate-muted: #6b5d44; --plate-line: #b8a77c;
+}
+
+/* ── plates & rules ── */
+.ak-plate { background: var(--plate); color: var(--plate-ink); border: 1px solid var(--plate-line); border-radius: 2px; padding: 8px 10px; --muted: var(--plate-muted); --ink: var(--plate-ink); --line: var(--plate-line); --line-2: var(--plate-line); --accent: #8c1d18; --accent-ink: #fff6ec; --bad: #a3231c; --ok: #2f6b3a; --warn: #a66a05; --brass: #8a6a1c; --paper: var(--plate); --paper-2: var(--plate); }
+.ak-rule { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin: 12px 0 6px; padding-bottom: 2px; border-bottom: 1px solid var(--line-2); font: 600 11px var(--serif); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+.ak-rule-r { letter-spacing: .04em; text-transform: none; font-weight: 400; font-size: 12px; }
+.ak-rule:first-child { margin-top: 0; }
+
+/* ── printed-ledger controls, inside any view that carries the .ak class ── */
+:is(.ak, .pr, .fcc, .pv, .lt) .btn { border-radius: 2px; background: transparent; border: 1px solid var(--ink); font-family: var(--serif); letter-spacing: .03em; padding: 5px 12px; }
+:is(.ak, .pr, .fcc, .pv, .lt) .btn:hover:not(:disabled) { background: color-mix(in srgb, var(--ink) 8%, transparent); border-color: var(--accent); }
+:is(.ak, .pr, .fcc, .pv, .lt) .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+:is(.ak, .pr, .fcc, .pv, .lt) .btn.primary:hover:not(:disabled) { background: color-mix(in srgb, var(--accent) 88%, black); }
+:is(.ak, .pr, .fcc, .pv, .lt) .btn.ghost { border-color: transparent; }
+:is(.ak, .pr, .fcc, .pv, .lt) .btn.big { padding: 8px 16px; font-size: 15px; }
+:is(.ak, .pr, .fcc, .pv, .lt) .choicecard, :is(.ak, .pr, .fcc, .pv, .lt) .callout { border-radius: 2px; }
+:is(.ak, .pr, .fcc, .pv, .lt) .odds-bar, :is(.ak, .pr, .fcc, .pv, .lt) .meter { border-radius: 1px; height: 6px; }
+
+/* ── small printed figures ── */
+.ak-fig { display: inline-flex; flex-direction: column; line-height: 1.1; padding: 0 2px; }
+.ak-fig-l { font: 600 9.5px var(--serif); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.ak-fig b { font: 600 17px var(--serif); font-variant-numeric: tabular-nums; }
+.ak-fig.good b { color: var(--ok); } .ak-fig.bad b { color: var(--bad); } .ak-fig.warn b { color: var(--warn); }
+.ak-figs { display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: flex-end; padding: 4px 0 6px; border-bottom: 1px solid var(--line-2); }
+.ak-free { font: 600 12px var(--serif); letter-spacing: .1em; text-transform: uppercase; color: var(--ok); }
+
+/* ── card faces (real printed cards via CardThumb) ── */
+.ak-face { margin: 0; display: flex; flex-direction: column; gap: 5px; min-width: 0; align-items: center; }
+.ak-face-img { filter: drop-shadow(0 1px 2px rgba(40, 25, 5, .4)); border-radius: 3.2% / 2.2%; cursor: zoom-in; }
+.ak-face-cap { font-size: 12px; line-height: 1.3; text-align: center; color: var(--ink); max-width: 100%; }
+.ak-view { padding: 0; border: 0; background: none; color: var(--muted); font: 12px var(--serif); text-decoration: underline; text-underline-offset: 2px; cursor: zoom-in; }
+.ak-view:hover { color: var(--accent); }
+.ak-faces { display: flex; flex-wrap: wrap; gap: 14px 12px; align-items: flex-start; }
+.ak-zoomart { display: block; padding: 0; margin: 0; border: 0; background: none; cursor: zoom-in; line-height: 0; }
+
+/* ── coins ── */
+.ak-coins { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; vertical-align: middle; }
+.ak-coinrow { display: inline-flex; align-items: center; padding-right: calc(var(--cs) * .3); }
+.ak-coinrow > .coin + .coin { margin-left: calc(var(--cs) * -.42); }
+.ak-coinrow > .coin { filter: drop-shadow(0 1px 1.5px rgba(40, 25, 5, .45)); border-radius: 50%; }
+.ak-coin-n { font: 700 14px var(--serif); font-variant-numeric: tabular-nums; }
+
+/* ── medallions and pieces ── */
+.ak-medal { display: inline-flex; flex: none; align-items: center; justify-content: center; border-radius: 50%; background: var(--plate); box-shadow: inset 0 0 0 1.5px var(--plate-ink), inset 0 0 0 3.5px var(--plate), inset 0 0 0 4.5px var(--plate-line); }
+.ak-medal.red { box-shadow: inset 0 0 0 1.5px #8c1d18, inset 0 0 0 3.5px var(--plate), inset 0 0 0 4.5px #8c1d18; }
+.ak-medal.brass { box-shadow: inset 0 0 0 1.5px #8a6a1c, inset 0 0 0 3.5px var(--plate), inset 0 0 0 4.5px #b08a2e; }
+.ak-medal .icon, .ak-piece .icon { display: block; vertical-align: 0; }
+.ak-piece { display: inline-flex; flex: none; align-items: center; justify-content: center; border-radius: 50%; background: var(--plate); border: 3px solid var(--pc, var(--muted)); box-shadow: 0 1px 2px rgba(40, 25, 5, .35); }
+.ak-piece.ghost { opacity: .45; border-style: dashed; box-shadow: none; }
+.ak-cartouche { display: block; flex: none; } .ak-cartouche .art { height: 100%; width: auto; max-width: none; }
+
+/* ── lightbox ── */
+.ak-lb { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; padding: 16px; background: rgba(14, 9, 3, .84); }
+.ak-lb-box { position: relative; display: flex; flex-direction: column; align-items: center; gap: 10px; max-width: min(96vw, 760px); max-height: 96vh; }
+.ak-lb-img { max-width: 100%; max-height: min(84vh, 1100px); width: auto; height: auto; object-fit: contain; cursor: zoom-out; filter: drop-shadow(0 6px 22px rgba(0, 0, 0, .65)); }
+.ak-lb-x { position: absolute; top: -10px; right: -10px; width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--plate-line); background: var(--plate); color: var(--plate-ink); font: 400 22px/1 var(--serif); cursor: pointer; z-index: 1; }
+.ak-lb-cap { max-width: 520px; text-align: center; color: #efe6cc; font: 14px/1.4 var(--serif); }
+.ak-lb-nav { display: flex; gap: 14px; align-items: center; color: #efe6cc; font: 13px var(--serif); }
+.ak-lb-nav button { width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--plate-line); background: var(--plate); color: var(--plate-ink); font-size: 20px; line-height: 1; cursor: pointer; }
+
+.ak-ohead { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px; align-items: start; }
+.ak-ohead-b { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ak-ohead .ak-figs { border-bottom: 0; padding-bottom: 0; }
+
+.ak-order { position: relative; flex: none; display: inline-grid; place-items: center; width: calc(var(--os) * 1.28); height: var(--os); border-radius: 50%; background: var(--plate); color: var(--plate-ink); box-shadow: inset 0 0 0 1.4px #5d3f6e, inset 0 0 0 3px var(--plate), inset 0 0 0 4px #5d3f6e; vertical-align: middle; }
+.ak-order b { font: 600 calc(var(--os) * .46)/1 var(--serif); font-variant-numeric: lining-nums; }
+.ak-order.half { box-shadow: inset 0 0 0 1.4px #8a7a6a, inset 0 0 0 3px var(--plate), inset 0 0 0 4px #8a7a6a; opacity: .85; }
+.ak-order-h { position: absolute; right: -3px; top: -4px; font: 700 calc(var(--os) * .38)/1 var(--serif); color: #8c1d18; font-style: normal; }
+.ak-order-p { position: absolute; left: -2px; bottom: -3px; }
+
+/* the printed icons are black engravings: on the dark felt they sit on a little parchment plate (medallions and discs already are) */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) :is(.ak, .pr, .fcc, .pv, .late) img.icon:not(.die-real):not(.callout-icon) { background: var(--plate); border-radius: 4px; padding: 1px; box-sizing: content-box; }
+}
+:root[data-theme="dark"] :is(.ak, .pr, .fcc, .pv, .late) img.icon:not(.die-real):not(.callout-icon) { background: var(--plate); border-radius: 4px; padding: 1px; box-sizing: content-box; }
+.ops-tile-art > img.art { background: var(--plate); border-radius: 50%; padding: 5px; box-sizing: content-box; }

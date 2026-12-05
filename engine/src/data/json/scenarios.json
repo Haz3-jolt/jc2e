@@ -1,0 +1,483 @@
+{
+ "source_notes": "Text from Bridge Cards (Fronts) scenario cards and Rules p4-5/p36-37; region state read from the 'Situation in India' maps on the BACK of each scenario card (Bridge Cards (Backs) page 9; blue=1758, pink=1710, green=1813), rendered at high resolution. Legend on the card: octagon = dome with tower levels equal to the number; flag with star = empire capital; plain flag = dominated region of that empire; grey blob = closed order token (covers the order); big arrow = Elephant; red oval = Governor overlay. Each region's tower octagon sits in the same slot as the printed EIC octagon on the board.",
+ "common_setup": {
+  "company_balance_start": 5,
+  "company_balance_note": "Rules p4 step 4: marker on the '5' space of the Company Balance track (all scenarios).",
+  "loot_tokens": "Every loot token placed in its region, GBP side up (rules p4 step 9).",
+  "elephant_always_in_play": true,
+  "turn_track_layout": {
+   "turns": 8,
+   "start_marks": {
+    "1710": 1,
+    "1758": 3,
+    "1813": 5
+   },
+   "end_marks": {
+    "1710": 5,
+    "1758": 7,
+    "1813": 8
+   },
+   "note": "Board turn track shows labels 1710 beside turn 1, 1758 beside turn 3, 1813 beside turn 5; end-of-game lines labeled 1710 after turn 5, 1758 after turn 7, 1813 after turn 8."
+  },
+  "standing_track_spaces_left_to_right": [
+   "F(fail)",
+   "lined+star",
+   "lined",
+   "lined",
+   "S (=GBP10 expectations space)",
+   "GBP12",
+   "GBP14",
+   "GBP16"
+  ],
+  "standing_track_note": "Standing track spaces are labeled by expectations GBP4,6,8,10,12,14,16; the leftmost is F (failure). 'Space above GBP10 expectations' = the space labeled 10 (the 'S' space).",
+  "debt_track_spaces": "0-8; 5,6,7 lined; 8 starred",
+  "board_turn_track_verified": "Verified on board image: turn labels 1710 at turn 1, 1758 at turn 3, 1813 at turn 5; end lines labeled 1710 after turn 5, 1758 after turn 7, 1813 after turn 8."
+ },
+ "scenarios": [
+  {
+   "id": "1710",
+   "name": "1710 Early Company",
+   "card_number": 74,
+   "start_turn": 1,
+   "final_turn": 5,
+   "company_standing_start": "Space above GBP10 expectations",
+   "company_debt_start": 0,
+   "company_treasury_each_office": 3,
+   "passed_laws_at_start": [
+    "Royal Protection"
+   ],
+   "starting_regiments": {
+    "bombay": 1,
+    "madras": 1,
+    "bengal": 1
+   },
+   "starting_company_ships": {
+    "west_indian": 0,
+    "south_indian": 0,
+    "east_indian": 0,
+    "china": 0
+   },
+   "firms_deregulation_on": false,
+   "company_share_vp_token": "none (not used; Court share value as printed on board)",
+   "china_office_exists": false,
+   "governor_general_exists": false,
+   "presidency_control_tokens": [],
+   "pm_dial_start_date": 1710,
+   "recommended_players": "Play this scenario first (rules p4); no player count specified",
+   "regions": {
+    "punjab": {
+     "tower_levels": 0,
+     "dome": true,
+     "flag": "dominated",
+     "closed_orders": [
+      7
+     ],
+     "unrest": 0,
+     "company_controlled": false,
+     "governor_overlay": false
+    },
+    "delhi": {
+     "tower_levels": 1,
+     "dome": true,
+     "flag": "capital",
+     "closed_orders": [
+      3,
+      5
+     ],
+     "closed_orders_detail": "the GBP3 order and the right-hand (east) GBP5 order; top GBP5 open",
+     "unrest": 0,
+     "company_controlled": false,
+     "governor_overlay": false
+    },
+    "bengal": {
+     "tower_levels": 1,
+     "dome": true,
+     "flag": null,
+     "closed_orders": [],
+     "unrest": 0,
+     "company_controlled": false,
+     "governor_overlay": false
+    },
+    "maratha": {
+     "tower_levels": 2,
+     "dome": true,
+     "flag": "dominated",
+     "closed_orders": [
+      3
+     ],
+     "closed_orders_detail": "the GBP3 order; GBP4 and GBP2 open",
+     "unrest": 0,
+     "company_controlled": false,
+     "governor_overlay": false
+    },
+    "bombay": {
+     "tower_levels": 1,
+     "dome": true,
+     "flag": null,
+     "closed_orders": [
+      3
+     ],
+     "closed_orders_detail": "the middle GBP3 order (the one linked to Maratha GBP3); the northern GBP3 and GBP4 open",
+     "unrest": 0,
+     "company_controlled": false,
+     "governor_overlay": false
+    },
+    "hyderabad": {
+     "tower_levels": 1,
+     "dome": true,
+     "flag": null,
+     "closed_orders": [
+      7
+     ],
+     "unrest": 0,
+     "company_controlled": false,
+     "governor_overlay": false
+    },
+    "mysore": {
+     "tower_levels": 1,
+     "dome": true,
+     "flag": null,
+     "closed_orders": [],
+     "unrest": 0,
+     "company_controlled": false,
+     "governor_overlay": false
+    },
+    "madras": {
+     "tower_levels": 1,
+     "dome": true,
+     "flag": null,
+     "closed_orders": [
+      4
+     ],
+     "closed_orders_detail": "the GBP4 order; GBP5 open",
+     "unrest": 0,
+     "company_controlled": false,
+     "governor_overlay": false
+    }
+   },
+   "loot_token_side": "GBP side up in every region",
+   "elephant": {
+    "position": "on the Maratha/Delhi border",
+    "acting_region_tail": "maratha",
+    "facing_region": "delhi",
+    "direction": "north",
+    "note": "Maratha is dominated by the Delhi empire (only star flag), so this is an impending Rebellion of Maratha against Delhi. Plain flags assumed to belong to the Delhi empire since flags are grey/uncolored on the card and only one star flag exists."
+   }
+  },
+  {
+   "id": "1758",
+   "name": "1758 Company Under Siege",
+   "card_number": 75,
+   "start_turn": 3,
+   "final_turn": 7,
+   "company_standing_start": "Space above GBP12 expectations",
+   "company_debt_start": 3,
+   "company_treasury_each_office": 4,
+   "passed_laws_at_start": [
+    "Calico Acts"
+   ],
+   "starting_regiments": {
+    "bombay": 1,
+    "madras": 1,
+    "bengal": 1
+   },
+   "starting_company_ships": {
+    "west_indian": 0,
+    "south_indian": 0,
+    "east_indian": 1,
+    "china": 0
+   },
+   "firms_deregulation_on": false,
+   "firms_note": "Not on at start; Prime Minister may call a special session to vote on Deregulation (rules p36), which turns firm rules on.",
+   "company_share_vp_token": "none (not used)",
+   "china_office_exists": false,
+   "governor_general_exists": false,
+   "presidency_control_tokens": [
+    "bengal"
+   ],
+   "pm_dial_start_date": 1758,
+   "recommended_players": "Recommended after a couple of 1710 games (rules p4); no player count specified",
+   "regions": {
+    "punjab": {
+     "tower_levels": 1,
+     "dome": true,
+     "flag": "dominated",
+     "closed_orders": [
+      7
+     ],
+     "unrest": 0,
+     "company_controlled": false,
+     "governor_overlay": false
+    },
+    "delhi": {
+     "tower_levels": 1,
+     "dome": true,
+     "flag": "capital",
+     "closed_orders": [
+      3,
+      5
+     ],
+     "closed_orders_detail": "the GBP3 order and the east GBP5 order; top GBP5 open",
+     "unrest": 0,
+     "company_controlled": false,
+     "governor_overlay": false
+    },
+    "bengal": {
+     "tower_levels": 0,
+     "dome": false,
+     "flag": null,
+     "closed_orders": [],
+     "unrest": 0,
+     "company_controlled": true,
+     "governor_overlay": true,
+     "note": "Company-controlled at start (red Governor overlay pictured; Bengal control token placed per card). Rules: forming a governorship removes tower and dome, so tower 0, no dome. Orders GBP5 and GBP6 open."
+    },
+    "maratha": {
+     "tower_levels": 2,
+     "dome": true,
+     "flag": null,
+     "closed_orders": [],
+     "unrest": 0,
+     "company_controlled": false,
+     "governor_overlay": false
+    },
+    "bombay": {
+     "tower_levels": 2,
+     "dome": true,
+     "flag": null,
+     "closed_orders": [],
+     "unrest": 0,
+     "company_controlled": false,
+     "governor_overlay": false
+    },
+    "hyderabad": {
+     "tower_levels": 1,
+     "dome": true,
+     "flag": null,
+     "closed_orders": [
+      7
+     ],
+     "unrest": 0,
+     "company_controlled": false,
+     "governor_overlay": false
+    },
+    "mysore": {
+     "tower_levels": 2,
+     "dome": true,
+     "flag": null,
+     "closed_orders": [
+      6
+     ],
+     "unrest": 0,
+     "company_controlled": false,
+     "governor_overlay": false
+    },
+    "madras": {
+     "tower_levels": 1,
+     "dome": true,
+     "flag": null,
+     "closed_orders": [
+      5,
+      4
+     ],
+     "unrest": 0,
+     "company_controlled": false,
+     "governor_overlay": false
+    }
+   },
+   "loot_token_side": "GBP side up in every region",
+   "elephant": {
+    "position": "on the Delhi/Bengal border",
+    "acting_region_tail": "delhi",
+    "facing_region": "bengal",
+    "direction": "east/southeast",
+    "note": "Impending Invasion of Bengal (Company-controlled) by Delhi."
+   }
+  },
+  {
+   "id": "1813",
+   "name": "1813 Post Monopoly",
+   "card_number": 76,
+   "start_turn": 5,
+   "final_turn": 8,
+   "company_standing_start": "Space above GBP10 expectations",
+   "company_debt_start": 0,
+   "company_treasury_each_office": 3,
+   "passed_laws_at_start": [
+    "Military Oversight",
+    "Deregulation (Debtor's Prison side)",
+    "Calico Acts"
+   ],
+   "other_law_setup": "Return Governor General law to the box and place its overlay over the Director of Trade.",
+   "starting_regiments": {
+    "bombay": 2,
+    "madras": 2,
+    "bengal": 2
+   },
+   "starting_company_ships": {
+    "west_indian": 1,
+    "south_indian": 1,
+    "east_indian": 1,
+    "china": 0
+   },
+   "ships_note": "Card says 1 Company Ship in each sea zone; rules (Hiring/ships text) define three sea zones W, S, E. China is not one of the three zones, so none is placed there.",
+   "firms_deregulation_on": true,
+   "company_share_vp_token": "Placed in Court of Directors on +2/-2 VP side",
+   "china_office_exists": true,
+   "china_office_note": "Card: place China office to right of board (office exists at start). China office exists at start.",
+   "governor_general_exists": true,
+   "presidency_control_tokens": [
+    "bombay",
+    "madras",
+    "bengal"
+   ],
+   "pm_dial_start_date": 1813,
+   "recommended_players": "Best with 5 or 6 players (rules p4)",
+   "regions": {
+    "punjab": {
+     "tower_levels": 2,
+     "dome": true,
+     "flag": null,
+     "closed_orders": [
+      7
+     ],
+     "unrest": 0,
+     "company_controlled": false,
+     "governor_overlay": false
+    },
+    "delhi": {
+     "tower_levels": 1,
+     "dome": true,
+     "flag": null,
+     "closed_orders": [
+      3,
+      5
+     ],
+     "closed_orders_detail": "the GBP3 order and the east GBP5 order; top GBP5 open",
+     "unrest": 0,
+     "company_controlled": false,
+     "governor_overlay": false
+    },
+    "bengal": {
+     "tower_levels": 0,
+     "dome": false,
+     "flag": null,
+     "closed_orders": [
+      5,
+      6
+     ],
+     "unrest": 0,
+     "company_controlled": true,
+     "governor_overlay": false,
+     "note": "Company-controlled at start: card map shows the printed Company icon in an empty slot (no dome/tower). Governor General in play, so no governor overlay. [Verified on card image]"
+    },
+    "maratha": {
+     "tower_levels": 2,
+     "dome": true,
+     "flag": null,
+     "closed_orders": [
+      3
+     ],
+     "unrest": 0,
+     "company_controlled": false,
+     "governor_overlay": false
+    },
+    "bombay": {
+     "tower_levels": 0,
+     "dome": false,
+     "flag": null,
+     "closed_orders": [],
+     "unrest": 0,
+     "company_controlled": true,
+     "governor_overlay": false,
+     "note": "Company-controlled at start: card map shows the printed Company icon in an empty slot (no dome/tower). Governor General in play, so no governor overlay. [Verified on card image]"
+    },
+    "hyderabad": {
+     "tower_levels": 1,
+     "dome": true,
+     "flag": null,
+     "closed_orders": [],
+     "unrest": 0,
+     "company_controlled": false,
+     "governor_overlay": false
+    },
+    "mysore": {
+     "tower_levels": 2,
+     "dome": true,
+     "flag": null,
+     "closed_orders": [],
+     "unrest": 0,
+     "company_controlled": false,
+     "governor_overlay": false
+    },
+    "madras": {
+     "tower_levels": 0,
+     "dome": false,
+     "flag": null,
+     "closed_orders": [
+      4
+     ],
+     "closed_orders_detail": "the GBP4 order; GBP5 open",
+     "unrest": 0,
+     "company_controlled": true,
+     "governor_overlay": false,
+     "note": "Company-controlled at start: card map shows the printed Company icon in an empty slot (no dome/tower). Governor General in play, so no governor overlay. [Verified on card image]"
+    }
+   },
+   "loot_token_side": "GBP side up in every region",
+   "elephant": {
+    "position": "on the Mysore/Madras border",
+    "acting_region_tail": "mysore",
+    "facing_region": "madras",
+    "direction": "east",
+    "note": "Impending Invasion of Madras (Company-controlled) by Mysore; arrow drawn tail in Mysore, head in Madras."
+   },
+   "governor_general_note": "Card: return the Governor General law to the box and place its overlay over the Director of Trade. Per rules p26 this means the Governor General office replaces the Director of Trade from the start (1813 setup cards also include a Governor General office). Governors do not exist, so no governor overlays are placed; Company-controlled regions are shown by the printed Company icons on the board. [Corrected by manual image/rules check; earlier extraction had this false.]"
+  },
+  {
+   "id": "long_1710",
+   "name": "Long 1710",
+   "card_number": 74,
+   "uses_card": "1710",
+   "start_turn": 1,
+   "final_turn": null,
+   "max_turns": 8,
+   "final_turn_note": "Rules say it 'may go up to 8 turns'; how it ends earlier (apart from Company failure) is not specified in the text read, so final_turn is null.",
+   "differs_from_1710": "Begins identically to 1710 but players have the tools of Deregulation (Prime Minister may call a Deregulation vote, rules p36-37).",
+   "company_standing_start": "Space above GBP10 expectations",
+   "company_debt_start": 0,
+   "company_treasury_each_office": 3,
+   "passed_laws_at_start": [
+    "Royal Protection"
+   ],
+   "starting_regiments": {
+    "bombay": 1,
+    "madras": 1,
+    "bengal": 1
+   },
+   "starting_company_ships": {
+    "west_indian": 0,
+    "south_indian": 0,
+    "east_indian": 0,
+    "china": 0
+   },
+   "firms_deregulation_on": false,
+   "company_share_vp_token": "none at start",
+   "china_office_exists": false,
+   "governor_general_exists": false,
+   "presidency_control_tokens": [],
+   "pm_dial_start_date": 1710,
+   "recommended_players": "For players with time for the full history; plays about twice as long (rules p4); no player count specified",
+   "regions": "same as 1710",
+   "elephant": "same as 1710"
+  }
+ ],
+ "uncertain": [
+  "Flag colors/empire membership: flags are grey on the card, so which empire plain flags belong to is inferred (1710: Punjab and Maratha under Delhi capital).",
+  "Unrest: none pictured on any card map; recorded as 0.",
+  "Company share VP token is not mentioned for 1710/1758/Long 1710; treated as not placed at start.",
+  "Long 1710 final turn: only the maximum of 8 turns is given; how it ends earlier is not stated.",
+  "Recommended player counts stated only for 1813 (5 or 6)."
+ ],
+ "manual_spot_check": "All 8 regions x 3 scenarios (tower levels, flags, closed orders, Elephant, overlays) compared against 520-dpi renders of the card backs: match, except the 1813 Governor General/overlay corrections above."
+}

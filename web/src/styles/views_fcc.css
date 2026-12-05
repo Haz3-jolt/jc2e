@@ -1,0 +1,122 @@
+/* Views for firms, blackmail-card offers and Crown favors (+ the Crown panel). Tokens only; no hard-coded colours. */
+.fcc { display: flex; flex-direction: column; gap: 10px; }
+.fcc-lede { margin: 0; }
+.fcc-resources { display: flex; flex-wrap: wrap; gap: 6px; }
+.fcc-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 6px; }
+.fcc-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.fcc-chips .btn { flex-wrap: wrap; }
+.fcc-list { margin: 4px 0 0; padding-left: 18px; }
+.fcc-list li { margin: 2px 0; }
+.fcc-subtitle { font-size: 12px; font-weight: 700; margin: 6px 0 4px; }
+.fcc-via-what { margin: 6px 0 0; }
+.fcc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px; }
+.fcc-zones { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px; }
+.fcc-pass { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; margin-top: 4px; }
+.fcc-danger { color: var(--bad); }
+.fcc-newfirm { display: flex; gap: 12px; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; padding: 8px 10px; border: 1px dashed var(--line-2); border-radius: 10px; background: var(--paper); }
+.fcc-newfirm > div { flex: 1 1 260px; }
+.fcc-expenses { padding: 7px 10px; border-radius: 8px; border: 1px solid var(--line-2); background: var(--paper); font-size: 13px; }
+.fcc-expenses.warn { border-color: var(--warn); }
+
+/* firm card */
+.fcc-firm { display: flex; flex-direction: column; gap: 6px; padding: 9px 11px; border: 1px solid var(--line-2); border-left: 5px solid var(--pc, var(--brass)); border-radius: 10px; background: var(--paper); min-width: 0; }
+.fcc-firm.mine { box-shadow: 0 0 0 2px color-mix(in srgb, var(--pc) 30%, transparent); }
+.fcc-firm-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.fcc-firm-name { font: 600 15px var(--serif); display: inline-flex; align-items: center; gap: 6px; }
+.fcc-firm-actions { display: flex; flex-direction: column; gap: 8px; padding-top: 6px; border-top: 1px dashed var(--line); }
+.fcc-act { display: flex; flex-direction: column; gap: 3px; align-items: flex-start; }
+.fcc-pips { display: flex; gap: 3px; flex-wrap: wrap; }
+.fcc-pip { width: 14px; height: 14px; border-radius: 50%; background: var(--pc, var(--muted)); border: 1.5px solid var(--paper-2); box-shadow: 0 0 0 1px var(--line-2); }
+.fcc-pip.empty { background: transparent; box-shadow: 0 0 0 1px var(--line-2); border-style: dashed; border-color: var(--line-2); }
+.fcc-holders { display: inline; }
+.fcc-holder { display: inline-flex; align-items: center; gap: 4px; margin-right: 8px; white-space: nowrap; }
+.fcc-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(62px, 1fr)); gap: 6px; margin: 0; }
+.fcc-stats > div { background: var(--paper-2); border: 1px solid var(--line); border-radius: 8px; padding: 2px 8px; }
+.fcc-stats > div.warn { border-color: var(--warn); }
+.fcc-stats dt { font-size: 10px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+.fcc-stats dd { margin: 0; font: 600 16px var(--serif); font-variant-numeric: tabular-nums; }
+.fcc-value { display: grid; grid-template-columns: repeat(10, 1fr); gap: 2px; list-style: none; margin: 0; padding: 0; }
+.fcc-value li { display: flex; flex-direction: column; align-items: center; font-size: 10px; line-height: 1.25; padding: 1px 0; border-radius: 5px; border: 1px solid var(--line); color: var(--muted); background: var(--paper-2); }
+.fcc-value li b { font-weight: 600; }
+.fcc-value li.on { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 700; }
+.fcc-value li.past { opacity: .75; }
+.fcc-table { width: 100%; border-collapse: collapse; }
+.fcc-table td { padding: 3px 4px; border-bottom: 1px solid var(--line); }
+.fcc-table caption { text-align: left; padding-bottom: 3px; }
+.fcc-table tr.total td { border-top: 2px solid var(--line-2); }
+
+/* blackmail cards */
+.fcc-card { position: relative; display: flex; align-items: flex-start; gap: 12px; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line-2); background: linear-gradient(160deg, var(--paper-2), var(--paper)); box-shadow: var(--shadow); }
+.fcc-card.back { background: repeating-linear-gradient(45deg, var(--paper-2), var(--paper-2) 6px, var(--paper) 6px, var(--paper) 12px); }
+.fcc-card-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.fcc-card-power { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font: 700 16px var(--serif); color: var(--accent-ink); background: var(--accent); }
+.fcc-card-name { font: 600 17px var(--serif); }
+.fcc-card-text { margin: 0; font-size: 13px; color: var(--ink); }
+.fcc-card-kind { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.fcc-versus { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+@media (max-width: 520px) { .fcc-versus { grid-template-columns: 1fr; } }
+.fcc-versus > div { padding: 8px 10px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--paper); }
+.fcc-effects { list-style: none; padding: 0; margin: 4px 0 0; display: flex; flex-direction: column; gap: 3px; }
+.fcc-effects li { display: flex; gap: 6px; align-items: baseline; font-size: 13px; }
+.fcc-effects li::before { content: attr(data-mark); color: var(--brass); font-weight: 700; }
+.fcc-choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; }
+
+/* Crown favors */
+.fcc-cubes { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+.fcc-cubebox { display: inline-flex; flex-direction: column; gap: 2px; align-items: flex-start; }
+.fcc-cubebox small { font-size: 10px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.fcc-cubeline { display: inline-flex; gap: 3px; align-items: center; min-height: 16px; }
+.cube { display: inline-block; width: 13px; height: 13px; border-radius: 3px; background: var(--bad); border: 1px solid color-mix(in srgb, var(--bad) 60%, black); transform: rotate(8deg); box-shadow: 0 1px 0 rgba(0,0,0,.25); }
+.cube.ghost { background: transparent; border-style: dashed; opacity: .55; }
+.cube.pay { background: transparent; border: 2px solid var(--bad); }
+.fcc-favors { display: flex; flex-direction: column; gap: 6px; }
+.fcc-favor { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; align-items: center; text-align: left; padding: 8px 11px; background: var(--paper); border: 1px solid var(--line-2); border-radius: 10px; cursor: pointer; width: 100%; }
+.fcc-favor:hover { border-color: var(--accent); }
+.fcc-favor .t { font-weight: 600; }
+.fcc-favor .s { grid-column: 1 / -1; font-size: 12px; color: var(--muted); }
+.fcc-favor .c { display: inline-flex; align-items: center; gap: 4px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.fcc-favor.gain .c { color: var(--ok); }
+.fcc-favor.pay .c { color: var(--bad); }
+.fcc-group > summary { cursor: pointer; font-weight: 600; padding: 4px 0; }
+.fcc-climate { display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px; border-radius: 99px; border: 1px solid var(--line-2); background: var(--paper); font-weight: 600; }
+.fcc-climate .ic { font-size: 18px; line-height: 1; }
+
+/* Crown panel */
+.cp { display: flex; flex-direction: column; gap: 10px; }
+.cp-climate { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; }
+.cp-climate > div { display: flex; flex-direction: column; align-items: center; gap: 1px; padding: 5px 2px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper); color: var(--muted); font-size: 10px; }
+.cp-climate .ic { font-size: 20px; line-height: 1; filter: grayscale(1); opacity: .55; }
+.cp-climate .on { border-color: var(--accent); color: var(--ink); background: var(--paper-2); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 28%, transparent); font-weight: 700; }
+.cp-climate .on .ic { filter: none; opacity: 1; }
+.cp h3 { font: 600 14px var(--serif); margin: 0 0 4px; }
+.cp-card { border: 1px solid var(--line-2); border-radius: 10px; padding: 8px 10px; background: var(--paper); }
+.cp-card.next { border-style: dashed; }
+.cp-chart { width: 100%; border-collapse: collapse; font-size: 12px; margin-top: 4px; }
+.cp-chart td, .cp-chart th { padding: 2px 6px; border-bottom: 1px solid var(--line); text-align: left; font-weight: 400; }
+.cp-chart tr.on td { background: color-mix(in srgb, var(--accent) 14%, transparent); font-weight: 700; }
+.cp-regions { display: flex; flex-wrap: wrap; gap: 3px; counter-reset: r; }
+.cp-regions span { counter-increment: r; }
+.cp-regions span::before { content: counter(r) ". "; color: var(--muted); }
+.cp-slots { display: inline-grid; grid-template-columns: repeat(3, 28px); gap: 3px; }
+.cp-slots i { height: 14px; border: 1px solid var(--line-2); border-radius: 3px; background: var(--paper-2); }
+.cp-slots i.on { background: var(--brass); border-color: var(--brass); }
+.cp-rows { display: flex; flex-direction: column; gap: 4px; }
+.cp-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.cp-explain summary { cursor: pointer; font-weight: 600; }
+.cp-explain ol, .cp-explain ul { margin: 6px 0 0; padding-left: 18px; }
+.cp-explain li { margin: 3px 0; }
+
+/* our kinds show their own question (the engine's prompt names players by number) */
+.decision[data-kind="firms_action"] .decision-head h2, .decision[data-kind="firms_consent"] .decision-head h2, .decision[data-kind="firms_strategy"] .decision-head h2,
+.decision[data-kind="firms_dividend"] .decision-head h2, .decision[data-kind="firms_emergency"] .decision-head h2, .decision[data-kind="cards_cancel_offer"] .decision-head h2,
+.decision[data-kind="cards_reroll_offer"] .decision-head h2, .decision[data-kind="cards_fraud_offer"] .decision-head h2, .decision[data-kind="cards_scandal_take"] .decision-head h2,
+.decision[data-kind="cards_force_trade"] .decision-head h2, .decision[data-kind="cards_promise_choose"] .decision-head h2, .decision[data-kind="crown_favor"] .decision-head h2,
+.decision[data-kind="crown_choose"] .decision-head h2 { display: none; }
+.decision[data-kind^="firms_"] .decision-head, .decision[data-kind^="cards_"] .decision-head, .decision[data-kind^="crown_"] .decision-head { margin-bottom: 0; }
+.fcc-q { font: 600 16px var(--serif); margin: 0; color: var(--ink); }
+
+/* "serve the Crown, earn promise cubes": the blue favors a human earns automatically in an office (components/CrownEarn.tsx) */
+.crown-earn { margin: 0 0 10px; padding: 6px 10px 7px; border: 1px solid var(--line-2); border-left: 4px solid var(--ok); border-radius: var(--radius-sm, 2px); background: var(--paper); font-size: var(--fs-sm, 12px); }
+.crown-earn ul { margin: 3px 0 4px; padding-left: 0; list-style: none; }
+.crown-earn li { margin: 2px 0; }
+.crown-earn .n { display: inline-block; min-width: 2.2em; font-weight: 700; color: var(--ok); font-variant-numeric: tabular-nums; }

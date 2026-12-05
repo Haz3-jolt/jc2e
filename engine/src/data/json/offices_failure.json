@@ -1,0 +1,736 @@
+{
+ "offices": [
+  {
+   "id": "chairman",
+   "name": "Chairman",
+   "hiring_order_number": 1,
+   "front_card_number": 57,
+   "type": "chairman",
+   "attrition_modifier": 1,
+   "dice_pool": null,
+   "actions": [
+    "Seek debt (up to track max; more than 3 needs Court approval; GBP 5 per Debt)",
+    "Allocate Company Balance to other office treasuries"
+   ],
+   "bonus": null,
+   "treasury_notes": "No treasury; allocates Company Balance to office treasuries.",
+   "attrition_note": "Card says: Add one to this office's attrition roll.",
+   "back": {
+    "chosen_by": "Court of Directors",
+    "candidates": [
+     "pieces in the Court of Directors"
+    ],
+    "promotion_source": null
+   }
+  },
+  {
+   "id": "director_of_trade",
+   "name": "Director of Trade",
+   "hiring_order_number": 2,
+   "front_card_number": 58,
+   "type": "director",
+   "attrition_modifier": 0,
+   "dice_pool": {
+    "cost_per_die": 1,
+    "currency": "GBP"
+   },
+   "actions": [
+    "Special Envoy (check, dice GBP 1 each; success: open one order in a region not controlled by the Company OR open trade with China)",
+    "Then may transfer two pieces (ship / writer between Presidencies and sea zones)"
+   ],
+   "bonus": null,
+   "treasury_notes": "Treasury funds Special Envoy dice; later used by Governor General.",
+   "back": {
+    "chosen_by": "Chairman",
+    "candidates": [
+     "any officeholder except Governors or the Chairman",
+     "if none, writers"
+    ],
+    "promotion_source": "any current office except Governors/Chairman"
+   }
+  },
+  {
+   "id": "manager_of_shipping",
+   "name": "Manager of Shipping",
+   "hiring_order_number": 3,
+   "front_card_number": 59,
+   "type": "manager_shipping",
+   "attrition_modifier": 0,
+   "dice_pool": null,
+   "actions": [
+    "Fit ships (GBP 3, from shipyard) / lease extra ships (GBP 2) / buy Company ships (GBP 5, only if all player ships fitted) until office has GBP 2 or less remaining",
+    "Place fitted ships in any sea zone"
+   ],
+   "shipping_costs": {
+    "extra_ship_lease": 2,
+    "fit_shipyard_ship": 3,
+    "buy_company_ship": 5,
+    "company_ship_condition": "only if all player ships are fitted"
+   },
+   "bonus": null,
+   "treasury_notes": "Must spend treasury down to GBP 2 or less.",
+   "back": {
+    "chosen_by": "Chairman",
+    "candidates": [
+     "writers"
+    ],
+    "promotion_source": null
+   }
+  },
+  {
+   "id": "military_affairs",
+   "name": "Military Affairs",
+   "hiring_order_number": 4,
+   "front_card_number": 60,
+   "type": "military_affairs",
+   "attrition_modifier": 0,
+   "dice_pool": null,
+   "actions": [
+    "May transfer two pieces (officer or regiment) between Armies",
+    "Then assign Officers-in-Training to Armies",
+    "Lastly appoint Commanders"
+   ],
+   "bonus": null,
+   "treasury_notes": null,
+   "back": {
+    "chosen_by": "Chairman",
+    "candidates": [
+     "Commanders",
+     "if none officers",
+     "if none officers-in-training"
+    ],
+    "promotion_source": null
+   }
+  },
+  {
+   "id": "president_bombay",
+   "name": "President of Bombay",
+   "hiring_order_number": 5,
+   "front_card_number": 61,
+   "type": "president",
+   "attrition_modifier": 0,
+   "dice_pool": {
+    "cost_per_die": 1,
+    "currency": "GBP",
+    "penalty": "minus 1 die for each region declared other than home region"
+   },
+   "actions": [
+    "Trade"
+   ],
+   "action_notes": "Decides order of operations among President, Commander and Governors. Trade fills open orders and increases Company Balance. May only successfully trade once per turn.",
+   "bonus": {
+    "president_gbp_per_order_filled": 1,
+    "players_gbp_per_own_writer_placed": 1,
+    "notes": "President takes GBP 1 per order filled; each player takes GBP 1 per own writer placed on an order (cards: You gain GBP1 per order. Players gain GBP1 for each writer)."
+   },
+   "treasury_notes": "Presidency treasury (Governor Tax may add GBP 2 to it; Company Balance allocated to it by Chairman).",
+   "back": {
+    "chosen_by": "Director of Trade",
+    "candidates": [
+     "writers associated with this Presidency",
+     "Governors associated with this Presidency"
+    ],
+    "promotion_source": "Governor associated with this Presidency (promotion); writers are hired directly, not promoted"
+   }
+  },
+  {
+   "id": "president_madras",
+   "name": "President of Madras",
+   "hiring_order_number": 6,
+   "front_card_number": 62,
+   "type": "president",
+   "attrition_modifier": 0,
+   "dice_pool": {
+    "cost_per_die": 1,
+    "currency": "GBP",
+    "penalty": "minus 1 die for each region declared other than home region"
+   },
+   "actions": [
+    "Trade"
+   ],
+   "action_notes": "Decides order of operations among President, Commander and Governors. Trade fills open orders and increases Company Balance. May only successfully trade once per turn.",
+   "bonus": {
+    "president_gbp_per_order_filled": 1,
+    "players_gbp_per_own_writer_placed": 1,
+    "notes": "President takes GBP 1 per order filled; each player takes GBP 1 per own writer placed on an order (cards: You gain GBP1 per order. Players gain GBP1 for each writer)."
+   },
+   "treasury_notes": "Presidency treasury (Governor Tax may add GBP 2 to it; Company Balance allocated to it by Chairman).",
+   "back": {
+    "chosen_by": "Director of Trade",
+    "candidates": [
+     "writers associated with this Presidency",
+     "Governors associated with this Presidency"
+    ],
+    "promotion_source": "Governor associated with this Presidency (promotion); writers are hired directly, not promoted"
+   }
+  },
+  {
+   "id": "president_bengal",
+   "name": "President of Bengal",
+   "hiring_order_number": 7,
+   "front_card_number": 63,
+   "type": "president",
+   "attrition_modifier": 0,
+   "dice_pool": {
+    "cost_per_die": 1,
+    "currency": "GBP",
+    "penalty": "minus 1 die for each region declared other than home region"
+   },
+   "actions": [
+    "Trade"
+   ],
+   "action_notes": "Decides order of operations among President, Commander and Governors. Trade fills open orders and increases Company Balance. May only successfully trade once per turn.",
+   "bonus": {
+    "president_gbp_per_order_filled": 1,
+    "players_gbp_per_own_writer_placed": 1,
+    "notes": "President takes GBP 1 per order filled; each player takes GBP 1 per own writer placed on an order (cards: You gain GBP1 per order. Players gain GBP1 for each writer)."
+   },
+   "treasury_notes": "Presidency treasury (Governor Tax may add GBP 2 to it; Company Balance allocated to it by Chairman).",
+   "back": {
+    "chosen_by": "Director of Trade",
+    "candidates": [
+     "writers associated with this Presidency",
+     "Governors associated with this Presidency"
+    ],
+    "promotion_source": "Governor associated with this Presidency (promotion); writers are hired directly, not promoted"
+   }
+  },
+  {
+   "id": "governor_bombay",
+   "name": "Governor of Bombay",
+   "hiring_order_number": 9,
+   "front_card_number": 66,
+   "type": "governor",
+   "attrition_modifier": 0,
+   "initial_dice_pool": 3,
+   "region": "bombay",
+   "dice_pool": {
+    "initial_dice": 3,
+    "cost_per_die": null,
+    "note": "Dice pool lowers by one after each Administer check regardless of result; no per-die cost"
+   },
+   "actions": [
+    "Administer"
+   ],
+   "action_notes": "Administer: check with remaining dice, no penalty. Success: gain GBP 1 (GBP 2 if previous roll was not a success) and choose Tax (GBP 2 to Company Balance or President treasury; unrest after first Tax each turn), Commission Regiment, or Build Company Ship. Failure: add unrest (orange cube).",
+   "bonus": {
+    "gbp_on_success": 1,
+    "gbp_if_previous_failed": 2,
+    "conditions": "GBP 2 if previous roll was not a success"
+   },
+   "treasury_notes": null,
+   "back": {
+    "chosen_by": "President of Bombay",
+    "candidates": [
+     "writers in this Presidency",
+     "officers in this Presidency"
+    ],
+    "promotion_source": null,
+    "note": "Hired from writers/officers in the region (rules p.15); Commanders are not officers and cannot be hired. Not a promotion from an office."
+   },
+   "administer_options": [
+    "tax_gbp2_to_company_balance_or_president_treasury",
+    "commission_regiment",
+    "build_company_ship"
+   ]
+  },
+  {
+   "id": "governor_bengal",
+   "name": "Governor of Bengal",
+   "hiring_order_number": 11,
+   "front_card_number": 68,
+   "type": "governor",
+   "attrition_modifier": 0,
+   "initial_dice_pool": 4,
+   "region": "bengal",
+   "dice_pool": {
+    "initial_dice": 4,
+    "cost_per_die": null,
+    "note": "Dice pool lowers by one after each Administer check regardless of result; no per-die cost"
+   },
+   "actions": [
+    "Administer"
+   ],
+   "action_notes": "Administer: check with remaining dice, no penalty. Success: gain GBP 1 (GBP 2 if previous roll was not a success) and choose Tax (GBP 2 to Company Balance or President treasury; unrest after first Tax each turn), Commission Regiment, or Build Company Ship. Failure: add unrest (orange cube).",
+   "bonus": {
+    "gbp_on_success": 1,
+    "gbp_if_previous_failed": 2,
+    "conditions": "GBP 2 if previous roll was not a success"
+   },
+   "treasury_notes": null,
+   "back": {
+    "chosen_by": "President of Bengal",
+    "candidates": [
+     "writers in this Presidency",
+     "officers in this Presidency"
+    ],
+    "promotion_source": null,
+    "note": "Hired from writers/officers in the region (rules p.15); Commanders are not officers and cannot be hired. Not a promotion from an office."
+   },
+   "administer_options": [
+    "tax_gbp2_to_company_balance_or_president_treasury",
+    "commission_regiment",
+    "build_company_ship"
+   ]
+  },
+  {
+   "id": "governor_madras",
+   "name": "Governor of Madras",
+   "hiring_order_number": 10,
+   "front_card_number": 67,
+   "type": "governor",
+   "attrition_modifier": 0,
+   "initial_dice_pool": 4,
+   "region": "madras",
+   "dice_pool": {
+    "initial_dice": 4,
+    "cost_per_die": null,
+    "note": "Dice pool lowers by one after each Administer check regardless of result; no per-die cost"
+   },
+   "actions": [
+    "Administer"
+   ],
+   "action_notes": "Administer: check with remaining dice, no penalty. Success: gain GBP 1 (GBP 2 if previous roll was not a success) and choose Tax (GBP 2 to Company Balance or President treasury; unrest after first Tax each turn), Commission Regiment, or Build Company Ship. Failure: add unrest (orange cube).",
+   "bonus": {
+    "gbp_on_success": 1,
+    "gbp_if_previous_failed": 2,
+    "conditions": "GBP 2 if previous roll was not a success"
+   },
+   "treasury_notes": null,
+   "back": {
+    "chosen_by": "President of Madras",
+    "candidates": [
+     "writers in this Presidency",
+     "officers in this Presidency"
+    ],
+    "promotion_source": null,
+    "note": "Hired from writers/officers in the region (rules p.15); Commanders are not officers and cannot be hired. Not a promotion from an office."
+   },
+   "administer_options": [
+    "tax_gbp2_to_company_balance_or_president_treasury",
+    "commission_regiment",
+    "build_company_ship"
+   ]
+  },
+  {
+   "id": "governor_punjab",
+   "name": "Governor of Punjab",
+   "hiring_order_number": 12,
+   "front_card_number": 69,
+   "type": "governor",
+   "attrition_modifier": 0,
+   "initial_dice_pool": 3,
+   "region": "punjab",
+   "dice_pool": {
+    "initial_dice": 3,
+    "cost_per_die": null,
+    "note": "Dice pool lowers by one after each Administer check regardless of result; no per-die cost"
+   },
+   "actions": [
+    "Administer"
+   ],
+   "action_notes": "Administer: check with remaining dice, no penalty. Success: gain GBP 1 (GBP 2 if previous roll was not a success) and choose Tax (GBP 2 to Company Balance or President treasury; unrest after first Tax each turn), Commission Regiment, or Build Company Ship. Failure: add unrest (orange cube).",
+   "bonus": {
+    "gbp_on_success": 1,
+    "gbp_if_previous_failed": 2,
+    "conditions": "GBP 2 if previous roll was not a success"
+   },
+   "treasury_notes": null,
+   "back": {
+    "chosen_by": "Its President",
+    "candidates": [
+     "writers in this Presidency",
+     "officers in this Presidency"
+    ],
+    "promotion_source": null,
+    "note": "Hired from writers/officers in the region (rules p.15); Commanders are not officers and cannot be hired. Not a promotion from an office."
+   },
+   "administer_options": [
+    "tax_gbp2_to_company_balance_or_president_treasury",
+    "commission_regiment",
+    "build_company_ship"
+   ]
+  },
+  {
+   "id": "governor_delhi",
+   "name": "Governor of Delhi",
+   "hiring_order_number": 13,
+   "front_card_number": 70,
+   "type": "governor",
+   "attrition_modifier": 0,
+   "initial_dice_pool": 4,
+   "region": "delhi",
+   "dice_pool": {
+    "initial_dice": 4,
+    "cost_per_die": null,
+    "note": "Dice pool lowers by one after each Administer check regardless of result; no per-die cost"
+   },
+   "actions": [
+    "Administer"
+   ],
+   "action_notes": "Administer: check with remaining dice, no penalty. Success: gain GBP 1 (GBP 2 if previous roll was not a success) and choose Tax (GBP 2 to Company Balance or President treasury; unrest after first Tax each turn), Commission Regiment, or Build Company Ship. Failure: add unrest (orange cube).",
+   "bonus": {
+    "gbp_on_success": 1,
+    "gbp_if_previous_failed": 2,
+    "conditions": "GBP 2 if previous roll was not a success"
+   },
+   "treasury_notes": null,
+   "back": {
+    "chosen_by": "Its President",
+    "candidates": [
+     "writers in this Presidency",
+     "officers in this Presidency"
+    ],
+    "promotion_source": null,
+    "note": "Hired from writers/officers in the region (rules p.15); Commanders are not officers and cannot be hired. Not a promotion from an office."
+   },
+   "administer_options": [
+    "tax_gbp2_to_company_balance_or_president_treasury",
+    "commission_regiment",
+    "build_company_ship"
+   ]
+  },
+  {
+   "id": "governor_maratha",
+   "name": "Governor of Maratha",
+   "hiring_order_number": 14,
+   "front_card_number": 71,
+   "type": "governor",
+   "attrition_modifier": 0,
+   "initial_dice_pool": 3,
+   "region": "maratha",
+   "dice_pool": {
+    "initial_dice": 3,
+    "cost_per_die": null,
+    "note": "Dice pool lowers by one after each Administer check regardless of result; no per-die cost"
+   },
+   "actions": [
+    "Administer"
+   ],
+   "action_notes": "Administer: check with remaining dice, no penalty. Success: gain GBP 1 (GBP 2 if previous roll was not a success) and choose Tax (GBP 2 to Company Balance or President treasury; unrest after first Tax each turn), Commission Regiment, or Build Company Ship. Failure: add unrest (orange cube).",
+   "bonus": {
+    "gbp_on_success": 1,
+    "gbp_if_previous_failed": 2,
+    "conditions": "GBP 2 if previous roll was not a success"
+   },
+   "treasury_notes": null,
+   "back": {
+    "chosen_by": "Its President",
+    "candidates": [
+     "writers in this Presidency",
+     "officers in this Presidency"
+    ],
+    "promotion_source": null,
+    "note": "Hired from writers/officers in the region (rules p.15); Commanders are not officers and cannot be hired. Not a promotion from an office."
+   },
+   "administer_options": [
+    "tax_gbp2_to_company_balance_or_president_treasury",
+    "commission_regiment",
+    "build_company_ship"
+   ]
+  },
+  {
+   "id": "governor_hyderabad",
+   "name": "Governor of Hyderabad",
+   "hiring_order_number": 15,
+   "front_card_number": 72,
+   "type": "governor",
+   "attrition_modifier": 0,
+   "initial_dice_pool": 3,
+   "region": "hyderabad",
+   "dice_pool": {
+    "initial_dice": 3,
+    "cost_per_die": null,
+    "note": "Dice pool lowers by one after each Administer check regardless of result; no per-die cost"
+   },
+   "actions": [
+    "Administer"
+   ],
+   "action_notes": "Administer: check with remaining dice, no penalty. Success: gain GBP 1 (GBP 2 if previous roll was not a success) and choose Tax (GBP 2 to Company Balance or President treasury; unrest after first Tax each turn), Commission Regiment, or Build Company Ship. Failure: add unrest (orange cube).",
+   "bonus": {
+    "gbp_on_success": 1,
+    "gbp_if_previous_failed": 2,
+    "conditions": "GBP 2 if previous roll was not a success"
+   },
+   "treasury_notes": null,
+   "back": {
+    "chosen_by": "Its President",
+    "candidates": [
+     "writers in this Presidency",
+     "officers in this Presidency"
+    ],
+    "promotion_source": null,
+    "note": "Hired from writers/officers in the region (rules p.15); Commanders are not officers and cannot be hired. Not a promotion from an office."
+   },
+   "administer_options": [
+    "tax_gbp2_to_company_balance_or_president_treasury",
+    "commission_regiment",
+    "build_company_ship"
+   ]
+  },
+  {
+   "id": "governor_mysore",
+   "name": "Governor of Mysore",
+   "hiring_order_number": 16,
+   "front_card_number": 73,
+   "type": "governor",
+   "attrition_modifier": 0,
+   "initial_dice_pool": 3,
+   "region": "mysore",
+   "dice_pool": {
+    "initial_dice": 3,
+    "cost_per_die": null,
+    "note": "Dice pool lowers by one after each Administer check regardless of result; no per-die cost"
+   },
+   "actions": [
+    "Administer"
+   ],
+   "action_notes": "Administer: check with remaining dice, no penalty. Success: gain GBP 1 (GBP 2 if previous roll was not a success) and choose Tax (GBP 2 to Company Balance or President treasury; unrest after first Tax each turn), Commission Regiment, or Build Company Ship. Failure: add unrest (orange cube).",
+   "bonus": {
+    "gbp_on_success": 1,
+    "gbp_if_previous_failed": 2,
+    "conditions": "GBP 2 if previous roll was not a success"
+   },
+   "treasury_notes": null,
+   "back": {
+    "chosen_by": "Its President",
+    "candidates": [
+     "writers in this Presidency",
+     "officers in this Presidency"
+    ],
+    "promotion_source": null,
+    "note": "Hired from writers/officers in the region (rules p.15); Commanders are not officers and cannot be hired. Not a promotion from an office."
+   },
+   "administer_options": [
+    "tax_gbp2_to_company_balance_or_president_treasury",
+    "commission_regiment",
+    "build_company_ship"
+   ]
+  },
+  {
+   "id": "superintendent_trade_china",
+   "name": "Superintendent of Trade in China",
+   "hiring_order_number": 8,
+   "front_card_number": 65,
+   "type": "superintendent",
+   "attrition_modifier": 0,
+   "dice_pool": {
+    "cost_per_die": null,
+    "dice_source": "one die per ship in office treasury (ship icon on card; confirmed rules p.25)"
+   },
+   "actions": [
+    "One Trade in China action: success increases Company Balance by GBP 4 per export icon in controlled regions",
+    "Check may be attempted once only and not if there are no export icons in Company-controlled regions (rules p.25)"
+   ],
+   "bonus": {
+    "gbp_per_export_icon_controlled_regions": 1,
+    "notes": "Success: Company Balance +GBP 4 per export icon in Company-controlled regions; the Superintendent's player takes GBP 1 from the bank per export icon (card: You gain GBP 1 per export icon)"
+   },
+   "treasury_notes": "Treasury holds ships only (rules). Created by Special Envoy to China or Envoy to China law.",
+   "back": {
+    "chosen_by": "Chairman",
+    "candidates": [
+     "writers"
+    ],
+    "promotion_source": null
+   }
+  },
+  {
+   "id": "governor_general",
+   "name": "Governor General",
+   "hiring_order_number": 2,
+   "front_card_number": 64,
+   "type": "governor_general",
+   "attrition_modifier": 0,
+   "dice_pool": {
+    "cost_per_die": 1,
+    "currency": "GBP"
+   },
+   "actions": [
+    "First: increase Company Balance by GBP 3 per Company-controlled region",
+    "Then may take Govern actions: check (GBP 1 per die, no penalty); each 6 rolled adds unrest in each Company-controlled region; success: gain GBP 1 per Company-controlled region, then choose one option per such region; failure: unrest in each Company-controlled region; may only successfully Govern once per turn"
+   ],
+   "bonus": {
+    "gbp_per_company_region_on_success": 1
+   },
+   "treasury_notes": "Uses Director of Trade treasury; replaces Director of Trade (hiring order printed 2, same as Director of Trade).",
+   "back": {
+    "chosen_by": "Chairman",
+    "candidates": [
+     "any office except the Chairman",
+     "if none, writers"
+    ],
+    "promotion_source": "any office except Chairman"
+   },
+   "govern_options_per_company_region": [
+    "Company ship in any sea zone (incl. China)",
+    "regiment in any Army",
+    "Tax: GBP 2 to Company Balance or any Company treasury except own, then unrest in a Company-controlled region (different region each time)"
+   ]
+  }
+ ],
+ "failure_cards": [
+  {
+   "id": "court_of_directors_blameless",
+   "name": "Court of Directors Blameless!",
+   "card_number": 77,
+   "penalty_text": "Treat the value of Company shares as if the Company had been successful.",
+   "numbers": null
+  },
+  {
+   "id": "careless_shipbuilders_indicted",
+   "name": "Careless Shipbuilders Indicted!",
+   "card_number": 78,
+   "penalty_text": "Lower each player's score by 1VP for each of their shipyards.",
+   "numbers": {
+    "vp_per_shipyard": -1
+   }
+  },
+  {
+   "id": "industrys_greed_condemned",
+   "name": "Industry's Greed Condemned!",
+   "card_number": 79,
+   "penalty_text": "Do not score workshops. If deregulated, do not score firm shares or pieces in Debtor's Prison.",
+   "numbers": null
+  },
+  {
+   "id": "parliament_exposed",
+   "name": "Parliament Exposed!",
+   "card_number": 80,
+   "penalty_text": "Lower each player's score by 1VP for each of their passed law tokens. Then the Prime Minister lowers their score by 2VP.",
+   "numbers": {
+    "vp_per_passed_law_token": -1,
+    "prime_minister_extra_vp": -2
+   }
+  },
+  {
+   "id": "military_rebuked",
+   "name": "Military Rebuked!",
+   "card_number": 81,
+   "penalty_text": "Lower each player's score by half of the sum of their officers, Commanders, and trophies (rounding down).",
+   "numbers": {
+    "vp_fraction_of_sum": 0.5,
+    "rounding": "down"
+   }
+  },
+  {
+   "id": "british_despots_of_india",
+   "name": "The British Despots of India!",
+   "card_number": 82,
+   "penalty_text": "Lower each player's score by 2VP for each of their Governors or by 4VP for the Governor General. Anyone who had a Governor that was removed in Region Loss on the final turn should lower their score by 2VP for each.",
+   "numbers": {
+    "vp_per_governor": -2,
+    "vp_governor_general": -4,
+    "vp_per_governor_removed_final_turn": -2
+   }
+  }
+ ],
+ "failure_card_note": "Six cards share the back \"Company Failure\"; fronts are cards 77-82 on bridge_front_9/10.",
+ "pocket_guide": {
+  "note": "Pocket Guide to India card (unnumbered on card). 8 rows, one per region icon, verified against icons (turban=Punjab, shield=Delhi, tiger=Bengal, fish=Bombay, crossed sabres=Maratha, hookah=Hyderabad, lion=Mysore, turtle=Madras). Shapes are Elephant border shapes. Total tiles 20.",
+  "rows": [
+   {
+    "row": 1,
+    "region": "punjab",
+    "events": [
+     "Crisis -1 circle",
+     "Turmoil",
+     "Leader +3 circle"
+    ]
+   },
+   {
+    "row": 2,
+    "region": "delhi",
+    "events": [
+     "Crisis +0 triangle",
+     "Turmoil"
+    ]
+   },
+   {
+    "row": 3,
+    "region": "bengal",
+    "events": [
+     "Crisis +1 triangle",
+     "Leader +2 triangle"
+    ]
+   },
+   {
+    "row": 4,
+    "region": "bombay",
+    "events": [
+     "Crisis +1 square",
+     "Turmoil",
+     "Leader +2 square"
+    ]
+   },
+   {
+    "row": 5,
+    "region": "maratha",
+    "events": [
+     "Crisis +3 circle",
+     "Turmoil",
+     "Foreign Invasion"
+    ]
+   },
+   {
+    "row": 6,
+    "region": "hyderabad",
+    "events": [
+     "Windfall",
+     "Leader +4 triangle"
+    ]
+   },
+   {
+    "row": 7,
+    "region": "mysore",
+    "events": [
+     "Crisis +2 square",
+     "Peace square"
+    ]
+   },
+   {
+    "row": 8,
+    "region": "madras",
+    "events": [
+     "Windfall",
+     "Shuffle circle",
+     "Peace triangle"
+    ]
+   }
+  ],
+  "event_counts_by_type": {
+   "Crisis": 6,
+   "Turmoil": 4,
+   "Leader": 4,
+   "Windfall": 2,
+   "Peace": 2,
+   "Foreign_Invasion": 1,
+   "Shuffle": 1
+  },
+  "event_tile_total": 20,
+  "commander_actions_card": {
+   "text": "First, may purchase local alliances with consent of your President (using their funds). Then you may take Deploy actions. Choose a legal target. Then, make a check (dice, officer(gun), regiment(drum), die with slash = penalty, orange cube = unrest/closed). Next, roll for each officer used and remove on a \"6.\" If successful, divide loot (see back) and take trophies equal to target region's tower levels. Then remove any closed orders, clear unrest, and form governorship if applicable. If a catastrophic failure, return half (rounding up) of your trophies and return the Commander to its supply.",
+   "check_icons_note": "Check shown as icons: dice, officer (pistol), regiment (drum), penalty die (slashed), orange cube (unrest/closed order)."
+  },
+  "dividing_loot": "First, take cash from the bank equal to value on loot token + GBP 4 for each tower level. Then, starting with the Commander and going clockwise players take: GBP 1 if they are Commander; GBP 1 for each officer used. After going around, pay GBP 1 for each regiment and local alliance to bank. Then repeat if loot remains.",
+  "easy_to_miss_rules": [
+   "Minimum loot is equal to officers +1.",
+   "Commanders gain a trophy when they successfully defend against Rebellion or Invasion.",
+   "If the Commander is vacant during Events, Military Affairs acts instead but does not gain trophies."
+  ],
+  "steps_of_region_loss": [
+   "1. Tarnish the Commander's Name. The Commander returns half (rounding up) of their trophies and is removed.",
+   "2. Officer Rout. Roll a die for every officer in the Army and remove it if the roll is a 6.",
+   "3. Governor Elimination. Remove the Governor and its office card.",
+   "4. Restore Local Authority. Remove any Company pieces in the region (including unrest). Place a dome back in the region with one tower level. Place the region's control token back in its region. Close every open order in the region. If all are already closed, resolve a Cascade.",
+   "5. Company Humiliation. Lower the Company's Standing by one to the left for each region lost this turn (including this region)."
+  ]
+ },
+ "crisis_reference_card": "No separate Crisis reference card exists in this scope; the Pocket Guide rows give Crisis values. Commander Actions card, Dividing Loot / Easy to Miss Rules back, and Steps of Region Loss are in pocket_guide. Crown icon tables on bridge fronts 10-11 (cards 1-10) belong to another task.",
+ "uncertain": [
+  "Governors Punjab, Delhi, Maratha, Hyderabad, Mysore: back says chosen by 'Its President' (? icon); which President is not printed on card.",
+  "Governor General hiring order printed as 2, same as Director of Trade, which it replaces.",
+  "Attrition modifier: only Chairman has a printed +1 (card and rules p.17); others have none printed, recorded 0.",
+  "Chairman back also shares sheet with a Deregulation (Debtor's Prison -1) card back, not an office."
+ ]
+}

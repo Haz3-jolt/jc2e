@@ -1,0 +1,94 @@
+/* The decision dock (right-hand panel / bottom sheet) and the mini-bar of the table screen. Tokens only. */
+.tshell { --dock-w: 320px; }
+@media (min-width: 1201px) { .tshell { --dock-w: clamp(340px, 26vw, 420px); } }
+
+/* ── the dock ── */
+.dock { z-index: var(--z-dock, 50); display: flex; flex-direction: column; min-height: 0; background: var(--paper); color: var(--ink); border: 1px solid var(--line-2); box-shadow: 0 12px 38px -10px rgba(0, 0, 0, .6), 0 2px 6px rgba(0, 0, 0, .3); }
+.dock.panel { position: absolute; top: 10px; right: 10px; bottom: calc(var(--mini-h) + 10px); width: var(--dock-w); border-radius: 6px; overflow: hidden; transition: transform .28s cubic-bezier(.3, .7, .2, 1), visibility 0s; }
+.dock.panel.min { transform: translateX(calc(100% + 24px)); visibility: hidden; transition: transform .28s cubic-bezier(.3, .7, .2, 1), visibility 0s .28s; box-shadow: none; }
+.dock-body { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; }
+.dock-bar { flex: none; display: flex; align-items: center; gap: 4px; padding: 5px 6px; border-bottom: 1px solid var(--line-2); background: var(--paper-2); }
+.dock-bar .dk-tab, .dock-bar .dk-act, .dock-bar .dk-close { display: inline-flex; align-items: center; gap: 4px; min-height: 34px; padding: 2px 12px; border: 1px solid transparent; border-radius: var(--radius); background: transparent; color: var(--muted); font: 600 var(--fs-sm) var(--serif); font-variant-caps: all-small-caps; letter-spacing: .1em; cursor: pointer; white-space: nowrap; }
+.dock-bar .dk-tab { font-size: var(--fs-md); }
+.dock-bar .dk-tab:hover, .dock-bar .dk-act:hover, .dock-bar .dk-close:hover { color: var(--ink); }
+.dock-bar .dk-tab.on { background: var(--paper); border-color: var(--line-2); color: var(--accent); }
+.dock-bar .dk-close { font: 700 20px/1 var(--sans); padding: 0 10px; min-width: 40px; }
+.dock-bar button:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; }
+.dock-scroll { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 8px; display: flex; flex-direction: column; gap: 8px; scrollbar-width: thin; scrollbar-color: var(--line-2) transparent; }
+.dock .decision-slot, .dock .side-slot { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.dock .decision-slot[hidden], .dock .side-slot[hidden] { display: none; }
+/* the board already prints the phase: the Guide's phase roadmaps stay in the classic screen */
+.dock .gd-road { display: none; }
+/* the Trade button under the decision sits in the dock bar here */
+.dock .jump-side { display: none !important; }
+/* inside the floating panel the cards need less frame */
+.dock .guide, .dock .panel { box-shadow: none; }
+.dock .guide { padding: 5px 8px 7px; }
+.dock .tabs { margin-top: 0; }
+
+/* the slim handle a collapsed panel leaves on the right edge */
+.dock-handle { position: absolute; z-index: var(--z-dock, 50); right: 0; top: calc(50% - var(--mini-h) / 2); transform: translateY(-50%); display: flex; flex-direction: column; align-items: center; gap: 6px; width: 40px; padding: 12px 0 14px; border: 1px solid var(--line-brass, #6b5536); border-right: 0; border-radius: 2px 0 0 2px; background: var(--surface, #1c140f); color: var(--text, #f0e7d3); cursor: pointer; font: 400 15px / 1 var(--font-display, serif); }
+.dock-handle:hover { background: var(--raised, #271e18); color: var(--brass, #c9a45c); }
+.dock-handle:focus-visible { outline: 2px solid var(--brass, #c9a45c); outline-offset: 3px; }
+.dh-chev { font: 400 20px/1 var(--font-display, serif); color: var(--brass, #c9a45c); }
+.dh-label { white-space: nowrap; }
+.dock-handle.mine { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.dock-handle.mine .dh-chev { color: var(--accent-ink); }
+.dh-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--accent-ink); animation: dh-pulse 1.6s ease-in-out infinite; }
+@keyframes dh-pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .35; transform: scale(.7); } }
+@media (prefers-reduced-motion: reduce) { .dh-dot { animation: none; } .dock.panel, .dock.panel.min { transition: none; } }
+
+/* ── narrow screens: a bottom sheet ── */
+.dock.sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: var(--z-dock, 50); border-radius: 14px 14px 0 0; border-bottom: 0; transition: height .26s cubic-bezier(.3, .7, .2, 1); padding-bottom: env(safe-area-inset-bottom, 0px); overflow: hidden; }
+.dock.sheet.dragging { transition: none; }
+.dock.sheet.size-peek .dock-body { visibility: hidden; }
+.sheet-grip { display: block; width: 100%; flex: none; margin: 0; padding: 6px 12px 8px; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
+.sheet-grip:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+.grip-bar { display: block; width: 44px; height: 5px; margin: 0 auto 8px; border-radius: 3px; background: var(--line-2); }
+.sheet-peek { display: flex; align-items: center; gap: 10px; min-height: 46px; }
+.pk-piece { flex: none; display: inline-flex; }
+.pk-text { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.pk-kick { font: 600 var(--fs-xs) var(--serif); font-variant-caps: all-small-caps; letter-spacing: .14em; color: var(--muted); }
+.pk-kick.mine { color: var(--accent); }
+.pk-what { font-size: var(--fs); line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.mini-purse { flex: none; }
+
+/* ── Z2, the family strip (data-hud="strip"): ONE row along the bottom of the window. Chips on the left, the "last said" preview after them, Chat and Parliament on the right. ── */
+.mini { position: fixed; z-index: var(--z-hud, 40); left: 0; right: 0; bottom: 0; height: var(--mini-h); display: flex; align-items: center; gap: 8px; padding: 0 12px; background: var(--paper); border-top: 1px solid var(--line-2); box-shadow: 0 -6px 18px -10px rgba(0, 0, 0, .5); }
+.mini-who { display: inline-flex; align-items: center; gap: 8px; flex: none; }
+.mini-name { font: 700 var(--fs-md) var(--serif); }
+.mini .purse { flex: none; }
+.mini-hand { min-width: 0; flex: 0 1 auto; max-width: 50vw; overflow-x: auto; overflow-y: hidden; padding: 4px 6px 4px 2px; scrollbar-width: none; }
+.mini-hand .cstack { margin: 0; }
+.mini-btn { position: relative; flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 4px 12px; border: 1px solid var(--line-2); border-radius: var(--radius); background: var(--paper-2); color: var(--ink); font: 600 var(--fs) var(--serif); cursor: pointer; white-space: nowrap; }
+.mini-btn:hover { border-color: var(--accent); color: var(--accent); }
+.mini-btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.mini-btn.primary:hover { color: var(--accent-ink); filter: brightness(1.08); }
+.mini-btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+/* the Chat button: 40 px high (it is used often), an unread count instead of a popup (Zeigarnik) */
+.mini .chat-btn { min-height: 40px; padding: 0 14px; }
+.mini-none { flex: none; }
+/* what somebody just said: the speaker and ONE truncated line after the chips; it fades after a few seconds (the words stay in the chat; ChatPopover.tsx SayPreview) */
+.mini-said { flex: 1 1 0; min-width: 0; height: 32px; margin: 0 4px; display: flex; align-items: center; gap: 4px; overflow: hidden; }
+.mini-said-n { flex: none; padding-left: 8px; border-left: 3px solid var(--fam, var(--line-2)); font: 700 13px var(--serif); line-height: 1.2; }
+.mini-said .sayp { flex: 1 1 auto; min-width: 0; height: 28px; padding: 0 6px; border-left: 0; font-size: 13px; }
+@media (max-width: 1100px) { .mini { gap: 6px; padding: 0 8px; } .mini-name { display: none; } }
+/* narrow screens: the same strip, chips only, along the TOP edge under the bar (the bottom belongs to the decision sheet) */
+.mini.compact { top: var(--tbar, 44px); bottom: auto; height: 46px; padding: 0 6px; border-top: 0; border-bottom: 1px solid var(--line-2); box-shadow: none; background: color-mix(in srgb, var(--paper) 94%, transparent); }
+.mini.compact .chat-btn { min-width: 44px; min-height: 40px; padding: 0 10px; justify-content: center; }
+.mini.compact .chb-l { display: none; }
+/* on wide screens the mini-bar carries the jump to the Tray */
+.tshell.wide .dock-bar .dk-act { display: none; }
+.dock .gd-collapse { display: none; }
+.dock .gd-bar .seg { display: none; }
+/* an unfolded sheet already shows the Guide: its headline row keeps only the kicker and the purse */
+.dock.sheet:not(.size-peek) .pk-what { display: none; }
+.dock.sheet:not(.size-peek) .sheet-peek { min-height: 30px; }
+/* the sheet's own jump between the board and the Tray (the peek row is one big drag handle, so this sits beside it) */
+.sheet-head { position: relative; flex: none; }
+.sheet-head .sheet-grip { padding-right: 64px; }
+.peek-nav { position: absolute; right: 8px; top: 18px; display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--line-2); border-radius: 50%; background: var(--paper-2); color: var(--accent); font: 700 22px/1 var(--sans); cursor: pointer; }
+.peek-nav:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.dock.sheet:not(.size-peek) .peek-nav { top: 10px; width: 36px; height: 36px; font-size: 18px; }
+/* QA: the game-over podium's family banner (110-150 px) left the name 34 px in a ~300 px panel ("Th...") */
+.dock .go-row { grid-template-columns: 22px minmax(48px, 58px) minmax(0, 1fr) auto; }

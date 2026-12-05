@@ -1,0 +1,42 @@
+# flow_drag: pick the piece up and put it where it goes (task: drag_pieces)
+
+Part of the "feels tedious, over the board you just move the pieces" work (NOTES/flow_audit.md, design principle 6). Where a real player would pick up a piece, the table lets you DRAG it. Click stays (keyboard / screen reader / mouse users who prefer it): a drag only ever does what the hotspot click on the same place does.
+
+## What can be dragged (all verified with real engine decisions)
+| | piece (where it stands) | goes onto | engine option acted on |
+|---|---|---|---|
+| (a) Chairman | a £1 coin on the **Balance pawn** (Balance track). Hold the press ~0.4 s (or hold Shift) before moving = the whole Balance | an office treasury box (`offices.<box>.treasury.rect`) | `allocate{office, amount}` (largest offered amounts first), then `done` when the Balance is empty, as ONE batch (one Undo). Same as "Pay out and finish" |
+| (b) writers / officers | a **family piece** (your chip in the strip, or a supply piece on your mat) | a Presidency's Writers box (`offices.president_<p>.writers.rect`) | `family_action{enlist_writer, presidencies:[p]}`. With 4+ vacant offices the second writer is free: the first drop stands a translucent "1st" writer on the box (Escape takes it back), the second completes the pair `[a, b]` |
+| | a **writer** in its Presidency's box | an order oval (`order:<id>`) | `trade_place{order, writer}` (the owner of the writer you pick up is who earns the £1) |
+| | the **officer in training** in Military Affairs | an Army box (`armies.<p>.rect`) | `assign{army}` |
+| | a **regiment / officer** standing in an Army | another Army box | `transfer{from, to, kind, owner?}` |
+| (c) ships | a family ship waiting on its yard (token in the **In port** box) | a sea tray / the China lane | `fit{ship, zone}` |
+| | a leased / Company ship token (drawn in the two spare berths of the In port box: 8 x 3 berths, at most 22 family ships) | a sea tray / China | `lease{zone}`, `buy{zone}`, GG `ship{zone}` |
+| (d) family action | the **family piece** (chip / mat supply) | a free Stock Exchange oval `court.stock.<i>.center` | `family_action{seek_share, slot}` |
+| | the family piece **or the opportunity bead** | a printed action roundel on the mat (`mat.action.<a>`) | the roundel's own hotspot click (it picks the action; the four no-parameter actions commit, as on the dock) |
+| | the family piece | a prize (`prizes.<i>.rect`), only while `retire` / `special_retire` options exist | the prize hotspot's click |
+
+Not done: dragging onto an **office card** (hiring_pick keeps its rings on the candidates; the office is not the thing you choose there), the supply-less family action (no piece left: the prize choice stays a click), and Parliament / trade pieces.
+
+## How it works (components/table/drag/)
+* `drag_plan.ts`: PURE `planDrags({ s, pending, options, targets, mine })` -> `{ board: BoardSource[], family, bead }`. Each `DragPiece` has `zones` (`DropZone{ name, rect?, label, drop }`). `drop` is `act(<engine option>)` or the decision's own hotspot click (`ui.boardTargets.anchorActions` first, else `act(options[anchors[name]])`). It never builds an action. Empty unless a person at the table decides (human seat, no hot-seat shield).
+* `drag_core.ts`: ONE `pointerdown` listener on the window (capture). It finds the piece under the pointer by geometry (`[data-drag-src]` elements, smallest wins) and takes the press (`stopPropagation`: the camera pans on pointerdown in Table.tsx, so a drag on a piece never pans; a press elsewhere still pans). Nothing happens until the pointer has moved 6 px (mouse) / 9 px (touch): a press that does not move is a click and reaches the piece / hotspot ring under it (the rings sit ABOVE the pieces at z 900, so a handler on the piece would never get the press). After a real drag the click that follows is swallowed. `hitZone` (pure, tested) picks the `[data-drop]` element under the pointer (10 px slop, nearest centre).
+* The ghost is a `position: fixed` copy of the piece rendered once at pick-up; while it moves ONLY its transform changes and `data-dg="ok|over"` attributes toggle: no Preact render while dragging (two renders per drag: the pads appear and go). Release over a zone = `drop`; anywhere else (or a refused drop) = the ghost flies back to the piece, which shakes. Escape / pointercancel / a mouse move with no button pressed cancel it (no shake).
+* `DragLayer.tsx` (a stage layer): installs the listener, computes + publishes the plan (`dragStore`), draws a soft brass halo over the board pieces that can be picked up (the layer never takes pointer events), draws a dashed pad on every board zone while a piece is carried (z 890, under the hotspot rings; label shown on "over"), the first-writer marker, and frames the camera when the piece or a zone is out of view (once per decision, only when the camera is on auto: the writers box under the dock, the Balance pawn below the treasuries).
+* Pieces drawn as HTML get the marker from the plan: the supply pieces and the bead on the mat (`mat_pieces.tsx` `data-drag-src`; the roundel rings carry `data-drop`), your own piece in the family chip (`MatDock.tsx`). They lift 3 px with a brass glow.
+* The raised mat lies over the lower board (Presidency boxes, Stock Exchange). A family piece that can go to the mat's roundels AND to the board keeps the mat up only while it is within 70 px of a roundel (`matAway`: `body[data-dg-mat="away"]` fades `.matpanel`); a piece with board zones only makes it fade out at pick-up.
+* `styles/table_drag.css`: brass (not the hotspot red), transforms only, everything off under `prefers-reduced-motion`.
+
+## Edits outside the drag/ folder (all small / append-only)
+`layers/index.ts` (the layer), `mat_pieces.tsx` (marker on supply / bead, `data-drop` on rings), `MatDock.tsx` (marker on your chip's piece), `views/table_targets.ts` (the Chairman's camera frames the Balance pawn too while there are coins to hand out). Hotspots.tsx and the views are untouched.
+
+## Verified
+* `test/table_drag.test.tsx` (24): hit test, ghost size, every interaction on its real fixture (zones are real anchors; a drop acts on exactly the engine option; coins really move Balance -> treasury and finish; two-writer flow; bead only on roundels; agent decisions offer nothing), a sweep over every decision fixture (every zone names a board place and every drop is an engine option), framing, the mat markers (only the deciding family), CSS states. Existing table_* suites (835 tests) unchanged and green.
+* Browser, fixtures (port 5173, real pointer events): coin drop (+£1, Undo), hold and Shift = whole Balance and Chairman finished, invalid drop (ghost back + shake, no action), family piece from the chip onto a writers box with the mat fading away, two-writer bonus, bead onto a roundel, piece onto the "Officer" roundel, leased / Company ship onto a sea, writer onto an order, officer to an Army, regiment between Armies, a click on a "Move regiment" ring still selects (not swallowed), a drag from a piece does not pan (camera unchanged) while a drag from empty board pans, touch (9 px threshold, `pointerType: touch`).
+* Browser, REAL game (own server on 5192, you + 3 Sonnet agents, real pointer events from the browser tool, no synthetic events): family piece from the chip onto the Bombay writers box (`enlist_writer` bombay), the family ship Fortitude from In port onto the South Indian Sea (`fit` S), a regiment Bengal -> Madras (`transfer`), an invalid drop (no action), Undo of a drop. A second real game (seed 17, you are Chairman): family piece onto the Madras writers box, then Chairman allocation by dragging the Balance pawn's coin onto the Madras and Bombay treasuries (the second press was slow, so it carried the whole rest, £4, and finished the Chairman). Server log of both real games: 34 real model calls, 0 failed.
+
+## Gaps
+* On a phone the bottom sheet can cover the Balance pawn when the sheet is half open (the camera frames the treasuries, the pawn is a little lower): collapse the sheet or use the click path. The coin handle is 50 px there.
+* The two-writer bonus has no "one writer only" drag: use the dock / hotspot path for that.
+* Coins: one drag moves £1 or the whole Balance; to split the Balance in other amounts drag coins one by one or use the panel's sliders.
+* Drops are not animated INTO the board (the ghost shrinks into the zone, the piece appears by the table's own motion).

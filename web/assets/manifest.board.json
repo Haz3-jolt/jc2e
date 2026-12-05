@@ -1,0 +1,1617 @@
+{
+ "_groups": {
+  "areas": [
+   "board/london_season",
+   "board/court_of_directors",
+   "board/pensioners",
+   "board/vacant_offices",
+   "board/end_game_scoring"
+  ],
+  "armies": [
+   "board/army_bombay",
+   "board/army_madras",
+   "board/army_bengal"
+  ],
+  "covers": [
+   "board/cover",
+   "board/cover_ornament",
+   "board/solo_cover"
+  ],
+  "office_boxes": {
+   "director_of_trade": "board/office_director_of_trade",
+   "manager_of_shipping": "board/office_manager_of_shipping",
+   "military_affairs": "board/office_military_affairs",
+   "president_bengal": "board/office_president_bengal",
+   "president_bombay": "board/office_president_bombay",
+   "president_madras": "board/office_president_madras"
+  },
+  "phase_badges": [
+   "board/phase_london_season",
+   "board/phase_family",
+   "board/phase_firms",
+   "board/phase_hiring",
+   "board/phase_upkeep_refresh",
+   "board/phase_parliament_meets",
+   "board/phase_events_in_india",
+   "board/phase_revenue",
+   "board/phase_bonuses",
+   "board/phase_china"
+  ],
+  "phase_ribbon_offices": [
+   "board/phase_chairman",
+   "board/phase_director_of_trade",
+   "board/phase_manager_of_shipping",
+   "board/phase_military_affairs",
+   "board/phase_crown_bombay",
+   "board/phase_crown_madras",
+   "board/phase_crown_bengal"
+  ],
+  "prizes": [
+   "board/prize_1",
+   "board/prize_2",
+   "board/prize_3",
+   "board/prize_4",
+   "board/prize_5"
+  ],
+  "reference_pages": [
+   "board/player_aid_front",
+   "board/player_aid_back",
+   "board/letter_player_front",
+   "board/letter_board_guide"
+  ],
+  "storms": [
+   "icons/storm_w",
+   "icons/storm_s",
+   "icons/storm_e"
+  ],
+  "tracks": [
+   "board/track_standing",
+   "board/track_debt",
+   "board/track_balance",
+   "board/track_vp",
+   "board/track_vp_neg",
+   "board/track_votes",
+   "board/track_turn",
+   "board/power_tree"
+  ]
+ },
+ "_notes": {
+  "board_pdf_pt": [
+   2353,
+   1191
+  ],
+  "centers": "centers are in output-image pixels of that entry (x right, y down), same scale as w/h",
+  "dpi": 300,
+  "engine_mapping": {
+   "court_of_directors": "STOCK_PRICES [2,3,3,4,5] = stock_0..stock_4",
+   "power_tree": "POWER_VALUES index 0 social,1 company_share,2 shipping,3 manufacturing",
+   "track_balance": "Company Balance 0..40",
+   "track_debt": "engine DEBT 0..8",
+   "track_standing": "engine STANDING index 0..7 (0 = F)",
+   "track_turn": "turns 1..8; scenario start marks 1710@1, 1758@3, 1813@5; final-turn marks after 5, 7, 8",
+   "track_votes": "signed vote lead +10 (Pass end) .. -10 (Fail end)",
+   "track_vp": "VP 0..20 (negatives in track_vp_neg)"
+  }
+ },
+ "board/army_bengal": {
+  "alt": "Army of Bengal box with engraving and name banner",
+  "file": "board/army_bengal.webp",
+  "h": 748,
+  "kind": "army",
+  "px_per_pt": 2.7464,
+  "rect_pt": [
+   1084.0,
+   636.5,
+   1339.0,
+   908.9
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[1084.0,636.5,1339.0,908.9]",
+  "w": 700
+ },
+ "board/army_bombay": {
+  "alt": "Army of Bombay box with engraving and name banner",
+  "file": "board/army_bombay.webp",
+  "h": 748,
+  "kind": "army",
+  "px_per_pt": 2.7464,
+  "rect_pt": [
+   1084.0,
+   30.7,
+   1339.0,
+   303.1
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[1084.0,30.7,1339.0,303.1]",
+  "w": 700
+ },
+ "board/army_madras": {
+  "alt": "Army of Madras box with engraving and name banner",
+  "file": "board/army_madras.webp",
+  "h": 747,
+  "kind": "army",
+  "px_per_pt": 2.7464,
+  "rect_pt": [
+   1084.0,
+   333.6,
+   1339.0,
+   605.8
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[1084.0,333.6,1339.0,605.8]",
+  "w": 700
+ },
+ "board/board_overview": {
+  "alt": "Whole John Company board at reduced size (reference only; use the section images in the UI)",
+  "file": "board/board_overview.webp",
+  "h": 709,
+  "kind": "overview",
+  "px_per_pt": 0.595,
+  "rect_pt": [
+   0,
+   0,
+   2353,
+   1191
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[0.0,0.0,2353.0,1191.0]",
+  "w": 1400
+ },
+ "board/court_of_directors": {
+  "alt": "Court of Directors box (Stock Exchange ovals above, Company Share area below, Chairman office)",
+  "centers": {
+   "stock_0": [
+    112.2,
+    339.8
+   ],
+   "stock_1": [
+    227.9,
+    139.5
+   ],
+   "stock_2": [
+    323.0,
+    339.8
+   ],
+   "stock_3": [
+    463.0,
+    139.5
+   ],
+   "stock_4": [
+    583.9,
+    339.8
+   ]
+  },
+  "file": "board/court_of_directors.webp",
+  "h": 1167,
+  "kind": "area",
+  "note": "stock_i = engine STOCK_PRICES[i]; keys are board slots left-to-right by price order, see ovals",
+  "px_per_pt": 2.8993,
+  "rect_pt": [
+   382.6,
+   638.0,
+   624.0,
+   1040.5
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[382.6,638.0,624.0,1040.5]",
+  "stock_prices": [
+   2,
+   3,
+   3,
+   4,
+   5
+  ],
+  "w": 700
+ },
+ "board/cover": {
+  "alt": "Rulebook cover page: red flourish, title John Company Second Edition, introduction",
+  "file": "board/cover.webp",
+  "h": 1444,
+  "kind": "cover",
+  "source": "John Company Rules.pdf p1",
+  "w": 1000
+ },
+ "board/cover_ornament": {
+  "alt": "Maroon baroque flourish from the rulebook cover (transparent)",
+  "file": "board/cover_ornament.webp",
+  "h": 1100,
+  "kind": "ornament",
+  "source": "John Company Rules.pdf p1 left flourish",
+  "w": 235
+ },
+ "board/eic_watermark": {
+  "alt": "Faint EIC heart-shield watermark in the Court of Directors box",
+  "file": "board/eic_watermark.webp",
+  "h": 300,
+  "kind": "ornament",
+  "source": "John Company Game Board.pdf p1 rect",
+  "w": 269
+ },
+ "board/end_game_scoring": {
+  "alt": "End Game Scoring panel: power award table and score shares and workshops",
+  "file": "board/end_game_scoring.webp",
+  "h": 547,
+  "kind": "panel",
+  "px_per_pt": 3.7436,
+  "rect_pt": [
+   85,
+   80,
+   352,
+   226
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[85.0,80.0,352.0,226.0]",
+  "w": 1000
+ },
+ "board/letter_board_guide": {
+  "alt": "A Visual Guide to the World of John Company: game board areas and Your Player Area",
+  "file": "board/letter_board_guide.webp",
+  "h": 1246,
+  "kind": "reference",
+  "side": "back",
+  "source": "Letter to Player p2 (rotated 90 deg clockwise to read upright)",
+  "w": 1800
+ },
+ "board/letter_player_front": {
+  "alt": "Letter to the player: tray organisation and teaching notes",
+  "file": "board/letter_player_front.webp",
+  "h": 1741,
+  "kind": "reference",
+  "side": "front",
+  "source": "Letter to Player p1",
+  "w": 1205
+ },
+ "board/london_season": {
+  "alt": "London Season Display area (engraving of the Season crowd, title tab)",
+  "file": "board/london_season.webp",
+  "h": 603,
+  "kind": "area",
+  "px_per_pt": 2.0796,
+  "rect_pt": [
+   381.1,
+   316,
+   1054.4,
+   606.3
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[381.1,316.0,1054.4,606.3]",
+  "w": 1400
+ },
+ "board/office_director_of_trade": {
+  "alt": "Office treasury/holdings box above the director of trade ribbon (Governor General replaces Director of Trade)",
+  "file": "board/office_director_of_trade.webp",
+  "h": 315,
+  "kind": "office_box",
+  "px_per_pt": 2.8546,
+  "rect_pt": [
+   656,
+   940,
+   838,
+   1050.5
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[656.0,940.0,838.0,1050.5]",
+  "w": 520
+ },
+ "board/office_manager_of_shipping": {
+  "alt": "Office treasury/holdings box above the manager of shipping ribbon (Governor General replaces Director of Trade)",
+  "file": "board/office_manager_of_shipping.webp",
+  "h": 285,
+  "kind": "office_box",
+  "px_per_pt": 2.8397,
+  "rect_pt": [
+   870,
+   940,
+   1053,
+   1040.5
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[870.0,940.0,1053.0,1040.5]",
+  "w": 520
+ },
+ "board/office_military_affairs": {
+  "alt": "Office treasury/holdings box above the military affairs ribbon (Governor General replaces Director of Trade)",
+  "file": "board/office_military_affairs.webp",
+  "h": 285,
+  "kind": "office_box",
+  "px_per_pt": 2.8434,
+  "rect_pt": [
+   1085,
+   940,
+   1268,
+   1040.5
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[1085.0,940.0,1268.0,1040.5]",
+  "w": 520
+ },
+ "board/office_president_bengal": {
+  "alt": "Office treasury/holdings box above the president bengal ribbon (Governor General replaces Director of Trade)",
+  "file": "board/office_president_bengal.webp",
+  "h": 197,
+  "kind": "office_box",
+  "px_per_pt": 1.9626,
+  "rect_pt": [
+   1897,
+   940,
+   2162,
+   1040.5
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[1897.0,940.0,2162.0,1040.5]",
+  "w": 520
+ },
+ "board/office_president_bombay": {
+  "alt": "Office treasury/holdings box above the president bombay ribbon (Governor General replaces Director of Trade)",
+  "file": "board/office_president_bombay.webp",
+  "h": 196,
+  "kind": "office_box",
+  "px_per_pt": 1.9537,
+  "rect_pt": [
+   1299,
+   940,
+   1565,
+   1040.5
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[1299.0,940.0,1565.0,1040.5]",
+  "w": 520
+ },
+ "board/office_president_madras": {
+  "alt": "Office treasury/holdings box above the president madras ribbon (Governor General replaces Director of Trade)",
+  "file": "board/office_president_madras.webp",
+  "h": 197,
+  "kind": "office_box",
+  "px_per_pt": 1.9626,
+  "rect_pt": [
+   1597,
+   940,
+   1862,
+   1040.5
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[1597.0,940.0,1862.0,1040.5]",
+  "w": 520
+ },
+ "board/pensioners": {
+  "alt": "Pensioners box",
+  "file": "board/pensioners.webp",
+  "h": 1109,
+  "kind": "area",
+  "px_per_pt": 4.1091,
+  "rect_pt": [
+   655.5,
+   637.5,
+   777,
+   907.5
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[655.5,637.5,777.0,907.5]",
+  "w": 500
+ },
+ "board/phase_bonuses": {
+  "alt": "Phase badge: bonuses",
+  "file": "board/phase_bonuses.webp",
+  "h": 259,
+  "kind": "badge",
+  "source": "John Company Game Board.pdf p1 around (2226.6,898)",
+  "w": 260
+ },
+ "board/phase_chairman": {
+  "alt": "Phase ribbon cartouche: Chairman (gavel)",
+  "file": "board/phase_chairman.webp",
+  "h": 260,
+  "kind": "badge",
+  "source": "John Company Game Board.pdf p1 around (416.0,1074.4)",
+  "w": 227
+ },
+ "board/phase_china": {
+  "alt": "Phase badge: china",
+  "file": "board/phase_china.webp",
+  "h": 260,
+  "kind": "badge",
+  "source": "John Company Game Board.pdf p1 around (2226.6,990)",
+  "w": 259
+ },
+ "board/phase_crown_bengal": {
+  "alt": "Phase ribbon cartouche: Presidency of Bengal (crown)",
+  "file": "board/phase_crown_bengal.webp",
+  "h": 260,
+  "kind": "badge",
+  "source": "John Company Game Board.pdf p1 around (1928.0,1074.4)",
+  "w": 227
+ },
+ "board/phase_crown_bombay": {
+  "alt": "Phase ribbon cartouche: Presidency of Bombay (crown)",
+  "file": "board/phase_crown_bombay.webp",
+  "h": 260,
+  "kind": "badge",
+  "source": "John Company Game Board.pdf p1 around (1334.4,1074.4)",
+  "w": 227
+ },
+ "board/phase_crown_madras": {
+  "alt": "Phase ribbon cartouche: Presidency of Madras (crown)",
+  "file": "board/phase_crown_madras.webp",
+  "h": 260,
+  "kind": "badge",
+  "source": "John Company Game Board.pdf p1 around (1632.0,1074.4)",
+  "w": 227
+ },
+ "board/phase_director_of_trade": {
+  "alt": "Phase ribbon cartouche: Director of Trade (merchant bust)",
+  "file": "board/phase_director_of_trade.webp",
+  "h": 260,
+  "kind": "badge",
+  "source": "John Company Game Board.pdf p1 around (689.6,1074.4)",
+  "w": 227
+ },
+ "board/phase_events_in_india": {
+  "alt": "Phase badge: events in india",
+  "file": "board/phase_events_in_india.webp",
+  "h": 259,
+  "kind": "badge",
+  "source": "John Company Game Board.pdf p1 around (2226.6,684)",
+  "w": 260
+ },
+ "board/phase_family": {
+  "alt": "Phase badge: family",
+  "file": "board/phase_family.webp",
+  "h": 259,
+  "kind": "badge",
+  "source": "John Company Game Board.pdf p1 around (329,790)",
+  "w": 260
+ },
+ "board/phase_firms": {
+  "alt": "Phase badge: firms",
+  "file": "board/phase_firms.webp",
+  "h": 260,
+  "kind": "badge",
+  "source": "John Company Game Board.pdf p1 around (329,884)",
+  "w": 259
+ },
+ "board/phase_hiring": {
+  "alt": "Phase badge: hiring",
+  "file": "board/phase_hiring.webp",
+  "h": 259,
+  "kind": "badge",
+  "source": "John Company Game Board.pdf p1 around (329,990)",
+  "w": 260
+ },
+ "board/phase_london_season": {
+  "alt": "Phase badge: london season",
+  "file": "board/phase_london_season.webp",
+  "h": 259,
+  "kind": "badge",
+  "source": "John Company Game Board.pdf p1 around (329,688)",
+  "w": 260
+ },
+ "board/phase_manager_of_shipping": {
+  "alt": "Phase ribbon cartouche: Manager of Shipping (ship)",
+  "file": "board/phase_manager_of_shipping.webp",
+  "h": 260,
+  "kind": "badge",
+  "source": "John Company Game Board.pdf p1 around (904.0,1074.4)",
+  "w": 227
+ },
+ "board/phase_military_affairs": {
+  "alt": "Phase ribbon cartouche: Military Affairs (cannon)",
+  "file": "board/phase_military_affairs.webp",
+  "h": 260,
+  "kind": "badge",
+  "source": "John Company Game Board.pdf p1 around (1118.4,1074.4)",
+  "w": 227
+ },
+ "board/phase_parliament_meets": {
+  "alt": "Phase badge: parliament meets",
+  "file": "board/phase_parliament_meets.webp",
+  "h": 260,
+  "kind": "badge",
+  "source": "John Company Game Board.pdf p1 around (2226.6,579)",
+  "w": 260
+ },
+ "board/phase_revenue": {
+  "alt": "Phase badge: revenue",
+  "file": "board/phase_revenue.webp",
+  "h": 260,
+  "kind": "badge",
+  "source": "John Company Game Board.pdf p1 around (2226.6,798)",
+  "w": 260
+ },
+ "board/phase_upkeep_refresh": {
+  "alt": "Phase badge: upkeep refresh",
+  "file": "board/phase_upkeep_refresh.webp",
+  "h": 259,
+  "kind": "badge",
+  "source": "John Company Game Board.pdf p1 around (2226.6,483)",
+  "w": 260
+ },
+ "board/player_aid_back": {
+  "alt": "Player aid back: Events in India (crisis table, Elephant march)",
+  "file": "board/player_aid_back.webp",
+  "h": 1682,
+  "kind": "reference",
+  "side": "back",
+  "source": "Player Aid p2",
+  "w": 1300
+ },
+ "board/player_aid_front": {
+  "alt": "Player aid front: The Operation of the Company (office actions)",
+  "file": "board/player_aid_front.webp",
+  "h": 1682,
+  "kind": "reference",
+  "side": "front",
+  "source": "Player Aid p1",
+  "w": 1300
+ },
+ "board/power_tree": {
+  "alt": "Power tree: Social (2 power), Company Share (1), Shipping and Manufacturing (0) policy positions",
+  "centers": {
+   "badge_1": [
+    97.1,
+    530.8
+   ],
+   "badge_2": [
+    94.2,
+    250.0
+   ],
+   "company_share": [
+    344.4,
+    531.7
+   ],
+   "manufacturing": [
+    505.8,
+    814.2
+   ],
+   "shipping": [
+    182.9,
+    814.2
+   ],
+   "social": [
+    344.4,
+    247.1
+   ]
+  },
+  "engine_order": [
+   "social",
+   "company_share",
+   "shipping",
+   "manufacturing"
+  ],
+  "file": "board/power_tree.webp",
+  "h": 962,
+  "kind": "track",
+  "node_size_pt": [
+   64,
+   50.4
+  ],
+  "px_per_pt": 4.1667,
+  "rect_pt": [
+   380,
+   77,
+   545,
+   308
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[380.0,77.0,545.0,308.0]",
+  "w": 688
+ },
+ "board/prize_1": {
+  "alt": "Prize box 1: country-house painting with cost, VP, upkeep and window-tax badges",
+  "file": "board/prize_1.webp",
+  "h": 344,
+  "kind": "prize",
+  "px_per_pt": 2.1732,
+  "rect_pt": [
+   32.4,
+   237.1,
+   271.7,
+   395.3
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[32.4,237.1,271.7,395.3]",
+  "w": 520
+ },
+ "board/prize_2": {
+  "alt": "Prize box 2: country-house painting with cost, VP, upkeep and window-tax badges",
+  "file": "board/prize_2.webp",
+  "h": 344,
+  "kind": "prize",
+  "px_per_pt": 2.1732,
+  "rect_pt": [
+   32.4,
+   411.6,
+   271.7,
+   569.8
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[32.4,411.6,271.7,569.8]",
+  "w": 520
+ },
+ "board/prize_3": {
+  "alt": "Prize box 3: country-house painting with cost, VP, upkeep and window-tax badges",
+  "file": "board/prize_3.webp",
+  "h": 344,
+  "kind": "prize",
+  "px_per_pt": 2.1732,
+  "rect_pt": [
+   32.4,
+   585.8,
+   271.7,
+   744.3
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[32.4,585.8,271.7,744.3]",
+  "w": 520
+ },
+ "board/prize_4": {
+  "alt": "Prize box 4: country-house painting with cost, VP, upkeep and window-tax badges",
+  "file": "board/prize_4.webp",
+  "h": 339,
+  "kind": "prize",
+  "px_per_pt": 2.1431,
+  "rect_pt": [
+   32.4,
+   760.1,
+   275.1,
+   918.5
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[32.4,760.1,275.1,918.5]",
+  "w": 520
+ },
+ "board/prize_5": {
+  "alt": "Prize box 5: country-house painting with cost, VP, upkeep and window-tax badges",
+  "file": "board/prize_5.webp",
+  "h": 339,
+  "kind": "prize",
+  "px_per_pt": 2.1431,
+  "rect_pt": [
+   32.4,
+   934.5,
+   275.1,
+   1093.0
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[32.4,934.5,275.1,1093.0]",
+  "w": 520
+ },
+ "board/situation_legend": {
+  "alt": "Situation in India legend: dome with tower level, closed order, elephant, empire flags, governor overlay",
+  "file": "board/situation_legend.webp",
+  "h": 420,
+  "kind": "legend",
+  "source": "Cards (Bridge, Bridge).pdf p9 legend of a Situation in India scenario card",
+  "w": 900
+ },
+ "board/solo_cover": {
+  "alt": "Crown Handbook (solo) cover: Gillray caricature",
+  "file": "board/solo_cover.webp",
+  "h": 1165,
+  "kind": "cover",
+  "source": "John Company Solo Handbook.pdf p1",
+  "w": 900
+ },
+ "board/track_balance": {
+  "alt": "Company Balance track strip, spaces 0..40",
+  "centers": {
+   "0": [
+    38.6,
+    38.4
+   ],
+   "1": [
+    85.6,
+    29.6
+   ],
+   "10": [
+    614.1,
+    29.6
+   ],
+   "11": [
+    671.7,
+    29.6
+   ],
+   "12": [
+    730.6,
+    29.6
+   ],
+   "13": [
+    789.2,
+    29.6
+   ],
+   "14": [
+    847.8,
+    29.7
+   ],
+   "15": [
+    906.6,
+    29.8
+   ],
+   "16": [
+    964.8,
+    29.6
+   ],
+   "17": [
+    1023.3,
+    29.3
+   ],
+   "18": [
+    1082.2,
+    29.6
+   ],
+   "19": [
+    1140.8,
+    29.6
+   ],
+   "2": [
+    144.6,
+    29.4
+   ],
+   "20": [
+    1199.7,
+    29.7
+   ],
+   "21": [
+    1257.9,
+    29.6
+   ],
+   "22": [
+    1316.5,
+    29.6
+   ],
+   "23": [
+    1375.1,
+    29.4
+   ],
+   "24": [
+    1433.8,
+    29.8
+   ],
+   "25": [
+    1492.6,
+    29.9
+   ],
+   "26": [
+    1550.6,
+    29.5
+   ],
+   "27": [
+    1609.3,
+    29.2
+   ],
+   "28": [
+    1668.0,
+    29.7
+   ],
+   "29": [
+    1726.8,
+    29.5
+   ],
+   "3": [
+    203.1,
+    29.7
+   ],
+   "30": [
+    1786.1,
+    29.7
+   ],
+   "31": [
+    1843.8,
+    29.5
+   ],
+   "32": [
+    1902.6,
+    29.6
+   ],
+   "33": [
+    1961.4,
+    29.5
+   ],
+   "34": [
+    2019.9,
+    29.5
+   ],
+   "35": [
+    2078.4,
+    29.6
+   ],
+   "36": [
+    2136.7,
+    29.6
+   ],
+   "37": [
+    2195.1,
+    28.9
+   ],
+   "38": [
+    2254.6,
+    29.6
+   ],
+   "39": [
+    2312.9,
+    29.5
+   ],
+   "4": [
+    261.7,
+    29.8
+   ],
+   "40": [
+    2371.9,
+    29.5
+   ],
+   "5": [
+    321.0,
+    29.8
+   ],
+   "6": [
+    378.7,
+    29.5
+   ],
+   "7": [
+    437.3,
+    29.4
+   ],
+   "8": [
+    496.1,
+    29.5
+   ],
+   "9": [
+    554.6,
+    29.4
+   ]
+  },
+  "file": "board/track_balance.webp",
+  "h": 60,
+  "kind": "track",
+  "px_per_pt": 1.0792,
+  "rect_pt": [
+   28,
+   1110,
+   2252,
+   1166
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[28.0,1110.0,2252.0,1166.0]",
+  "spaces": 41,
+  "w": 2400
+ },
+ "board/track_debt": {
+  "alt": "Company Debt track: spaces 0..8 (5-8 lined, 8 starred)",
+  "centers": {
+   "0": [
+    81.5,
+    135.3
+   ],
+   "1": [
+    235.5,
+    135.6
+   ],
+   "2": [
+    390.0,
+    135.1
+   ],
+   "3": [
+    544.1,
+    135.5
+   ],
+   "4": [
+    698.7,
+    135.7
+   ],
+   "5": [
+    852.8,
+    135.2
+   ],
+   "6": [
+    1006.2,
+    135.1
+   ],
+   "7": [
+    1161.4,
+    135.1
+   ],
+   "8": [
+    1314.6,
+    135.8
+   ]
+  },
+  "file": "board/track_debt.webp",
+  "h": 264,
+  "kind": "track",
+  "px_per_pt": 2.8693,
+  "rect_pt": [
+   568,
+   222,
+   1056,
+   314
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[568.0,222.0,1056.0,314.0]",
+  "spaces": 9,
+  "w": 1400
+ },
+ "board/track_standing": {
+  "alt": "Company Standing track: spaces 0 (F, failure) to 7, with expectation labels (4..16 pounds) and consequence arrows",
+  "centers": {
+   "0": [
+    81.6,
+    144.4
+   ],
+   "1": [
+    256.7,
+    144.5
+   ],
+   "2": [
+    432.7,
+    143.8
+   ],
+   "3": [
+    607.9,
+    143.6
+   ],
+   "4": [
+    783.5,
+    143.7
+   ],
+   "5": [
+    958.9,
+    143.8
+   ],
+   "6": [
+    1134.2,
+    144.2
+   ],
+   "7": [
+    1310.0,
+    144.4
+   ]
+  },
+  "file": "board/track_standing.webp",
+  "h": 379,
+  "kind": "track",
+  "note": "space 0 = F (failure); 1 starred+lined; 2,3 lined; 4 = S (deregulation); expectations 4..16 for spaces 1..7",
+  "px_per_pt": 2.8693,
+  "rect_pt": [
+   568,
+   84,
+   1056,
+   216
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[568.0,84.0,1056.0,216.0]",
+  "spaces": 8,
+  "w": 1400
+ },
+ "board/track_turn": {
+  "alt": "Turn track: red ribbon with turns 1..8 and the scenario date marks 1710 / 1758 / 1813",
+  "centers": {
+   "1": [
+    107.2,
+    94.2
+   ],
+   "2": [
+    107.2,
+    249.2
+   ],
+   "3": [
+    107.2,
+    404.2
+   ],
+   "4": [
+    107.2,
+    559.2
+   ],
+   "5": [
+    107.2,
+    714.2
+   ],
+   "6": [
+    107.2,
+    869.2
+   ],
+   "7": [
+    107.2,
+    1024.2
+   ],
+   "8": [
+    107.2,
+    1179.2
+   ]
+  },
+  "end_marks": {
+   "1710": {
+    "after_turn": 5
+   },
+   "1758": {
+    "after_turn": 7
+   },
+   "1813": {
+    "after_turn": 8
+   }
+  },
+  "end_marks_y_pt": {
+   "1710": 473.6,
+   "1758": 571.0,
+   "1813": 620.0
+  },
+  "file": "board/track_turn.webp",
+  "h": 1300,
+  "kind": "track",
+  "px_per_pt": 3.2494,
+  "rect_pt": [
+   296,
+   228,
+   384,
+   628
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[296.0,228.0,384.0,628.0]",
+  "spaces": 8,
+  "start_marks": {
+   "1710": {
+    "turn": 1
+   },
+   "1758": {
+    "turn": 3
+   },
+   "1813": {
+    "turn": 5
+   }
+  },
+  "w": 286
+ },
+ "board/track_votes": {
+  "alt": "Votes track: Pass box on top, 10..0..10, Fail box at bottom. keys +10 (pass end) .. -10 (fail end)",
+  "centers": {
+   "-1": [
+    58.5,
+    1085.5
+   ],
+   "-10": [
+    58.5,
+    1861.1
+   ],
+   "-2": [
+    58.5,
+    1171.7
+   ],
+   "-3": [
+    58.5,
+    1257.9
+   ],
+   "-4": [
+    58.5,
+    1344.1
+   ],
+   "-5": [
+    58.5,
+    1430.2
+   ],
+   "-6": [
+    58.5,
+    1516.4
+   ],
+   "-7": [
+    58.5,
+    1602.6
+   ],
+   "-8": [
+    58.5,
+    1688.7
+   ],
+   "-9": [
+    58.5,
+    1774.9
+   ],
+   "0": [
+    58.5,
+    999.4
+   ],
+   "1": [
+    58.5,
+    913.2
+   ],
+   "10": [
+    58.5,
+    137.7
+   ],
+   "2": [
+    58.5,
+    827.0
+   ],
+   "3": [
+    58.5,
+    740.9
+   ],
+   "4": [
+    58.5,
+    654.7
+   ],
+   "5": [
+    58.5,
+    568.5
+   ],
+   "6": [
+    58.5,
+    482.3
+   ],
+   "7": [
+    58.5,
+    396.2
+   ],
+   "8": [
+    58.5,
+    310.0
+   ],
+   "9": [
+    58.5,
+    223.8
+   ]
+  },
+  "fail_box": [
+   2303.4,
+   1136.7
+  ],
+  "file": "board/track_votes.webp",
+  "h": 2000,
+  "kind": "track",
+  "note": "center key = signed vote count: +10 nearest the Pass box, -10 nearest the Fail box",
+  "pass_box": [
+   2303.4,
+   52.0
+  ],
+  "px_per_pt": 1.7514,
+  "rect_pt": [
+   2270,
+   24,
+   2338,
+   1166
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[2270.0,24.0,2338.0,1166.0]",
+  "spaces": 21,
+  "w": 119
+ },
+ "board/track_vp": {
+  "alt": "Victory Point track strip, spaces 0..20",
+  "centers": {
+   "0": [
+    40.3,
+    39.2
+   ],
+   "1": [
+    110.8,
+    39.6
+   ],
+   "10": [
+    744.1,
+    39.4
+   ],
+   "11": [
+    813.9,
+    39.6
+   ],
+   "12": [
+    884.1,
+    39.5
+   ],
+   "13": [
+    953.9,
+    39.6
+   ],
+   "14": [
+    1024.7,
+    39.7
+   ],
+   "15": [
+    1095.0,
+    40.0
+   ],
+   "16": [
+    1165.2,
+    39.8
+   ],
+   "17": [
+    1235.3,
+    38.5
+   ],
+   "18": [
+    1306.2,
+    39.6
+   ],
+   "19": [
+    1377.1,
+    39.2
+   ],
+   "2": [
+    181.8,
+    39.8
+   ],
+   "20": [
+    1447.6,
+    39.3
+   ],
+   "3": [
+    252.4,
+    39.3
+   ],
+   "4": [
+    321.6,
+    40.2
+   ],
+   "5": [
+    392.5,
+    39.5
+   ],
+   "6": [
+    461.6,
+    39.7
+   ],
+   "7": [
+    533.0,
+    36.9
+   ],
+   "8": [
+    602.9,
+    39.5
+   ],
+   "9": [
+    674.2,
+    38.8
+   ]
+  },
+  "file": "board/track_vp.webp",
+  "h": 76,
+  "kind": "track",
+  "px_per_pt": 1.4451,
+  "rect_pt": [
+   26,
+   26,
+   1064,
+   78.5
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[26.0,26.0,1064.0,78.5]",
+  "spaces": 21,
+  "w": 1500
+ },
+ "board/track_vp_neg": {
+  "alt": "Negative victory point diamonds -1, -2, -3",
+  "centers": {
+   "-1": [
+    107.4,
+    98.6
+   ],
+   "-2": [
+    107.6,
+    300.5
+   ],
+   "-3": [
+    107.9,
+    503.2
+   ]
+  },
+  "file": "board/track_vp_neg.webp",
+  "h": 617,
+  "kind": "track",
+  "px_per_pt": 4.1667,
+  "rect_pt": [
+   28,
+   78,
+   78,
+   226
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[28.0,78.0,78.0,226.0]",
+  "spaces": 3,
+  "w": 208
+ },
+ "board/vacant_offices": {
+  "alt": "Vacant Offices box",
+  "file": "board/vacant_offices.webp",
+  "h": 874,
+  "kind": "area",
+  "px_per_pt": 3.2383,
+  "rect_pt": [
+   777,
+   637.5,
+   1055,
+   907.5
+  ],
+  "source": "Board/John Company Game Board.pdf p1 rect_pt=[777.0,637.5,1055.0,907.5]",
+  "w": 900
+ },
+ "icons/icon_chairman": {
+  "alt": "Phase ribbon icon: Chairman (gavel)",
+  "file": "icons/icon_chairman.webp",
+  "h": 105,
+  "kind": "icon",
+  "source": "John Company Game Board.pdf p1 around (416.0,1074.4)",
+  "w": 128
+ },
+ "icons/icon_closed_order": {
+  "alt": "Closed order marker (grey oval) from the Situation in India legend",
+  "file": "icons/icon_closed_order.webp",
+  "h": 96,
+  "kind": "icon",
+  "source": "Cards (Bridge, Bridge).pdf p9 rect_pt=[76, 226, 92, 240]",
+  "w": 83
+ },
+ "icons/icon_commander": {
+  "alt": "Commander icon (tricorn hat)",
+  "file": "icons/icon_commander.webp",
+  "h": 84,
+  "kind": "icon",
+  "source": "John Company Rules.pdf p5 rect_pt=[446, 362, 498, 400]",
+  "w": 128
+ },
+ "icons/icon_company_share": {
+  "alt": "Company share icon (heart shield with E V I C monogram)",
+  "file": "icons/icon_company_share.webp",
+  "h": 128,
+  "kind": "icon",
+  "source": "John Company Rules.pdf p5 rect_pt=[309, 652, 343, 699]",
+  "w": 82
+ },
+ "icons/icon_crown": {
+  "alt": "Crown icon (Presidency ribbon)",
+  "file": "icons/icon_crown.webp",
+  "h": 119,
+  "kind": "icon",
+  "source": "John Company Game Board.pdf p1 around (1632.0,1074.4)",
+  "w": 128
+ },
+ "icons/icon_crown_bengal": {
+  "alt": "Phase ribbon icon: Presidency of Bengal (crown)",
+  "file": "icons/icon_crown_bengal.webp",
+  "h": 120,
+  "kind": "icon",
+  "source": "John Company Game Board.pdf p1 around (1928.0,1074.4)",
+  "w": 128
+ },
+ "icons/icon_crown_bombay": {
+  "alt": "Phase ribbon icon: Presidency of Bombay (crown)",
+  "file": "icons/icon_crown_bombay.webp",
+  "h": 119,
+  "kind": "icon",
+  "source": "John Company Game Board.pdf p1 around (1334.4,1074.4)",
+  "w": 128
+ },
+ "icons/icon_crown_madras": {
+  "alt": "Phase ribbon icon: Presidency of Madras (crown)",
+  "file": "icons/icon_crown_madras.webp",
+  "h": 119,
+  "kind": "icon",
+  "source": "John Company Game Board.pdf p1 around (1632.0,1074.4)",
+  "w": 128
+ },
+ "icons/icon_die_1": {
+  "alt": "Red six-sided die showing 1",
+  "file": "icons/icon_die_1.webp",
+  "h": 128,
+  "kind": "icon",
+  "source": "John Company Rules.pdf p25 rect_pt=[117, 335, 163, 382]",
+  "w": 128
+ },
+ "icons/icon_die_3": {
+  "alt": "Red six-sided die showing 3",
+  "file": "icons/icon_die_3.webp",
+  "h": 128,
+  "kind": "icon",
+  "source": "John Company Rules.pdf p25 rect_pt=[168, 339, 212, 384]",
+  "w": 128
+ },
+ "icons/icon_die_5": {
+  "alt": "Red six-sided die showing 5",
+  "file": "icons/icon_die_5.webp",
+  "h": 128,
+  "kind": "icon",
+  "source": "John Company Rules.pdf p25 rect_pt=[215, 331, 263, 376]",
+  "w": 128
+ },
+ "icons/icon_director_of_trade": {
+  "alt": "Phase ribbon icon: Director of Trade (merchant bust)",
+  "file": "icons/icon_director_of_trade.webp",
+  "h": 128,
+  "kind": "icon",
+  "source": "John Company Game Board.pdf p1 around (689.6,1074.4)",
+  "w": 108
+ },
+ "icons/icon_dome_tower": {
+  "alt": "Dome with tower level X (orange octagon) from the Situation in India legend",
+  "file": "icons/icon_dome_tower.webp",
+  "h": 96,
+  "kind": "icon",
+  "source": "Cards (Bridge, Bridge).pdf p9 rect_pt=[71, 204, 93, 225]",
+  "w": 95
+ },
+ "icons/icon_eic_seal": {
+  "alt": "East India Company seal (octagon with heart shield monogram, Company-controlled region marker)",
+  "file": "icons/icon_eic_seal.webp",
+  "h": 198,
+  "kind": "icon",
+  "source": "John Company Game Board.pdf p1 around (1381.0,82.5)",
+  "w": 200
+ },
+ "icons/icon_elephant_arrow": {
+  "alt": "Elephant direction arrow from the Situation in India legend",
+  "file": "icons/icon_elephant_arrow.webp",
+  "h": 68,
+  "kind": "icon",
+  "source": "Cards (Bridge, Bridge).pdf p9 rect_pt=[72, 240, 94, 254]",
+  "w": 96
+ },
+ "icons/icon_empire_flags": {
+  "alt": "Empire flags (starred capital flag and plain flag) from the Situation in India legend",
+  "file": "icons/icon_empire_flags.webp",
+  "h": 96,
+  "kind": "icon",
+  "source": "Cards (Bridge, Bridge).pdf p9 rect_pt=[149, 203, 173, 223]",
+  "w": 85
+ },
+ "icons/icon_export": {
+  "alt": "Export icon (tea chest), China and region export",
+  "file": "icons/icon_export.webp",
+  "h": 118,
+  "kind": "icon",
+  "source": "John Company Rules.pdf p25 rect_pt=[443, 192, 496, 242]",
+  "w": 128
+ },
+ "icons/icon_governor_overlay": {
+  "alt": "Governor overlay (red disc) from the Situation in India legend",
+  "file": "icons/icon_governor_overlay.webp",
+  "h": 96,
+  "kind": "icon",
+  "source": "Cards (Bridge, Bridge).pdf p9 rect_pt=[153, 228, 175, 250]",
+  "w": 80
+ },
+ "icons/icon_manager_of_shipping": {
+  "alt": "Phase ribbon icon: Manager of Shipping (ship)",
+  "file": "icons/icon_manager_of_shipping.webp",
+  "h": 127,
+  "kind": "icon",
+  "source": "John Company Game Board.pdf p1 around (904.0,1074.4)",
+  "w": 128
+ },
+ "icons/icon_manufacturing": {
+  "alt": "Manufacturing enterprise / workshop icon (cog)",
+  "file": "icons/icon_manufacturing.webp",
+  "h": 128,
+  "kind": "icon",
+  "source": "John Company Rules.pdf p13 rect_pt=[20, 646, 76, 712]",
+  "w": 109
+ },
+ "icons/icon_military_affairs": {
+  "alt": "Phase ribbon icon: Military Affairs (cannon)",
+  "file": "icons/icon_military_affairs.webp",
+  "h": 80,
+  "kind": "icon",
+  "source": "John Company Game Board.pdf p1 around (1118.4,1074.4)",
+  "w": 128
+ },
+ "icons/icon_officer": {
+  "alt": "Officer (flintlock musket) icon",
+  "file": "icons/icon_officer.webp",
+  "h": 95,
+  "kind": "icon",
+  "source": "John Company Rules.pdf p5 rect_pt=[348, 360, 392, 398]",
+  "w": 128
+ },
+ "icons/icon_officer_in_training": {
+  "alt": "Officer-in-Training icon (fort with musket)",
+  "file": "icons/icon_officer_in_training.webp",
+  "h": 94,
+  "kind": "icon",
+  "source": "John Company Rules.pdf p13 rect_pt=[20, 452, 80, 500]",
+  "w": 128
+ },
+ "icons/icon_policy_bonus": {
+  "alt": "Policy consequence banner: BONUS",
+  "file": "icons/icon_policy_bonus.webp",
+  "h": 77,
+  "kind": "icon",
+  "source": "John Company Rules.pdf p34 rect_pt=[15, 418, 92, 448]",
+  "w": 220
+ },
+ "icons/icon_policy_power": {
+  "alt": "Policy consequence banner: POWER (power icon)",
+  "file": "icons/icon_policy_power.webp",
+  "h": 83,
+  "kind": "icon",
+  "source": "John Company Rules.pdf p34 rect_pt=[15, 451, 92, 481]",
+  "w": 220
+ },
+ "icons/icon_policy_tax": {
+  "alt": "Policy consequence banner: TAX",
+  "file": "icons/icon_policy_tax.webp",
+  "h": 88,
+  "kind": "icon",
+  "source": "John Company Rules.pdf p34 rect_pt=[15, 272, 92, 304]",
+  "w": 220
+ },
+ "icons/icon_shipping": {
+  "alt": "Shipping enterprise / shipyard icon (anchor)",
+  "file": "icons/icon_shipping.webp",
+  "h": 128,
+  "kind": "icon",
+  "source": "John Company Rules.pdf p13 rect_pt=[20, 576, 74, 645]",
+  "w": 95
+ },
+ "icons/icon_social": {
+  "alt": "Social enterprise / luxury icon (top hat)",
+  "file": "icons/icon_social.webp",
+  "h": 116,
+  "kind": "icon",
+  "source": "John Company Rules.pdf p13 rect_pt=[18, 503, 78, 566]",
+  "w": 128
+ },
+ "icons/icon_trophy": {
+  "alt": "Trophy token (orange hexagon, 1 trophy = +1 power)",
+  "file": "icons/icon_trophy.webp",
+  "h": 145,
+  "kind": "icon",
+  "note": "levelled so TROPHY text is horizontal",
+  "source": "John Company Letter to Player (Front and Back).pdf p2 vector hex outline rect_pt=[428.8, 93.8, 451.6, 116.6]",
+  "w": 160
+ },
+ "icons/icon_unrest_cube": {
+  "alt": "Fatigue / unrest cube",
+  "file": "icons/icon_unrest_cube.webp",
+  "h": 128,
+  "kind": "icon",
+  "source": "John Company Rules.pdf p11 rect_pt=[452, 164, 490, 210]",
+  "w": 112
+ },
+ "icons/icon_vote": {
+  "alt": "Vote icon (ballot box)",
+  "file": "icons/icon_vote.webp",
+  "h": 128,
+  "kind": "icon",
+  "source": "John Company Rules.pdf p35 rect_pt=[440, 104, 494, 160]",
+  "w": 122
+ },
+ "icons/icon_vp_neg1": {
+  "alt": "Black victory point diamond -1",
+  "file": "icons/icon_vp_neg1.webp",
+  "h": 128,
+  "kind": "icon",
+  "source": "John Company Game Board.pdf p1",
+  "w": 128
+ },
+ "icons/icon_vp_neg2": {
+  "alt": "Black victory point diamond -2",
+  "file": "icons/icon_vp_neg2.webp",
+  "h": 128,
+  "kind": "icon",
+  "source": "John Company Game Board.pdf p1",
+  "w": 128
+ },
+ "icons/icon_vp_neg3": {
+  "alt": "Black victory point diamond -3",
+  "file": "icons/icon_vp_neg3.webp",
+  "h": 128,
+  "kind": "icon",
+  "source": "John Company Game Board.pdf p1",
+  "w": 128
+ },
+ "icons/icon_vp_space": {
+  "alt": "Victory point track space ornament (quatrefoil) carrying the VP number 0",
+  "file": "icons/icon_vp_space.webp",
+  "h": 128,
+  "kind": "icon",
+  "source": "John Company Game Board.pdf p1 VP track space 0",
+  "w": 128
+ },
+ "icons/icon_window_tax": {
+  "alt": "Window tax icon (sash window)",
+  "file": "icons/icon_window_tax.webp",
+  "h": 128,
+  "kind": "icon",
+  "source": "John Company Rules.pdf p34 rect_pt=[428, 333, 482, 396]",
+  "w": 104
+ },
+ "icons/icon_writer": {
+  "alt": "Writer (quill hand) icon",
+  "file": "icons/icon_writer.webp",
+  "h": 112,
+  "kind": "icon",
+  "source": "John Company Rules.pdf p13 rect_pt=[28, 374, 86, 438]",
+  "w": 128
+ },
+ "icons/storm_e": {
+  "alt": "Storm zone E: letter with cloud and lightning",
+  "file": "icons/storm_e.webp",
+  "h": 245,
+  "kind": "storm",
+  "source": "John Company Game Board.pdf p1 rect_pt=[2060, 470, 2152, 562]",
+  "w": 256
+ },
+ "icons/storm_s": {
+  "alt": "Storm zone S: letter with cloud and lightning",
+  "file": "icons/storm_s.webp",
+  "h": 256,
+  "kind": "storm",
+  "source": "John Company Game Board.pdf p1 rect_pt=[1914, 676, 2000, 760]",
+  "w": 246
+ },
+ "icons/storm_w": {
+  "alt": "Storm zone W: letter with cloud and lightning",
+  "file": "icons/storm_w.webp",
+  "h": 186,
+  "kind": "storm",
+  "source": "John Company Game Board.pdf p1 rect_pt=[1372, 590, 1490, 676]",
+  "w": 256
+ }
+}

@@ -1,0 +1,16 @@
+=== PAGE 1 ===
+[36,19] John Company Flag Alternative Design
+[124,60] Sideview
+[146,362] Quantities
+[44,455] x1 | x1
+[44,597] x1
+[216,455] x4 | x4
+[216,597] x4
+[128,414] 15 pieces total
+[403,60] Topview
+[41,132] 20mm
+[71,172] 2mm
+[83,92] 16mm
+[274,145] Slight  | indentation
+[69,258] Three diﬀerent metal colors/ﬁnishes
+[418,134] Rounded ﬂag  | pole

@@ -1,0 +1,727 @@
+=== PAGE 1 ===
+[591,763] 34
+[118,716] £1
+[153,700] Recovery
+[89,735] R
+[69,647] SHIPYARD | £2
+[243,716] £1
+[272,706] Queen
+[284,699] Charlotte
+[214,736] Q
+[194,647] SHIPYARD | £2
+[368,716] £1
+[402,696] Obra Dinn
+[339,736] O
+[318,647] SHIPYARD | £2
+[492,716] £1
+[527,701] Neptune
+[463,735] N
+[443,647] SHIPYARD | £2
+[118,526] £1
+[153,506] Lady Flora
+[89,549] L
+[69,457] SHIPYARD | £2
+[243,526] £1
+[278,501] King George
+[214,546] K
+[194,457] SHIPYARD | £2
+[368,526] £1
+[402,518] James
+[339,551] J
+[318,457] SHIPYARD | £2
+[492,526] £1
+[527,500] Indefatigable
+[463,554] I
+[443,457] SHIPYARD | £2
+[118,336] £1
+[153,316] Hampshire
+[89,352] H
+[69,267] SHIPYARD | £2
+[243,336] £1
+[278,324] Ganges
+[214,356] G
+[194,267] SHIPYARD | £2
+[368,336] £1
+[402,320] Fortitude
+[339,359] F
+[318,267] SHIPYARD | £2
+[492,336] £1
+[527,330] Eliza
+[463,357] E
+[443,267] SHIPYARD | £2
+[118,146] £1
+[153,130] Diligence
+[89,164] D
+[69,77] SHIPYARD | £2
+[243,146] £1
+[272,130] Constant
+[284,136] Friend
+[214,168] C
+[194,77] SHIPYARD | £2
+[368,146] £1
+[402,130] Britannia
+[339,167] B
+[318,77] SHIPYARD | £2
+[492,146] £1
+[527,140] Atlas
+[463,168] A
+[443,77] SHIPYARD | £2
+[12,22] Mini European Cards (Backs)
+=== PAGE 2 ===
+[591,763] 35
+[69,654] LUXURY | £4
+[143,605] 2
+[194,654] LUXURY | £4
+[267,605] 2
+[318,654] LUXURY | £4
+[392,605] 2
+[443,654] LUXURY | £4
+[517,605] 2
+[69,464] LUXURY | £4
+[143,415] 2
+[194,464] LUXURY | £4
+[267,415] 2
+[318,464] LUXURY | £4
+[392,415] 2
+[443,464] LUXURY | £4
+[517,415] 2
+[69,274] LUXURY | £4
+[143,225] 2
+[194,274] LUXURY | £4
+[267,225] 2
+[368,336] £1
+[402,322] Zenobia
+[339,361] Z
+[318,267] SHIPYARD | £2
+[492,336] £1
+[527,330] York
+[463,360] Y
+[443,267] SHIPYARD | £2
+[118,146] £1
+[153,132] Walpole
+[89,159] W
+[69,77] SHIPYARD | £2
+[243,146] £1
+[278,137] Union
+[214,165] U
+[194,77] SHIPYARD | £2
+[368,146] £1
+[402,122] Th istleworth
+[339,168] T
+[318,77] SHIPYARD | £2
+[492,146] £1
+[527,128] Samaritan
+[463,171] S
+[443,77] SHIPYARD | £2
+[12,22] Mini European Cards (Backs)
+=== PAGE 3 ===
+[591,763] 36
+[71,632] INVESTED WORKSHOP
+[196,632] INVESTED WORKSHOP
+[321,632] INVESTED WORKSHOP
+[445,632] INVESTED WORKSHOP
+[71,442] INVESTED WORKSHOP
+[196,442] INVESTED WORKSHOP
+[321,442] INVESTED WORKSHOP
+[445,442] INVESTED WORKSHOP
+[71,252] INVESTED WORKSHOP
+[196,252] INVESTED WORKSHOP
+[318,274] LUXURY | £4
+[392,225] 2
+[443,274] LUXURY | £4
+[517,225] 2
+[69,84] LUXURY | £4
+[143,36] 2
+[194,84] LUXURY | £4
+[267,36] 2
+[318,84] LUXURY | £4
+[392,36] 2
+[443,84] LUXURY | £4
+[517,36] 2
+[12,22] Mini European Cards (Backs)
+=== PAGE 4 ===
+[591,763] 37
+[83,615] TIMING AND CLARIFICATIONS
+[98,654] Play at any time an office
+[106,689] is being hired.
+[116,628] You may not use this appointing a
+[124,633] Commander as it is not an office.
+[135,650] You may not use this when
+[143,649] electing a Chairman as it is
+[151,662] an election, not hiring.
+[207,615] TIMING AND CLARIFICATIONS
+[222,640] Play after a law and policy are
+[230,615] proposed but before any votes are cast.
+[241,661] You may use the Prime
+[249,643] Minister’s enterprises to vote
+[257,656] against the proposed law.
+[267,635] You may choose to not let these
+[275,657] votes be used by anyone.
+[332,615] TIMING AND CLARIFICATIONS
+[350,635] Use during the Company phase
+[358,621] after an office has acted. You cannot
+[365,630] take a share of loot with this card.
+[376,625] If a governor was removed because
+[384,645] of a catastrophic failure, you
+[392,628] cannot take any bonus that office
+[399,649] might have made this turn.
+[457,615] TIMING AND CLARIFICATIONS
+[473,646] Play at any time e.g. you may
+[481,633] cash this in to prevent a player from
+[489,653] paying for upkeep on a prize!
+[499,646] If you prevent a player from
+[508,626] purchasing something during their
+[515,626] turn in the Family phase, they may
+[523,626] undo their action and take another.
+[83,425] TIMING AND CLARIFICATIONS
+[98,437] Use at the start of my turn during the
+[105,452] final step of the London Season.
+[114,423] You may peek at blackmails in the display.
+[122,426] This card does not stop you from gaining
+[130,439] a card through your own retirements
+[137,451] or from other copies of this card.
+[145,440] Becky Sharp’s power only to applies
+[153,465] to the family that holds her.
+[83,425] TIMING AND CLARIFICATIONS
+[98,437] Use at the start of my turn during the
+[105,452] final step of the London Season.
+[114,423] You may peek at blackmails in the display.
+[122,426] This card does not stop you from gaining
+[130,439] a card through your own retirements
+[137,451] or from other copies of this card.
+[145,447] Becky Sharp’s power only applies
+[153,465] to the family that holds her.
+[207,425] TIMING AND CLARIFICATIONS
+[223,465] Play at any time an office
+[231,499] is being hired.
+[241,438] You may not use this appointing a
+[249,443] Commander as it is not an office.
+[259,460] You may not use this when
+[268,459] electing a Chairman as it is
+[275,472] an election, not hiring.
+[321,442] INVESTED WORKSHOP
+[445,442] INVESTED WORKSHOP
+[71,252] INVESTED WORKSHOP
+[196,252] INVESTED WORKSHOP
+[321,252] INVESTED WORKSHOP
+[445,252] INVESTED WORKSHOP
+[71,62] INVESTED WORKSHOP
+[196,62] INVESTED WORKSHOP
+[321,62] INVESTED WORKSHOP
+[445,62] INVESTED WORKSHOP
+[12,22] Mini European Cards (Backs)
+=== PAGE 5 ===
+[591,763] 38
+[83,615] TIMING AND CLARIFICATIONS
+[98,627] Use at the start of my turn during the
+[105,642] final step of the London Season.
+[114,613] You may peek at blackmails in the display.
+[122,616] This card does not stop you from gaining
+[130,629] a card through your own retirements
+[137,641] or from other copies of this card.
+[145,637] Becky Sharp’s power only applies
+[153,655] to the family that holds her.
+[207,615] TIMING AND CLARIFICATIONS
+[223,654] Play at any time an office
+[231,689] is being hired.
+[241,628] You may not use this appointing a
+[249,633] Commander as it is not an office.
+[259,650] You may not use this when
+[268,649] electing a Chairman as it is
+[275,662] an election, not hiring.
+[332,615] TIMING AND CLARIFICATIONS
+[347,640] Play after a law and policy are
+[355,615] proposed but before any votes are cast.
+[366,661] You may use the Prime
+[374,643] Minister’s enterprises to vote
+[381,656] against the proposed law.
+[392,635] You may choose to not let these
+[400,657] votes be used by anyone.
+[457,615] TIMING AND CLARIFICATIONS
+[474,635] Use during the Company phase
+[482,621] after an office has acted. You cannot
+[490,630] take a share of loot with this card.
+[500,625] If a governor was removed because
+[509,645] of a catastrophic failure, you
+[516,628] cannot take any bonus that office
+[524,649] might have made this turn.
+[83,425] TIMING AND CLARIFICATIONS
+[99,456] Play at any time e.g. you may
+[107,443] cash this in to prevent a player from
+[115,463] paying for upkeep on a prize!
+[125,456] If you prevent a player from
+[133,436] purchasing something during their
+[141,436] turn in the Family phase, they may
+[149,436] undo their action and take another.
+[207,425] TIMING AND CLARIFICATIONS
+[223,437] Use at the start of my turn during the
+[230,452] final step of the London Season.
+[238,423] You may peek at blackmails in the display.
+[247,426] This card does not stop you from gaining
+[254,439] a card through your own retirements
+[262,451] or from other copies of this card.
+[270,447] Becky Sharp’s power only applies
+[277,465] to the family that holds her.
+[332,425] TIMING AND CLARIFICATIONS
+[347,465] Play at any time an office
+[355,499] is being hired.
+[366,438] You may not use this appointing a
+[374,443] Commander as it is not an office.
+[384,460] You may not use this when
+[392,459] electing a Chairman as it is
+[400,472] an election, not hiring.
+[457,425] TIMING AND CLARIFICATIONS
+[472,450] Play after a law and policy are
+[480,425] proposed but before any votes are cast.
+[490,471] You may use the Prime
+[498,453] Minister’s enterprises to vote
+[506,466] against the proposed law.
+[517,445] You may choose to not let these
+[525,467] votes be used by anyone.
+[83,235] TIMING AND CLARIFICATIONS
+[100,255] Use during the Company phase
+[108,242] after an office has acted. You cannot
+[116,251] take a share of loot with this card.
+[126,245] If a governor was removed because
+[134,265] of a catastrophic failure, you
+[142,249] cannot take any bonus that office
+[150,269] might have made this turn.
+[207,235] TIMING AND CLARIFICATIONS
+[224,266] Play at any time e.g. you may
+[232,253] cash this in to prevent a player from
+[240,273] paying for upkeep on a prize!
+[250,266] If you prevent a player from
+[258,246] purchasing something during their
+[266,246] turn in the Family phase, they may
+[274,246] undo their action and take another.
+[332,235] TIMING AND CLARIFICATIONS
+[347,247] Use at the start of my turn during the
+[355,262] final step of the London Season.
+[363,233] You may peek at blackmails in the display.
+[372,236] This card does not stop you from gaining
+[379,249] a card through your own retirements
+[386,261] or from other copies of this card.
+[395,257] Becky Sharp’s power only applies
+[402,275] to the family that holds her.
+[457,235] TIMING AND CLARIFICATIONS
+[472,275] Play at any time an office
+[480,309] is being hired.
+[490,248] You may not use this appointing a
+[499,253] Commander as it is not an office.
+[509,270] You may not use this when
+[517,269] electing a Chairman as it is
+[525,282] an election, not hiring.
+[83,45] TIMING AND CLARIFICATIONS
+[98,70] Play after a law and policy are
+[106,45] proposed but before any votes are cast.
+[116,92] You may use the Prime
+[124,74] Minister’s enterprises to vote
+[132,86] against the proposed law.
+[142,65] You may choose to not let these
+[150,87] votes be used by anyone.
+[207,45] TIMING AND CLARIFICATIONS
+[225,65] Use during the Company phase
+[233,52] after an office has acted. You cannot
+[241,61] take a share of loot with this card.
+[251,55] If a governor was removed because
+[259,75] of a catastrophic failure, you
+[267,59] cannot take any bonus that office
+[275,79] might have made this turn.
+[332,45] TIMING AND CLARIFICATIONS
+[349,76] Play at any time e.g. you may
+[357,64] cash this in to prevent a player from
+[364,83] paying for upkeep on a prize!
+[375,76] If you prevent a player from
+[383,56] purchasing something during their
+[391,57] turn in the Family phase, they may
+[398,56] undo their action and take another.
+[457,45] TIMING AND CLARIFICATIONS
+[472,57] Use at the start of my turn during the
+[479,72] final step of the London Season.
+[488,43] You may peek at blackmails in the display.
+[496,46] This card does not stop you from gaining
+[504,59] a card through your own retirements
+[511,71] or from other copies of this card.
+[519,60] Becky Sharp’s power only to applies
+[527,85] to the family that holds her.
+[457,45] TIMING AND CLARIFICATIONS
+[472,57] Use at the start of my turn during the
+[479,72] final step of the London Season.
+[488,43] You may peek at blackmails in the display.
+[496,46] This card does not stop you from gaining
+[504,59] a card through your own retirements
+[511,71] or from other copies of this card.
+[519,67] Becky Sharp’s power only applies
+[527,85] to the family that holds her.
+[12,22] Mini European Cards (Backs)
+=== PAGE 6 ===
+[591,763] 39
+[84,617] 1710 | EARLY COMPANY
+[153,603] a
+[153,749] a
+[72,749] a
+[72,603] a
+[209,617] 1710 | EARLY COMPANY
+[277,603] a
+[278,749] a
+[197,749] a
+[197,603] a
+[334,617] 1710 | EARLY COMPANY
+[402,603] a
+[402,749] a
+[322,749] a
+[322,603] a
+[458,617] 1710 | EARLY COMPANY
+[527,603] a
+[527,749] a
+[447,749] a
+[447,603] a
+[84,427] 1710 | EARLY COMPANY
+[153,413] a
+[153,559] a
+[72,559] a
+[72,413] a
+[209,427] 1710 | EARLY COMPANY
+[277,413] a
+[278,559] a
+[197,559] a
+[197,413] a
+[334,427] 1710 | EARLY COMPANY
+[402,413] a
+[402,559] a
+[322,559] a
+[322,413] a
+[458,427] 1710 | EARLY COMPANY
+[527,413] a
+[527,559] a
+[447,559] a
+[447,413] a
+[83,235] TIMING AND CLARIFICATIONS
+[98,260] Play after a law and policy are
+[106,235] proposed but before any votes are cast.
+[116,281] You may use the Prime
+[124,263] Minister’s enterprises to vote
+[132,276] against the proposed law.
+[142,255] You may choose to not let these
+[150,277] votes be used by anyone.
+[207,235] TIMING AND CLARIFICATIONS
+[225,255] Use during the Company phase
+[233,242] after an office has acted. You cannot
+[241,251] take a share of loot with this card.
+[251,245] If a governor was removed because
+[259,265] of a catastrophic failure, you
+[267,249] cannot take any bonus that office
+[275,269] might have made this turn.
+[332,235] TIMING AND CLARIFICATIONS
+[349,266] Play at any time e.g. you may
+[357,253] cash this in to prevent a player from
+[364,273] paying for upkeep on a prize!
+[375,266] If you prevent a player from
+[383,246] purchasing something during their
+[391,246] turn in the Family phase, they may
+[398,246] undo their action and take another.
+[457,235] TIMING AND CLARIFICATIONS
+[472,247] Use at the start of my turn during the
+[479,262] final step of the London Season.
+[488,233] You may peek at blackmails in the display.
+[496,236] This card does not stop you from gaining
+[504,249] a card through your own retirements
+[511,261] or from other copies of this card.
+[519,257] Becky Sharp’s power only applies
+[527,275] to the family that holds her.
+[83,45] TIMING AND CLARIFICATIONS
+[98,85] Play at any time an office
+[106,119] is being hired.
+[116,58] You may not use this appointing a
+[124,63] Commander as it is not an office.
+[135,80] You may not use this when
+[143,80] electing a Chairman as it is
+[151,92] an election, not hiring.
+[207,45] TIMING AND CLARIFICATIONS
+[222,70] Play after a law and policy are
+[230,45] proposed but before any votes are cast.
+[241,92] You may use the Prime
+[249,74] Minister’s enterprises to vote
+[257,86] against the proposed law.
+[267,65] You may choose to not let these
+[275,87] votes be used by anyone.
+[332,45] TIMING AND CLARIFICATIONS
+[350,65] Use during the Company phase
+[358,52] after an office has acted. You cannot
+[365,61] take a share of loot with this card.
+[376,55] If a governor was removed because
+[384,75] of a catastrophic failure, you
+[392,59] cannot take any bonus that office
+[399,79] might have made this turn.
+[457,45] TIMING AND CLARIFICATIONS
+[473,76] Play at any time e.g. you may
+[481,64] cash this in to prevent a player from
+[489,83] paying for upkeep on a prize!
+[499,76] If you prevent a player from
+[508,56] purchasing something during their
+[515,57] turn in the Family phase, they may
+[523,56] undo their action and take another.
+[12,22] Mini European Cards (Backs)
+=== PAGE 7 ===
+[591,763] 40
+[89,614] 1758 | THE COMPANY
+[90,678] UNDER SIEGE
+[153,603] a
+[153,749] a
+[72,749] a
+[72,603] a
+[214,614] 1758 | THE COMPANY
+[215,678] UNDER SIEGE
+[277,603] a
+[278,749] a
+[197,749] a
+[197,603] a
+[338,614] 1758 | THE COMPANY
+[340,678] UNDER SIEGE
+[402,603] a
+[402,749] a
+[322,749] a
+[322,603] a
+[463,614] 1758 | THE COMPANY
+[464,678] UNDER SIEGE
+[527,603] a
+[527,749] a
+[447,749] a
+[447,603] a
+[89,424] 1758 | THE COMPANY
+[90,488] UNDER SIEGE
+[153,413] a
+[153,559] a
+[72,559] a
+[72,413] a
+[214,424] 1758 | THE COMPANY
+[215,488] UNDER SIEGE
+[277,413] a
+[278,559] a
+[197,559] a
+[197,413] a
+[334,427] 1710 | EARLY COMPANY
+[402,413] a
+[402,559] a
+[322,559] a
+[322,413] a
+[458,427] 1710 | EARLY COMPANY
+[527,413] a
+[527,559] a
+[447,559] a
+[447,413] a
+[84,237] 1710 | EARLY COMPANY
+[153,223] a
+[153,369] a
+[72,369] a
+[72,223] a
+[209,237] 1710 | EARLY COMPANY
+[277,223] a
+[278,369] a
+[197,369] a
+[197,223] a
+[334,237] 1710 | EARLY COMPANY
+[402,223] a
+[402,369] a
+[322,369] a
+[322,223] a
+[458,237] 1710 | EARLY COMPANY
+[527,223] a
+[527,369] a
+[447,369] a
+[447,223] a
+[84,47] 1710 | EARLY COMPANY
+[153,34] a
+[153,179] a
+[72,179] a
+[72,33] a
+[209,47] 1710 | EARLY COMPANY
+[277,34] a
+[278,179] a
+[197,179] a
+[197,33] a
+[334,47] 1710 | EARLY COMPANY
+[402,34] a
+[402,179] a
+[322,179] a
+[322,33] a
+[458,47] 1710 | EARLY COMPANY
+[527,34] a
+[527,179] a
+[447,179] a
+[447,33] a
+[12,22] Mini European Cards (Backs)
+=== PAGE 8 ===
+[591,763] 41
+[84,617] 1813 | POST MONOPOLY
+[153,603] a
+[153,749] a
+[72,749] a
+[72,603] a
+[209,617] 1813 | POST MONOPOLY
+[277,603] a
+[278,749] a
+[197,749] a
+[197,603] a
+[333,617] 1813 | POST MONOPOLY
+[402,603] a
+[402,749] a
+[322,749] a
+[322,603] a
+[458,617] 1813 | POST MONOPOLY
+[527,603] a
+[527,749] a
+[447,749] a
+[447,603] a
+[89,424] 1758 | THE COMPANY
+[90,488] UNDER SIEGE
+[153,413] a
+[153,559] a
+[72,559] a
+[72,413] a
+[214,424] 1758 | THE COMPANY
+[215,488] UNDER SIEGE
+[277,413] a
+[278,559] a
+[197,559] a
+[197,413] a
+[338,424] 1758 | THE COMPANY
+[340,488] UNDER SIEGE
+[402,413] a
+[402,559] a
+[322,559] a
+[322,413] a
+[463,424] 1758 | THE COMPANY
+[464,488] UNDER SIEGE
+[527,413] a
+[527,559] a
+[447,559] a
+[447,413] a
+[89,234] 1758 | THE COMPANY
+[90,298] UNDER SIEGE
+[153,223] a
+[153,369] a
+[72,369] a
+[72,223] a
+[214,234] 1758 | THE COMPANY
+[215,298] UNDER SIEGE
+[277,223] a
+[278,369] a
+[197,369] a
+[197,223] a
+[338,234] 1758 | THE COMPANY
+[340,298] UNDER SIEGE
+[402,223] a
+[402,369] a
+[322,369] a
+[322,223] a
+[463,234] 1758 | THE COMPANY
+[464,298] UNDER SIEGE
+[527,223] a
+[527,369] a
+[447,369] a
+[447,223] a
+[89,44] 1758 | THE COMPANY
+[90,108] UNDER SIEGE
+[153,34] a
+[153,179] a
+[72,179] a
+[72,33] a
+[214,44] 1758 | THE COMPANY
+[215,108] UNDER SIEGE
+[277,34] a
+[278,179] a
+[197,179] a
+[197,33] a
+[338,44] 1758 | THE COMPANY
+[340,108] UNDER SIEGE
+[402,34] a
+[402,179] a
+[322,179] a
+[322,33] a
+[463,44] 1758 | THE COMPANY
+[464,108] UNDER SIEGE
+[527,34] a
+[527,179] a
+[447,179] a
+[447,33] a
+[12,22] Mini European Cards (Backs)
+=== PAGE 9 ===
+[591,763] 42
+[333,617] 1813 | POST MONOPOLY
+[402,603] a
+[402,749] a
+[322,749] a
+[322,603] a
+[458,617] 1813 | POST MONOPOLY
+[527,603] a
+[527,749] a
+[447,749] a
+[447,603] a
+[84,427] 1813 | POST MONOPOLY
+[153,413] a
+[153,559] a
+[72,559] a
+[72,413] a
+[209,427] 1813 | POST MONOPOLY
+[277,413] a
+[278,559] a
+[197,559] a
+[197,413] a
+[333,427] 1813 | POST MONOPOLY
+[402,413] a
+[402,559] a
+[322,559] a
+[322,413] a
+[458,427] 1813 | POST MONOPOLY
+[527,413] a
+[527,559] a
+[447,559] a
+[447,413] a
+[84,237] 1813 | POST MONOPOLY
+[153,223] a
+[153,369] a
+[72,369] a
+[72,223] a
+[209,237] 1813 | POST MONOPOLY
+[277,223] a
+[278,369] a
+[197,369] a
+[197,223] a
+[333,237] 1813 | POST MONOPOLY
+[402,223] a
+[402,369] a
+[322,369] a
+[322,223] a
+[458,237] 1813 | POST MONOPOLY
+[527,223] a
+[527,369] a
+[447,369] a
+[447,223] a
+[84,47] 1813 | POST MONOPOLY
+[153,34] a
+[153,179] a
+[72,179] a
+[72,33] a
+[209,47] 1813 | POST MONOPOLY
+[277,34] a
+[278,179] a
+[197,179] a
+[197,33] a
+[333,47] 1813 | POST MONOPOLY
+[402,34] a
+[402,179] a
+[322,179] a
+[322,33] a
+[458,47] 1813 | POST MONOPOLY
+[527,34] a
+[527,179] a
+[447,179] a
+[447,33] a
+[12,22] Mini European Cards (Backs)
+=== PAGE 10 ===
+[591,763] 43
+[12,22] Mini European Cards (Backs)
+=== PAGE 11 ===
+[591,763] 44
+[12,22] Mini European Cards (Backs)

@@ -1,0 +1,17 @@
+/* Printed marks: dice, log medallions. Medallions always carry a parchment disc so the black engravings read in dark mode. */
+.dice-row { display: inline-flex; align-items: center; gap: 3px; vertical-align: middle; }
+.dice-cell { display: inline-flex; padding: 1px; border-radius: 4px; line-height: 0; }
+.dice-cell.lowest { box-shadow: 0 0 0 1.5px var(--brass); }
+.die-real, .die-drawn { display: block; filter: drop-shadow(0 1px 0 rgba(0,0,0,.25)); }
+.logmark { flex: none; display: inline-grid; place-items: center; width: var(--mk, 22px); height: var(--mk, 22px); border-radius: 50%; background: #efe6cd; border: 1px solid #b9a77a; color: #2a2118; font: 700 12px var(--serif); line-height: 1; overflow: hidden; }
+.logmark .art { max-width: calc(var(--mk) - 7px); max-height: calc(var(--mk) - 7px); width: auto; height: auto; object-fit: contain; }
+.logmark.km-other { background: transparent; border-color: transparent; color: var(--brass); width: 10px; }
+.logmark.km-other span { display: block; width: 5px; height: 5px; background: var(--brass); transform: rotate(45deg); font-size: 0; }
+.zoomable { display: inline-block; padding: 0; margin: 0; border: 0; background: transparent; cursor: zoom-in; line-height: 0; border-radius: 4px; }
+.zoomable:hover .art { filter: brightness(1.04); }
+
+/* family sheet in the player modal */
+.pm-head { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; padding-right: 28px; }
+.pm-head .fam-head { width: 190px; flex: none; }
+.pm-name { font: 600 18px var(--serif); display: inline-flex; align-items: center; gap: 6px; }
+.pm-purse { margin: 6px 0 8px; }

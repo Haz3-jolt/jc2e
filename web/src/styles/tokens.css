@@ -1,0 +1,25 @@
+/* Design tokens (web/DESIGN.md, values computed in web/design/tokens.json). Dark only.
+   Scoped to .jc-menu (title menu, new game, load, settings) until pass 2 moves the in-game screens over: the old base.css uses some of the same names (--paper, --ink, --accent) with other meanings.
+   The two typefaces are declared from script (lib/fonts.ts) so their URLs work in the dev server and in the static player build alike. */
+
+.jc-menu, .jc-dark, .desk {
+  color-scheme: dark;
+  --canvas: #110b07; --surface: #1c140f; --raised: #271e18; --hover: #322820; --selected: #422520;
+  --line: #41352d; --line-brass: #8c703f;
+  --text: #f0e7d3; --text-2: #c9bca7; --text-3: #9f907c;
+  --brass: #d9b165;
+  --accent: #ae2e2a; --accent-hover: #c63d34; --on-accent: #f8f1e3; --accent-text: #ea8470;
+  --ok: #76c788; --bad: #ed756e; --warn: #f2b95a;
+  --paper: #efe5d2; --paper-2: #e4d7c0; --ink: #2c1c13; --ink-2: #5f4b3e; --ink-red: #972622;
+
+  --font-display: "Libre Caslon Display", "Libre Caslon Text", Georgia, serif;
+  --font-text: "Source Serif 4", "Source Serif Pro", Georgia, serif;
+
+  --fs-title: clamp(56px, 8vw, 112px); --fs-screen: 40px; --fs-section: 26px; --fs-menu: 30px;
+  --fs-body: 17px; --fs-ui: 15px; --fs-small: 13.5px;
+
+  --r: 2px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-6: 24px; --sp-8: 32px; --sp-12: 48px; --sp-16: 64px; --sp-24: 96px;
+  --ease-settle: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --vignette: radial-gradient(ellipse 80% 70% at 50% 42%, #2a1d14 0%, #160e09 55%, #0b0704 100%);
+}

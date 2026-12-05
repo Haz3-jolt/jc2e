@@ -1,0 +1,373 @@
+=== PAGE 1 ===
+[24,722] Closed | Closed
+[61,648] Closed | Closed
+[305,326] Value
+[363,609] Firms Phase:
+[380,559] May ﬁ t ships, receive investments, and merge.
+[396,567] At end of Firm phase set strategy and bid.
+[412,620] Trading:
+[428,557] Reveal strategy and roll at start of Presidency.
+[439,556] Any revenue from trade goes in India treasury.
+[449,560] You may ﬁ ll orders equal to ships plus one.
+[550,395] When trading, you may ﬁ ll orders
+[561,417] equal to ships plus one.
+[494,214] When paying dividends, act as if the
+[505,221] manager has an additional share.
+[418,246] (Max 10) | Shares | Ships
+[556,664] Cash from investments
+[565,673] are not paid out.
+[381,50] For each
+[389,50] £6 added
+[305,327] Hastings & Co. | Value
+[324,173] 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10
+[331,175] -1 | ½ | ½ | 0 | 1 | 1 | 1 | 1½ | 1½ | 2 | Firm Charter
+[541,326] Family
+[556,325] Action
+[482,678] London
+[495,674] Treasury
+[307,68] India
+[320,60] Treasury
+[337,30] Cash from
+[347,32] trade.
+[491,565] Trade Bid
+[548,549] Firm Strategy
+[511,551] You must have at least
+[522,563] one ship to trade.
+[405,57] Expenses:
+[421,32] Pay £1 for each ship and £1
+[431,29] for either each share or value
+[441,30] (whichever is higher). If you
+[452,35] cannot pay, you must take
+[462,27] emergency investments or fail.
+[472,34] Lower value by 1 for each.
+[482,43] Any remainder is lost.
+[495,45] Finally, you may pay
+[505,27] dividends. Move remainder of
+[496,38] India treasury to London. | +1
+[117,474] Sheet 1 of 8
+=== PAGE 2 ===
+[24,722] Closed | Closed
+[61,648] Closed | Closed
+[306,326] Value
+[482,678] London
+[495,674] Treasury
+[364,609] Firms Phase:
+[380,559] May ﬁ t ships, receive investments, and merge.
+[396,567] At end of Firm phase set strategy and bid.
+[413,620] Trading:
+[429,557] Reveal strategy and roll at start of Presidency.
+[439,556] Any revenue from trade goes in India treasury.
+[449,560] You may ﬁ ll orders equal to ships plus one.
+[495,214] When paying dividends, act as if the
+[506,221] manager has an additional share.
+[418,246] (Max 10) | Shares | Ships
+[556,664] Cash from investments
+[566,673] are not paid out.
+[306,327] Benyon & Co. | Value
+[325,173] 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10
+[372,175] -1 | ½ | ½ | 0 | 1 | 1 | 1 | 1½ | 1½ | 2
+[551,395] When trading, you may ﬁ ll orders
+[542,326] equal to ships plus one. | Family
+[557,325] Action
+[405,57] Expenses:
+[422,32] Pay £1 for each ship and £1
+[432,29] for either each share or value
+[442,30] (whichever is higher). If you
+[452,35] cannot pay, you must take
+[463,27] emergency investments or fail.
+[473,34] Lower value by 1 for each.
+[483,43] Any remainder is lost.
+[496,45] Finally, you may pay
+[506,27] dividends. Move remainder of
+[516,38] India treasury to London.
+[381,50] For each
+[390,50] £6 added
+[308,68] India
+[321,60] Treasury
+[338,30] Cash from
+[347,32] trade.
+[492,565] Trade Bid
+[549,549] Firm Strategy
+[512,551] You must have at least
+[522,563] one ship to trade.
+[331,569] Firm Charter
+[497,192] +1
+[117,474] Sheet 2 of 8
+=== PAGE 3 ===
+[24,722] Closed | Closed
+[61,648] Closed | Closed
+[305,326] Value
+[363,609] Firms Phase:
+[380,559] May ﬁ t ships, receive investments, and merge.
+[396,567] At end of Firm phase set strategy and bid.
+[412,620] Trading:
+[428,557] Reveal strategy and roll at start of Presidency.
+[439,556] Any revenue from trade goes in India treasury.
+[449,560] You may ﬁ ll orders equal to ships plus one.
+[494,214] When paying dividends, act as if the
+[505,221] manager has an additional share.
+[418,246] (Max 10) | Shares | Ships
+[556,664] Cash from investments
+[565,673] are not paid out.
+[305,327] Paxton & Co. | Value
+[324,173] 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10
+[371,175] -1 | ½ | ½ | 0 | 1 | 1 | 1 | 1½ | 1½ | 2
+[550,395] When trading, you may ﬁ ll orders
+[541,326] equal to ships plus one. | Family
+[556,325] Action
+[405,57] Expenses:
+[421,32] Pay £1 for each ship and £1
+[431,29] for either each share or value
+[441,30] (whichever is higher). If you
+[452,35] cannot pay, you must take
+[462,27] emergency investments or fail.
+[472,34] Lower value by 1 for each.
+[482,43] Any remainder is lost.
+[495,45] Finally, you may pay
+[505,27] dividends. Move remainder of
+[516,38] India treasury to London.
+[482,678] London
+[495,674] Treasury
+[307,68] India
+[320,60] Treasury
+[337,30] Cash from
+[347,32] trade.
+[491,565] Trade Bid
+[548,549] Firm Strategy
+[511,551] You must have at least
+[522,563] one ship to trade.
+[331,569] Firm Charter
+[496,192] +1
+[381,50] For each
+[389,50] £6 added
+[117,474] Sheet 3 of 8
+=== PAGE 4 ===
+[24,722] Closed | Closed
+[61,648] Closed | Closed
+[306,326] Value
+[364,609] Firms Phase:
+[380,559] May ﬁ t ships, receive investments, and merge.
+[396,567] At end of Firm phase set strategy and bid.
+[413,620] Trading:
+[429,557] Reveal strategy and roll at start of Presidency.
+[439,556] Any revenue from trade goes in India treasury.
+[449,560] You may ﬁ ll orders equal to ships plus one.
+[495,214] When paying dividends, act as if the
+[506,221] manager has an additional share.
+[418,246] (Max 10) | Shares | Ships
+[556,664] Cash from investments
+[566,673] are not paid out.
+[306,327] Larkins & Co. | Value
+[325,173] 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10
+[372,175] -1 | ½ | ½ | 0 | 1 | 1 | 1 | 1½ | 1½ | 2
+[551,395] When trading, you may ﬁ ll orders
+[542,326] equal to ships plus one. | Family
+[557,325] Action
+[405,57] Expenses:
+[422,32] Pay £1 for each ship and £1
+[432,29] for either each share or value
+[442,30] (whichever is higher). If you
+[452,35] cannot pay, you must take
+[463,27] emergency investments or fail.
+[473,34] Lower value by 1 for each.
+[483,43] Any remainder is lost.
+[496,45] Finally, you may pay
+[506,27] dividends. Move remainder of
+[516,38] India treasury to London.
+[492,565] Trade Bid
+[549,549] Firm Strategy
+[512,551] You must have at least
+[522,563] one ship to trade.
+[331,569] Firm Charter
+[497,192] +1
+[381,50] For each
+[390,50] £6 added
+[482,678] London
+[495,674] Treasury
+[308,68] India
+[321,60] Treasury
+[338,30] Cash from
+[347,32] trade.
+[117,474] Sheet 4 of 8
+=== PAGE 5 ===
+[306,327] Value
+[364,610] Firms Phase:
+[380,560] May ﬁ t ships, receive investments, and merge.
+[396,568] At end of Firm phase set strategy and bid.
+[413,621] Trading:
+[429,559] Reveal strategy and roll at start of Presidency.
+[439,557] Any revenue from trade goes in India treasury.
+[449,561] You may ﬁ ll orders equal to ships plus one.
+[495,216] When paying dividends, act as if the
+[506,222] manager has an additional share.
+[418,247] (Max 10) | Shares | Ships
+[556,665] Cash from investments
+[566,674] are not paid out.
+[306,328] Walsh & Co. | Value
+[325,174] 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10
+[372,176] -1 | ½ | ½ | 0 | 1 | 1 | 1 | 1½ | 1½ | 2
+[551,396] When trading, you may ﬁ ll orders
+[542,327] equal to ships plus one. | Family
+[557,326] Action
+[405,58] Expenses:
+[422,33] Pay £1 for each ship and £1
+[432,31] for either each share or value
+[442,31] (whichever is higher). If you
+[452,36] cannot pay, you must take
+[463,28] emergency investments or fail.
+[473,36] Lower value by 1 for each.
+[483,44] Any remainder is lost.
+[496,47] Finally, you may pay
+[506,28] dividends. Move remainder of
+[516,39] India treasury to London.
+[381,52] For each
+[390,51] £6 added
+[482,680] London
+[495,676] Treasury
+[308,69] India
+[321,61] Treasury
+[338,31] Cash from
+[347,33] trade.
+[492,566] Trade Bid
+[549,550] Firm Strategy
+[512,553] You must have at least
+[522,564] one ship to trade.
+[331,570] Firm Charter
+[497,193] +1
+[101,73] F
+[111,86] Atlas
+[38,27] F | Britannia
+[76,152] F
+[37,137] Diligence
+[38,247] F | Fortitude
+[76,372] F
+[34,357] Hampshire
+[101,183] F | Constant
+[107,201] Friend
+[101,293] F
+[111,306] Eliza
+[101,403] F
+[105,416] Ganges
+[107,595] £4
+[89,564] Jagat Seths | 2
+[27,527] The Nizam | 2
+[43,558] £3
+[99,638] Orissa | 1
+[107,669] £2
+[36,601] 2 | Arcot
+[43,632] £4
+[129,6] Sheet 5 of 8
+=== PAGE 6 ===
+[306,327] Value
+[364,610] Firms Phase:
+[380,560] May ﬁ t ships, receive investments, and merge.
+[396,568] At end of Firm phase set strategy and bid.
+[413,621] Trading:
+[429,559] Reveal strategy and roll at start of Presidency.
+[439,557] Any revenue from trade goes in India treasury.
+[449,561] You may ﬁ ll orders equal to ships plus one.
+[495,216] When paying dividends, act as if the
+[506,222] manager has an additional share.
+[418,247] (Max 10) | Shares | Ships
+[556,665] Cash from investments
+[566,674] are not paid out.
+[306,328] Sykes & Co. | Value
+[325,174] 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10
+[372,176] -1 | ½ | ½ | 0 | 1 | 1 | 1 | 1½ | 1½ | 2
+[551,396] When trading, you may ﬁ ll orders
+[542,327] equal to ships plus one. | Family
+[557,326] Action
+[405,58] Expenses:
+[422,33] Pay £1 for each ship and £1
+[432,31] for either each share or value
+[442,31] (whichever is higher). If you
+[452,36] cannot pay, you must take
+[463,28] emergency investments or fail.
+[473,36] Lower value by 1 for each.
+[483,44] Any remainder is lost.
+[496,47] Finally, you may pay
+[506,28] dividends. Move remainder of
+[516,39] India treasury to London.
+[381,52] For each
+[390,51] £6 added
+[482,680] London
+[495,676] Treasury
+[308,69] India
+[321,61] Treasury
+[338,31] Cash from
+[347,33] trade.
+[492,566] Trade Bid
+[549,550] Firm Strategy
+[512,553] You must have at least
+[522,564] one ship to trade.
+[331,570] Firm Charter
+[497,193] +1
+[92,73] F | Indefatigable
+[46,27] F | James
+[76,152] F
+[34,136] Lady Flora
+[76,262] F
+[34,246] Obra Dinn
+[38,357] F | Recovery
+[93,183] F | King George
+[101,293] F
+[102,306] Neptune
+[101,403] F
+[101,411] Queen  | Charlotte
+[107,595] £4
+[99,564] Awadh | 2
+[27,528] Rajput Prince | 3
+[43,559] £5
+[101,638] Sikhs | 2
+[107,669] £3
+[129,6] Sheet 6 of 8
+[29,625] PASSED LAW
+=== PAGE 7 ===
+[38,60] F
+[44,72] Union
+[38,156] F
+[40,168] Zenobia
+[47,264] Extra
+[47,360] Extra
+[47,752] Extra
+[126,657] Extra
+[180,59] F | Samaritan
+[182,156] F
+[184,169] Walpole
+[191,264] Extra
+[191,360] Extra
+[191,752] Extra
+[148,42] F
+[102,27]  istleworth
+[120,123] F | York
+[119,219] Extra
+[118,314] Extra
+[119,707] Extra | Extra
+[464,748] PASSED LAW | PASSED LAW
+[158,477] PASSED LAW
+[336,748] PASSED LAW
+[30,477] PASSED LAW
+[336,673] PASSED LAW | PASSED LAW | PASSED LAW
+[400,710] PASSED LAW
+[94,439] PASSED LAW
+[216,429] PASSED LAW
+[381,320] Crown Board
+[289,33] 3 | -3
+[10,403] Sheet 7 of 8
+=== PAGE 8 ===
+[47,753] Extra | Extra
+[119,707] Extra
+[424,364] CHAIRMAN
+[421,481] Leader of the  | Opposition
+[322,327] Closed
+[14,18] Sheet 8 of 8
+[426,171] China Overlay
+[419,178] TRADE IN CHINA
+[434,178] SUPERINTENDENT OF
+[450,590] Governor General
+[430,611] GENERAL | GOVERNOR
+[346,50] PASSED LAW
+[308,747] PASSED LAW | PASSED LAW
+[164,651] PASSED LAW
+[100,613] PASSED LAW
+[36,649] PASSED LAW

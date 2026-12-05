@@ -1,0 +1,61 @@
+/* Motion of the table (components/table/motion.ts, Motion.tsx, kit.tsx). One set of tokens for every transition on the table screen.
+   --t-speed is the global multiplier (Slow 1.56 / Normal 1 / Fast .58 / Instant 0): Motion.tsx sets it on :root and on the stage from the bot pace, and it is
+   forced to 0 under prefers-reduced-motion. A duration is always written  calc(var(--t-md) * var(--t-speed, 1))  so Instant means no animation at all.
+   Use these tokens for anything that opens, closes, slides or fades on the table screen (dock, mat, hotspot rings, chips). */
+:root {
+  --t-speed: 1;
+  --t-xs: 140ms; --t-sm: 220ms; --t-md: 380ms; --t-lg: 560ms;
+  --t-ease: cubic-bezier(.3, .7, .2, 1);
+  --t-ease-in-out: cubic-bezier(.45, .05, .25, 1);
+  --t-ease-in: cubic-bezier(.5, 0, .8, .4);
+  --t-ease-pop: cubic-bezier(.2, .9, .3, 1.25);
+}
+@media (prefers-reduced-motion: reduce) { :root, .table-stage, .tshell { --t-speed: 0 !important; } }
+
+/* pieces: position changes are animated by kit.At (Web Animations, on the compositor); the old left / top transition would fight it */
+.table-stage .t-at, .table-stage .t-box { transition: none; }
+.table-stage .t-at.t-exiting, .table-stage .t-box.t-exiting { pointer-events: none; }
+/* the camera is tweened by components/table/camera_tween.ts, not by a CSS transition on the stage */
+.table-stage.glide, .tshell .table-stage.glide { transition: none !important; }
+
+/* panels: the dock slides, the sheet grows, the camera buttons make room: same easing and speed */
+.tshell .dock.panel { transition: transform calc(var(--t-md) * var(--t-speed, 1)) var(--t-ease), visibility 0s; }
+.tshell .dock.panel.min { transition: transform calc(var(--t-md) * var(--t-speed, 1)) var(--t-ease), visibility 0s calc(var(--t-md) * var(--t-speed, 1)); }
+.tshell .dock.sheet { transition: height calc(var(--t-md) * var(--t-speed, 1)) var(--t-ease); }
+.tshell .dock.sheet.dragging { transition: none; }
+.tshell .table-ctl, .tshell .table-cam { transition: right calc(var(--t-md) * var(--t-speed, 1)) var(--t-ease), bottom calc(var(--t-md) * var(--t-speed, 1)) var(--t-ease); }
+/* a generic sliding panel (the player's mat, a drawer): add .t-panel, and .t-panel.away for its resting (pushed down / off) position */
+.t-panel { transition: transform calc(var(--t-md) * var(--t-speed, 1)) var(--t-ease), opacity calc(var(--t-sm) * var(--t-speed, 1)) var(--t-ease); will-change: transform; }
+.t-panel.away { transition: transform calc(var(--t-md) * var(--t-speed, 1)) var(--t-ease-in-out), opacity calc(var(--t-sm) * var(--t-speed, 1)) var(--t-ease-in); }
+
+/* hotspot rings: they fade in with the decision (the At fade) and answer hover / press on the same clock */
+.table-stage .t-hot { transition: background-color calc(var(--t-xs) * var(--t-speed, 1)) var(--t-ease), box-shadow calc(var(--t-xs) * var(--t-speed, 1)) var(--t-ease); }
+.table-stage .t-hot-label { transition: opacity calc(var(--t-xs) * var(--t-speed, 1)) var(--t-ease); }
+.table-vp .spec-chips, .table-vp .spec-ticker, .table-vp .spec-ctl { transition: opacity calc(var(--t-sm) * var(--t-speed, 1)); }
+.table-stage .t-lifted { transition: opacity calc(var(--t-sm) * var(--t-speed, 1)), transform calc(var(--t-sm) * var(--t-speed, 1)); }
+
+/* the spectator's marks run on the same clock (the ring pops, the badge rises, the ticker line slides in) */
+.table-vp .spec-ring { animation-duration: calc(.6s * var(--t-speed, 1)), calc(1.3s * var(--t-speed, 1)); }
+.table-vp .spec-trail { animation-duration: calc(.4s * var(--t-speed, 1)); }
+.table-vp .spec-badge { animation-duration: calc(.5s * var(--t-speed, 1)); }
+.table-vp .spec-item { animation-duration: calc(.28s * var(--t-speed, 1)), 1.6s; }
+/* the travelling copy of a piece is only an afterimage now (the piece itself glides): it follows the glide and fades with it */
+.table-vp .spec-fly { opacity: .55; animation-duration: calc(.56s * var(--t-speed, 1)), calc(.3s * var(--t-speed, 1)); animation-delay: 0s, calc(.56s * var(--t-speed, 1)); }
+
+/* generic fade for a thing that changes face (the top of a discard pile): mounted by <Fade/> only after the table has settled */
+.mo-fade { animation: mo-fade calc(var(--t-sm) * var(--t-speed, 1)) var(--t-ease) both; }
+@keyframes mo-fade { from { opacity: 0; } to { opacity: 1; } }
+.mo-fade.drop { animation-name: mo-drop; }
+@keyframes mo-drop { from { opacity: 0; translate: 0 -10px; } to { opacity: 1; translate: 0 0; } }
+
+/* flights (coins, dice): drawn above the pieces, never catch a click */
+.mo-root { position: absolute; left: 0; top: 0; width: 0; height: 0; z-index: 740; pointer-events: none; }
+.mo-fly { position: absolute; transform: translate(-50%, -50%); line-height: 0; pointer-events: none; will-change: translate, scale, opacity; filter: drop-shadow(0 3px 2px rgba(40, 25, 10, .45)); }
+.mo-dice { position: absolute; transform: translate(-50%, -50%); pointer-events: none; line-height: 0; }
+.mo-die { position: absolute; transform: translate(-50%, -50%); line-height: 0; filter: drop-shadow(0 4px 3px rgba(40, 25, 10, .5)); will-change: translate, rotate, scale, opacity; }
+.mo-die.low { filter: drop-shadow(0 0 0 #fff) drop-shadow(0 0 6px rgba(255, 244, 200, .95)) drop-shadow(0 4px 3px rgba(40, 25, 10, .5)); }
+
+@media (prefers-reduced-motion: reduce) {
+  .mo-fade, .mo-fade.drop { animation: none; }
+  .mo-root { display: none; }
+}

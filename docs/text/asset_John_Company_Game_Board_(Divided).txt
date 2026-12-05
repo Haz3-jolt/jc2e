@@ -1,0 +1,62 @@
+=== PAGE 1 ===
+[504,515] End Game Scoring
+[489,480] Power Award | Score Shares & Workshops
+[459,451] Total power from the Power tree, Prime  | Minister, passed laws, blackmail cards,  | and trophies. Gain vp based on turn.
+[393,455] If tied for ﬁrst, take the lower award.
+[402,606] Company Failure Card
+[424,615] Final Retirement
+[410,607] COMPANY FAILURE
+[432,606] COMPANY SUCCESS
+[332,763] Ship
+=== PAGE 2 ===
+[395,174] EMERGENCY LOANS  | DURING THIS TURN
+[435,169] EXPECTATIONS:
+[395,273] LESS THAN EXPECTATIONS  | AFTER EXPENSES
+[395,551] REGION LOSS | DURING THIS TURN
+[395,405] MORE THAN EXPECTATIONS | IN DIVIDENDS
+[270,252] London Season Display
+[469,50] Social
+[396,44] Company  | Share
+[332,17] pping | Manufacturing
+[367,355] Company Debt
+[503,340] Company Standing
+[424,755] ARM | BO
+[119,755] ARM | MA
+=== PAGE 3 ===
+[424,12] MY OF | OMBAY
+[119,13] MY OF | ADRAS
+[22,138] Nizam | Arcot
+[324,126] Rajput Prince | Sikhs
+=== PAGE 4 ===
+[501,656] London  | Season
+[401,660] Family
+[184,660] Hiring
+[281,658] Firms | if Deregulation
+[473,649] Attrition, Retirement  | & Prestige Cards
+[367,652] Family Actions  | & Company Shares
+=== PAGE 5 ===
+[527,286] Pensioners | Vacant Oﬃces
+[362,53] Court of Directors
+[132,347] Governor General
+[392,755] ARM | BE
+[96,51] CHAIRMAN
+[91,324] DIRECTOR OF | TRADE
+[91,540] MANAGER OF | SHIPPING | AFFA | MI
+=== PAGE 6 ===
+[392,11] MY OF | ENGAL
+[289,129] Awadh | Jagat Seths | Orissa
+[91,16] AIRS | BOMBAY
+[91,16] PRESIDENCY OF | PRESIDENCY OF | MADRAS | ILITARY
+=== PAGE 7 ===
+[542,374] Pass
+[113,284] Upkeep  | &  | Refresh
+[12,274] Parliament  | Meets
+=== PAGE 8 ===
+[29,371] Fail
+[91,50] PRESIDENCY OF | BENGAL
+[588,290] Meets
+[482,284] Events  | in India
+[275,282] Bonuses
+[175,290] China | if opened
+[400,281] Revenue
+[359,271] Expenses (Debts, Armies,  | Ships), Expectations  | & Dividends

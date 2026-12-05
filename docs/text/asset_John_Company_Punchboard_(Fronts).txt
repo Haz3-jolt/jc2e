@@ -1,0 +1,314 @@
+=== PAGE 1 ===
+[437,658] Filled | Filled
+[474,732] Filled | Filled
+[183,456] You May Transfer | Enterprises, facedown blackmail cards, cash in your family’s  | treasury, shares, and promise cards.  | Primary Sources of Power | Enterprises (based on status), blackmails, trophies, passed laws.  | Primary Sources of Victory Points | Retirement, Power Award, workshops, shares, spouses, luxuries.
+[121,464] Remember: Company Success means an additional retirement. Company  | Failure means players may be penalized for: Company shares, passed laws,  | oﬃ  cers/trophies, shipyards, Governors, and workshops/ ﬁ rm shares.  | Chances of Success
+[110,536] 1d6 | 2d6 | 3d6 | 4d6 | 5d6 | 6d6 | 7d6
+[89,478] Success | 33% | 56% | 70% | 80% | 87% | 91% | 94%
+[63,479] Failure | 33% | 33% | 26% | 19% | 13% | 9% | 6%
+[30,467] Catastrophic  | Failure | 33% | 11% | 4% | 1% | <1% | <1% | <1%
+[234,303] Helpful Reminders | London Season Phase | First, each player rolls for  | attrition and retires. Retired  | family members become  | pensioners.
+[117,303]  en, in order of who spent  | the most on retirements (ties  | broken by windows, then  | Prime Minister order), each  | player chooses one prestige  | card. Continue until all  | players have chosen or the  | London Season Display is  | empty.
+[36,303] Finally, discard any cards in  | the London Season Display  | and reﬁ ll it with 3 cards.  | Return any remaining  | pensioners to their  | supplies.
+[258,42] Hastings Family
+[165,39] Family Phase | Starting with the Chairman, each player will take a  | family action and place their opportunity token on  | that action. If it is already there, you may take the  | action a second time.
+[128,82] If 4+ vacancies, you may  | place an extra writer once.
+[143,82] Enlist Writer
+[86,82] Enlist | Oﬃ  cer
+[43,82] Seek | Share
+[130,221] Buy | Shipyard
+[86,221] Buy | Workshop
+[43,221] Buy | Luxury
+[569,596] £6
+[436,480] Sheet 1 of 8
+=== PAGE 2 ===
+[437,658] Filled | Filled
+[474,732] Filled | Filled
+[183,455] You May Transfer | Enterprises, facedown blackmail cards, cash in your family’s  | treasury, shares, and promise cards.  | Primary Sources of Power | Enterprises (based on status), blackmails, trophies, passed laws.  | Primary Sources of Victory Points | Retirement, Power Award, workshops, shares, spouses, luxuries.
+[121,463] Remember: Company Success means an additional retirement. Company  | Failure means players may be penalized for: Company shares, passed laws,  | oﬃ  cers/trophies, shipyards, Governors, and workshops/ ﬁ rm shares.  | Chances of Success
+[110,535] 1d6 | 2d6 | 3d6 | 4d6 | 5d6 | 6d6 | 7d6
+[88,477] Success | 33% | 56% | 70% | 80% | 87% | 91% | 94%
+[63,479] Failure | 33% | 33% | 26% | 19% | 13% | 9% | 6%
+[30,466] Catastrophic  | Failure | 33% | 11% | 4% | 1% | <1% | <1% | <1%
+[258,50] Helpful Reminders | Benyon Family
+[165,38] Family Phase | Starting with the Chairman, each player will take a  | family action and place their opportunity token on  | that action. If it is already there, you may take the  | action a second time.
+[128,81] If 4+ vacancies, you may  | place an extra writer once.
+[143,81] Enlist Writer
+[86,81] Enlist | Oﬃ  cer
+[42,81] Seek | Share
+[130,220] Buy | Shipyard
+[86,220] Buy | Workshop
+[43,220] Buy | Luxury
+[233,303] London Season Phase | First, each player rolls for  | attrition and retires. Retired  | family members become  | pensioners.
+[117,303]  en, in order of who spent  | the most on retirements (ties  | broken by windows, then  | Prime Minister order), each  | player chooses one prestige  | card. Continue until all  | players have chosen or the  | London Season Display is  | empty.
+[36,303] Finally, discard any cards in  | the London Season Display  | and reﬁ ll it with 3 cards.  | Return any remaining  | pensioners to their  | supplies.
+[569,596] £8
+[436,480] Sheet 2 of 8
+=== PAGE 3 ===
+[437,658] Filled | Filled
+[474,732] Filled | Filled
+[183,456] You May Transfer | Enterprises, facedown blackmail cards, cash in your family’s  | treasury, shares, and promise cards.  | Primary Sources of Power | Enterprises (based on status), blackmails, trophies, passed laws.  | Primary Sources of Victory Points | Retirement, Power Award, workshops, shares, spouses, luxuries.
+[121,464] Remember: Company Success means an additional retirement. Company  | Failure means players may be penalized for: Company shares, passed laws,  | oﬃ  cers/trophies, shipyards, Governors, and workshops/ ﬁ rm shares.  | Chances of Success
+[110,536] 1d6 | 2d6 | 3d6 | 4d6 | 5d6 | 6d6 | 7d6
+[88,478] Success | 33% | 56% | 70% | 80% | 87% | 91% | 94%
+[63,479] Failure | 33% | 33% | 26% | 19% | 13% | 9% | 6%
+[30,467] Catastrophic  | Failure | 33% | 11% | 4% | 1% | <1% | <1% | <1%
+[258,55] Helpful Reminders | Paxton Family
+[165,39] Family Phase | Starting with the Chairman, each player will take a  | family action and place their opportunity token on  | that action. If it is already there, you may take the  | action a second time.
+[128,82] If 4+ vacancies, you may  | place an extra writer once.
+[143,82] Enlist Writer
+[86,82] Enlist | Oﬃ  cer
+[43,82] Seek | Share
+[130,221] Buy | Shipyard
+[86,221] Buy | Workshop
+[43,221] Buy | Luxury
+[233,303] London Season Phase | First, each player rolls for  | attrition and retires. Retired  | family members become  | pensioners.
+[117,303]  en, in order of who spent  | the most on retirements (ties  | broken by windows, then  | Prime Minister order), each  | player chooses one prestige  | card. Continue until all  | players have chosen or the  | London Season Display is  | empty.
+[36,303] Finally, discard any cards in  | the London Season Display  | and reﬁ ll it with 3 cards.  | Return any remaining  | pensioners to their  | supplies.
+[569,596] £6
+[436,480] Sheet 3 of 8
+=== PAGE 4 ===
+[437,658] Filled | Filled
+[474,732] Filled | Filled
+[183,456] You May Transfer | Enterprises, facedown blackmail cards, cash in your family’s  | treasury, shares, and promise cards.  | Primary Sources of Power | Enterprises (based on status), blackmails, trophies, passed laws.  | Primary Sources of Victory Points | Retirement, Power Award, workshops, shares, spouses, luxuries.
+[121,464] Remember: Company Success means an additional retirement. Company  | Failure means players may be penalized for: Company shares, passed laws,  | oﬃ  cers/trophies, shipyards, Governors, and workshops/ ﬁ rm shares.  | Chances of Success
+[110,536] 1d6 | 2d6 | 3d6 | 4d6 | 5d6 | 6d6 | 7d6
+[89,478] Success | 33% | 56% | 70% | 80% | 87% | 91% | 94%
+[63,479] Failure | 33% | 33% | 26% | 19% | 13% | 9% | 6%
+[30,467] Catastrophic  | Failure | 33% | 11% | 4% | 1% | <1% | <1% | <1%
+[258,51] Helpful Reminders | Larkins Family
+[165,39] Family Phase | Starting with the Chairman, each player will take a  | family action and place their opportunity token on  | that action. If it is already there, you may take the  | action a second time.
+[128,82] If 4+ vacancies, you may  | place an extra writer once.
+[143,82] Enlist Writer
+[86,82] Enlist | Oﬃ  cer
+[43,82] Seek | Share
+[130,221] Buy | Shipyard
+[86,221] Buy | Workshop
+[43,221] Buy | Luxury
+[234,303] London Season Phase | First, each player rolls for  | attrition and retires. Retired  | family members become  | pensioners.
+[117,303]  en, in order of who spent  | the most on retirements (ties  | broken by windows, then  | Prime Minister order), each  | player chooses one prestige  | card. Continue until all  | players have chosen or the  | London Season Display is  | empty.
+[36,303] Finally, discard any cards in  | the London Season Display  | and reﬁ ll it with 3 cards.  | Return any remaining  | pensioners to their  | supplies.
+[569,596] £4
+[436,480] Sheet 4 of 8
+=== PAGE 5 ===
+[183,456] You May Transfer | Enterprises, facedown blackmail cards, cash in your family’s  | treasury, shares, and promise cards.  | Primary Sources of Power | Enterprises (based on status), blackmails, trophies, passed laws.  | Primary Sources of Victory Points | Retirement, Power Award, workshops, shares, spouses, luxuries.
+[121,464] Remember: Company Success means an additional retirement. Company  | Failure means players may be penalized for: Company shares, passed laws,  | oﬃ  cers/trophies, shipyards, Governors, and workshops/ ﬁ rm shares.  | Chances of Success
+[110,536] 1d6 | 2d6 | 3d6 | 4d6 | 5d6 | 6d6 | 7d6
+[88,478] Success | 33% | 56% | 70% | 80% | 87% | 91% | 94%
+[63,479] Failure | 33% | 33% | 26% | 19% | 13% | 9% | 6%
+[30,467] Catastrophic  | Failure | 33% | 11% | 4% | 1% | <1% | <1% | <1%
+[258,60] Helpful Reminders | Walsh Family
+[165,39] Family Phase | Starting with the Chairman, each player will take a  | family action and place their opportunity token on  | that action. If it is already there, you may take the  | action a second time.
+[128,82] If 4+ vacancies, you may  | place an extra writer once.
+[143,82] Enlist Writer
+[86,82] Enlist | Oﬃ  cer
+[43,82] Seek | Share
+[130,221] Buy | Shipyard
+[86,221] Buy | Workshop
+[43,221] Buy | Luxury
+[233,303] London Season Phase | First, each player rolls for  | attrition and retires. Retired  | family members become  | pensioners.
+[117,303]  en, in order of who spent  | the most on retirements (ties  | broken by windows, then  | Prime Minister order), each  | player chooses one prestige  | card. Continue until all  | players have chosen or the  | London Season Display is  | empty.
+[36,303] Finally, discard any cards in  | the London Season Display  | and reﬁ ll it with 3 cards.  | Return any remaining  | pensioners to their  | supplies.
+[477,86] Atlas
+[531,27] Britannia
+[531,137] Diligence
+[531,247] Fortitude
+[527,357] Hampshire
+[468,191] Constant
+[474,201] Friend
+[477,306] Eliza
+[472,416] Ganges
+[340,579] £7
+[419,658] £5
+[497,488] £3
+[548,472] £5
+[494,595] £4
+[476,564] Jagat Seths | 2
+[542,528] The Nizam | 2
+[558,559] £3
+[486,638] Orissa | 1
+[494,669] £2
+[551,602] 2 | Arcot
+[558,633] £4
+[420,6] Sheet 5 of 8
+=== PAGE 6 ===
+[183,456] You May Transfer | Enterprises, facedown blackmail cards, cash in your family’s  | treasury, shares, and promise cards.  | Primary Sources of Power | Enterprises (based on status), blackmails, trophies, passed laws.  | Primary Sources of Victory Points | Retirement, Power Award, workshops, shares, spouses, luxuries.
+[121,464] Remember: Company Success means an additional retirement. Company  | Failure means players may be penalized for: Company shares, passed laws,  | oﬃ  cers/trophies, shipyards, Governors, and workshops/ ﬁ rm shares.  | Chances of Success
+[110,536] 1d6 | 2d6 | 3d6 | 4d6 | 5d6 | 6d6 | 7d6
+[88,478] Success | 33% | 56% | 70% | 80% | 87% | 91% | 94%
+[63,479] Failure | 33% | 33% | 26% | 19% | 13% | 9% | 6%
+[30,467] Catastrophic  | Failure | 33% | 11% | 4% | 1% | <1% | <1% | <1%
+[258,65] Helpful Reminders | Sykes Family
+[165,39] Family Phase | Starting with the Chairman, each player will take a  | family action and place their opportunity token on  | that action. If it is already there, you may take the  | action a second time.
+[128,82] If 4+ vacancies, you may  | place an extra writer once.
+[143,82] Enlist Writer
+[86,82] Enlist | Oﬃ  cer
+[43,82] Seek | Share
+[130,221] Buy | Shipyard
+[86,221] Buy | Workshop
+[43,221] Buy | Luxury
+[233,303] London Season Phase | First, each player rolls for  | attrition and retires. Retired  | family members become  | pensioners.
+[117,303]  en, in order of who spent  | the most on retirements (ties  | broken by windows, then  | Prime Minister order), each  | player chooses one prestige  | card. Continue until all  | players have chosen or the  | London Season Display is  | empty.
+[36,303] Finally, discard any cards in  | the London Season Display  | and reﬁ ll it with 3 cards.  | Return any remaining  | pensioners to their  | supplies.
+[458,86] Indefatigable
+[539,27] James
+[528,136] Lady Flora
+[528,246] Obra Dinn
+[532,357] Recovery
+[459,196] King George
+[469,306] Neptune
+[467,411] Queen  | Charlotte
+[494,595] £4
+[486,564] Awadh | 2
+[543,528] Rajput Prince | 3
+[558,559] £5
+[489,638] Sikhs | 2
+[494,669] £3
+[545,624] TROPHY
+[420,6] Sheet 6 of 8
+=== PAGE 7 ===
+[385,72] Samaritan
+[389,168] Walpole
+[386,264] Company
+[386,360] Company
+[386,752] Company
+[451,657] Company
+[538,72] Union
+[534,168] Zenobia
+[530,263] Company
+[530,359] Company
+[530,752] Company
+[452,27]  istleworth
+[470,123] York
+[458,219] Company
+[458,314] Company
+[315,707] Company | Company
+[359,428] TROPHY
+[416,475] TROPHY
+[30,746] TROPHY | TROPHY
+[30,672] TROPHY | TROPHY
+[480,438] TROPHY
+[174,709] TROPHY
+[544,475] TROPHY
+[238,746] TROPHY
+[238,672] TROPHY
+[90,320] Crown Board
+[307,30] 2 | -2
+[69,111] The Crown
+[26,317] Favors  | Anytime between the start of the Firms phase and the end of the  | Revenue phase, you may:
+[32,365] +2 | (-4 | ) | Give (or take) an unﬁ tted shipyard.
+[32,397] +3 | (-5 | ) | Give (or take) a ﬁ tted shipyard.
+[32,428] +4 | (-6 | )
+[137,424] Give (or take) an uninvested  | workshop.
+[32,458] +1 | (-3 | ) | Give (or take) an invested workshop.
+[32,489] +5 | (-7 | ) | Give (or take) a luxury.
+[31,522] +4 | Give an enterprise from a prestige card.
+[31,554] +2 | Give £3.
+[31,587] +X
+[81,582] [EASY MODE ONLY]. Remove a promise card  | from the game. X = Turn/2, rounded up
+[145,192] Climate
+[342,498] Sheet 7 of 8
+=== PAGE 8 ===
+[386,753] Company | Company
+[458,707] Company
+[63,364] CHAIRMAN
+[60,481] Leader of the  | Opposition
+[166,110] TRADE IN CHINA | SUPERINTENDENT OF
+[250,337] Filled
+[106,590] Governor General
+[86,611] GENERAL | GOVERNOR
+[271,173] P
+[271,160] O
+[273,145] W
+[277,134] E
+[281,124] R
+[377,318] B
+[364,313] O
+[352,308] N
+[341,302] U
+[333,297] S
+[431,324] T
+[421,324] A
+[410,323] X
+[401,29] T
+[411,28] A
+[422,28] X
+[437,29] &
+[398,43] WI
+[409,43] ND
+[421,43] O
+[427,43] W
+[437,43] TA
+[446,45] X
+[542,255] T
+[537,262] A
+[530,270] X
+[520,282] &
+[539,247] WI
+[533,256] ND
+[529,266] O
+[522,270] W
+[515,277] TA
+[511,284] X
+[311,284] T
+[304,277] A
+[297,268] X
+[288,256] &
+[324,282] WI
+[315,274] ND
+[311,269] O
+[305,261] W
+[300,253] TA
+[297,248] X
+[276,222] T
+[274,213] A
+[272,203] X
+[294,95] T
+[300,87] A
+[307,78] X
+[332,57] P
+[341,51] O
+[352,44] W
+[366,40] E
+[377,37] R
+[551,123] P
+[554,133] O
+[558,146] W
+[560,160] E
+[562,171] R
+[459,36] P
+[468,39] O
+[479,43] W
+[491,50] E
+[500,56] R
+[501,297] B
+[491,303] O
+[480,309] N
+[469,314] U
+[461,318] S
+[564,190] P
+[562,200] O
+[559,211] W
+[556,225] E
+[552,234] R
+[515,69] B
+[523,77] O
+[531,87] N
+[538,97] U
+[544,108] S
+[429,271] 1
+[425,271] 8
+[418,271] 13
+[506,158] 17
+[508,165] 5
+[508,168] 8
+[332,165] 17
+[333,162] 1
+[334,158] 0
+[373,181] 2
+[276,7] Sheet 8 of 8
+[178,745] TROPHY | TROPHY
+[410,649] TROPHY
+[474,612] TROPHY
+[228,48] TROPHY
+[538,648] TROPHY

@@ -1,0 +1,194 @@
+/* John Company UI: design tokens, page layout and shared chrome. Component-specific styles live in their own files.
+   Visual language: an 18th-century printed ledger. Parchment, black ink, oxblood red, brass. Hairline rules, small caps, serif numerals.
+   The real art (cards, tokens, coins, boards) carries the visual weight; the chrome stays quiet. base.css is bundled LAST, so rules here win ties. */
+:root {
+  /* surfaces and ink */
+  --paper: #efe6cf; --paper-2: #f8f1de; --paper-3: #e7dcc1; --ink: #241b12; --muted: #6b5e47;
+  --line: #d6c8a6; --line-2: #b9a87c; --rule: #8c7a52;
+  --accent: #7e1b16; --accent-ink: #fff6ec; --brass: #96721f; --ok: #2f6b3a; --bad: #a3231c; --warn: #96600a;
+  /* real art sits on this surface in BOTH themes (dark mode keeps a parchment backing under printed icons and flat boards) */
+  --art-paper: #eadfc2; --art-ink: #2a2118;
+  --felt: #d9ccaa;
+  /* elevation: paper lying on a table, never a glow */
+  --shadow: 0 1px 0 rgba(60, 40, 10, .06);
+  --lift: drop-shadow(0 1px 1px rgba(45, 28, 6, .38)) drop-shadow(0 2px 5px rgba(45, 28, 6, .18));
+  --lift-sm: drop-shadow(0 1px 1px rgba(45, 28, 6, .4));
+  /* scale */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px;
+  --radius: 3px; --radius-sm: 2px;
+  --fs-xs: 11px; --fs-sm: 12px; --fs: 14px; --fs-md: 15px; --fs-lg: 17px; --fs-xl: 22px;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+  --sans: ui-sans-serif, -apple-system, "Segoe UI", Roboto, system-ui, sans-serif;
+  --topbar-h: 62px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #191612; --paper-2: #231e17; --paper-3: #2d261d; --ink: #ebe0c8; --muted: #a39679; --line: #38311f; --line-2: #4e4533; --rule: #6f6347;
+    --accent: #e3745f; --accent-ink: #1c1814; --brass: #d4b25a; --ok: #7fc08a; --bad: #ef8579; --warn: #e0b060;
+    --felt: #12100d;
+    --shadow: 0 1px 0 rgba(0, 0, 0, .3);
+    --lift: drop-shadow(0 1px 1px rgba(0, 0, 0, .7)) drop-shadow(0 3px 7px rgba(0, 0, 0, .5)); --lift-sm: drop-shadow(0 1px 1px rgba(0, 0, 0, .7));
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #191612; --paper-2: #231e17; --paper-3: #2d261d; --ink: #ebe0c8; --muted: #a39679; --line: #38311f; --line-2: #4e4533; --rule: #6f6347;
+  --accent: #e3745f; --accent-ink: #1c1814; --brass: #d4b25a; --ok: #7fc08a; --bad: #ef8579; --warn: #e0b060;
+  --felt: #12100d; --shadow: 0 1px 0 rgba(0, 0, 0, .3);
+  --lift: drop-shadow(0 1px 1px rgba(0, 0, 0, .7)) drop-shadow(0 3px 7px rgba(0, 0, 0, .5)); --lift-sm: drop-shadow(0 1px 1px rgba(0, 0, 0, .7));
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scrollbar-color: var(--line-2) var(--paper); }
+html, body { margin: 0; background: var(--paper); color: var(--ink); font: var(--fs)/1.42 var(--serif); font-variant-numeric: lining-nums; }
+body { min-height: 100vh; }
+h1, h2, h3, h4 { font-family: var(--serif); font-weight: 600; margin: 0; letter-spacing: .005em; }
+h2 { font-size: var(--fs-md); }
+button, select, input, textarea { font: inherit; color: inherit; }
+a { color: var(--accent); }
+::selection { background: color-mix(in srgb, var(--accent) 24%, transparent); }
+.muted { color: var(--muted); } .small { font-size: var(--fs-sm); } .num { font-variant-numeric: lining-nums tabular-nums; text-align: right; } .grow { flex: 1; }
+/* small-caps label: the one way every section title / field label is set */
+.caps { font-variant-caps: all-small-caps; letter-spacing: .09em; font-weight: 600; color: var(--muted); }
+.error { color: var(--bad); background: color-mix(in srgb, var(--bad) 8%, transparent); border: 1px solid color-mix(in srgb, var(--bad) 40%, transparent); border-left-width: 3px; padding: 6px 10px; border-radius: var(--radius-sm); margin-top: 8px; white-space: pre-wrap; }
+
+/* ── controls ── */
+.btn { display: inline-flex; align-items: center; gap: 6px; background: var(--paper-2); border: 1px solid var(--line-2); border-radius: var(--radius); padding: 5px 11px; cursor: pointer; transition: border-color .12s, background .12s; line-height: 1.3; }
+.btn:hover:not(:disabled) { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 6%, var(--paper-2)); }
+.btn:active:not(:disabled) { background: color-mix(in srgb, var(--accent) 12%, var(--paper-2)); }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+.btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+.btn.primary:hover:not(:disabled) { background: color-mix(in srgb, var(--accent) 88%, #000); }
+.btn.ghost { background: transparent; border-color: transparent; color: var(--muted); } .btn.ghost:hover:not(:disabled) { color: var(--ink); border-color: var(--line-2); background: transparent; }
+.btn.big { padding: 9px 18px; font-size: var(--fs-md); }
+select, input[type="text"], input:not([type]), input[type="number"], input[type="search"], textarea { background: var(--paper-2); border: 1px solid var(--line-2); border-radius: var(--radius-sm); padding: 4px 8px; }
+select { padding-right: 4px; }
+label.check { display: inline-flex; gap: 6px; align-items: center; }
+input[type="checkbox"], input[type="radio"], input[type="range"] { accent-color: var(--accent); }
+/* chips are printed labels with a hairline box, not pills */
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 0 8px; border: 1px solid var(--line-2); border-radius: var(--radius-sm); background: var(--paper-2); white-space: nowrap; }
+.chip.small { font-size: var(--fs-sm); padding: 0 6px; }
+.player-chip { border-color: color-mix(in srgb, var(--pc) 60%, var(--line-2)); border-left: 3px solid var(--pc); }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--pc, var(--muted)); box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 35%, transparent); }
+.tag { display: inline-block; padding: 0 6px; margin: 1px 3px 1px 0; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--paper-2); font-size: var(--fs-sm); }
+.tag.spouse { border-color: var(--brass); }
+
+/* ── panels & layout ── */
+.panel { background: var(--paper-2); border: 1px solid var(--line-2); border-radius: var(--radius); padding: 10px 12px; box-shadow: inset 0 0 0 2px var(--paper-2), inset 0 0 0 3px var(--line); }
+.panel > h2 { margin-bottom: 8px; padding-bottom: 4px; border-bottom: 1px solid var(--line); color: var(--muted); font: 600 var(--fs-sm) var(--serif); font-variant-caps: all-small-caps; text-transform: none; letter-spacing: .12em; }
+.shell { min-height: 100vh; display: flex; flex-direction: column; }
+.topbar { position: sticky; top: 0; z-index: 20; display: flex; gap: 6px 14px; align-items: center; flex-wrap: wrap; padding: 6px 14px 0; background: var(--paper); border-bottom: 3px double var(--line-2); }
+.brand { display: flex; flex-direction: column; line-height: 1.15; } .brand b { font: 700 var(--fs-lg) var(--serif); color: var(--accent); letter-spacing: .02em; font-variant-caps: small-caps; }
+.ribbon { display: flex; gap: 0; list-style: none; padding: 0; margin: 0; flex: 1; min-width: 280px; overflow-x: auto; scrollbar-width: none; }
+.ribbon li { padding: 4px 11px; font: var(--fs-sm) var(--serif); font-variant-caps: all-small-caps; letter-spacing: .1em; color: var(--muted); border-bottom: 2px solid transparent; white-space: nowrap; }
+.ribbon li.on { color: var(--accent); border-color: var(--accent); font-weight: 700; }
+.topbar-actions { display: flex; gap: 6px; align-items: center; }
+.menu { position: relative; } .menu-pop { position: absolute; right: 0; top: calc(100% + 4px); z-index: 30; min-width: 230px; display: flex; flex-direction: column; gap: 8px; padding: 10px; background: var(--paper-2); border: 1px solid var(--line-2); border-radius: var(--radius); box-shadow: 0 6px 18px -8px rgba(0, 0, 0, .45); }
+
+/* Three columns on a wide table: the Company (tracks, policy, offices) | the map, armies and family mats | the decision (sticky, scrolls on its own).
+   The decision column is the only sticky one: the centre is long (map + armies + mats) and a sticky tall column would hide its own bottom. */
+.layout { display: grid; gap: var(--s3); padding: var(--s3); grid-template-columns: minmax(250px, 285px) minmax(400px, 1fr) minmax(340px, 410px); align-items: start; width: 100%; max-width: 1840px; margin: 0 auto; }
+.layout > * { display: flex; flex-direction: column; gap: var(--s3); min-width: 0; }
+.col-right { position: sticky; top: calc(var(--topbar-h) + 6px); max-height: calc(100vh - var(--topbar-h) - 14px); overflow-y: auto; overscroll-behavior: contain; padding-right: 2px; scrollbar-width: thin; scrollbar-color: var(--line-2) transparent; }
+/* the map never grows taller than the window: it scales down instead of pushing the armies off the first screen */
+@media (min-width: 1151px) { .col-mid .board .map { max-height: calc(100vh - var(--topbar-h) - 150px); margin-inline: auto; } }
+@media (min-width: 1440px) { .layout { grid-template-columns: minmax(280px, 330px) minmax(450px, 1fr) minmax(380px, 450px); } }
+/* short laptop screens: the two-row phase header would take a sixth of the height, so it scrolls away (the decision panel keeps its own Undo) */
+@media (min-width: 761px) and (max-height: 840px) { .topbar { position: relative; } :root { --topbar-h: 0px !important; } }
+@media (min-width: 1700px) { .layout { grid-template-columns: minmax(300px, 380px) minmax(560px, 1fr) minmax(400px, 500px); gap: var(--s4); padding: var(--s4); } }
+@media (max-width: 1150px) {
+  .layout { grid-template-columns: minmax(0, 1fr) minmax(330px, 410px); }
+  .col-left { grid-column: 1 / -1; order: 3; } .col-mid { order: 1; } .col-right { order: 2; }
+}
+/* phone: the decision comes first, then the map, the log/trade tabs, the family mats, and last the Company panel */
+@media (max-width: 760px) {
+  .layout { grid-template-columns: minmax(0, 1fr); padding: var(--s2); gap: var(--s2); }
+  .layout > * { gap: var(--s2); }
+  .col-right, .col-mid { display: contents; position: static; max-height: none; overflow: visible; }
+  .col-right > .decision-slot { order: 1; } .col-mid > :first-child { order: 2; } .col-right > .side-slot { order: 3; } .col-mid > :not(:first-child) { order: 4; } .col-left { order: 5; }
+  .layout > .col-right > *, .layout > .col-mid > * { min-width: 0; }
+  /* the three-row header would eat 13% of a phone screen: let it scroll away */
+  .topbar { position: relative; }
+}
+.decision-slot, .side-slot { display: flex; flex-direction: column; gap: var(--s3); min-width: 0; }
+.tabs { display: flex; gap: 0; border-bottom: 1px solid var(--line-2); }
+.tabs button { flex: 1; background: transparent; border: 1px solid transparent; border-bottom: 0; border-radius: var(--radius) var(--radius) 0 0; padding: 5px; cursor: pointer; color: var(--muted); font-variant-caps: all-small-caps; letter-spacing: .1em; font-size: var(--fs-md); margin-bottom: -1px; }
+.tabs button:hover { color: var(--ink); }
+.tabs button.on { background: var(--paper-2); color: var(--accent); border-color: var(--line-2); font-weight: 700; }
+
+/* ── decision ── the live choice: an oxblood rule on top, no glow */
+.decision { border-color: var(--accent); border-top-width: 3px; box-shadow: inset 0 0 0 2px var(--paper-2), inset 0 0 0 3px var(--line); }
+.decision.bot { border-color: var(--line-2); border-top-width: 1px; }
+.decision-head { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; margin-bottom: 8px; } .decision-head h2 { font: 600 var(--fs-lg) var(--serif); text-transform: none; letter-spacing: 0; color: var(--ink); }
+.decision-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; border-top: 1px solid var(--line); padding-top: 6px; }
+.optgroups { display: flex; flex-direction: column; gap: 6px; } .optgroups-title { font-size: var(--fs-sm); font-variant-caps: all-small-caps; letter-spacing: .1em; color: var(--muted); margin-top: 8px; }
+.optgroup { border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 6px 8px; } .optgroup-name { font-size: var(--fs-sm); color: var(--muted); margin-bottom: 4px; }
+.optgroup-buttons { display: flex; flex-wrap: wrap; gap: 5px; }
+.optform-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-end; } .optform-row label { display: flex; flex-direction: column; font-size: var(--fs-sm); color: var(--muted); }
+
+/* ── company / mats ── */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(76px, 1fr)); gap: 6px; margin: 0 0 6px; } .stats div { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 3px 8px; }
+.stats dt { font-size: var(--fs-xs); font-variant-caps: all-small-caps; letter-spacing: .1em; color: var(--muted); } .stats dd { margin: 0; font: 600 var(--fs-lg) var(--serif); font-variant-numeric: lining-nums tabular-nums; }
+table.offices { width: 100%; border-collapse: collapse; margin-top: 8px; } table.offices td { padding: 2px 4px; border-bottom: 1px solid var(--line); vertical-align: middle; } .vacant { color: var(--bad); font-style: italic; }
+.mat { border: 1px solid var(--line); border-left: 4px solid var(--pc); border-radius: var(--radius-sm); padding: 6px 8px; margin-bottom: 6px; background: var(--paper); } .mat.active { outline: 2px solid color-mix(in srgb, var(--pc) 60%, transparent); outline-offset: 1px; }
+.mat header { display: flex; align-items: center; gap: 6px; } .mat .vp { color: var(--brass); font-weight: 700; } .mat-line { margin-top: 3px; }
+
+/* ── board (the SVG map itself is styled in board.css) ── */
+.board .map { width: 100%; height: auto; display: block; border-radius: var(--radius); border: 1px solid var(--line-2); background: #e4d8b9; }
+
+/* ── log ── */
+.log-body { max-height: 60vh; overflow: auto; font-size: 12.5px; } .log-line { padding: 2px 0; border-bottom: 1px dotted var(--line); }
+
+/* ── shield ── */
+.shield { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: var(--paper); }
+.shield-card { text-align: center; max-width: 420px; padding: 32px; border: 1px solid var(--line-2); border-top: 4px solid var(--pc); border-radius: var(--radius); background: var(--paper-2); box-shadow: inset 0 0 0 3px var(--paper-2), inset 0 0 0 4px var(--line); }
+.shield-card h1 { font-size: 34px; color: var(--pc); margin: 6px 0 10px; } .shield-kicker { font-variant-caps: all-small-caps; letter-spacing: .2em; font-size: var(--fs-sm); color: var(--muted); }
+
+/* ── setup ── (the new-game screen's own art styling lives in setup.css; these are the base rules it builds on) */
+.setup { max-width: 920px; margin: 0 auto; padding: 24px 16px 60px; display: flex; flex-direction: column; gap: 14px; position: relative; }
+.setup-hero { text-align: center; padding: 18px 0 6px; } .setup-hero h1 { font-size: 46px; color: var(--accent); letter-spacing: .03em; font-variant-caps: small-caps; font-weight: 600; line-height: 1.1; } .setup-hero p { color: var(--muted); margin: 6px 0 0; font-style: italic; }
+.choice-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 8px; }
+.choice { text-align: left; display: flex; flex-direction: column; gap: 3px; padding: 10px 12px; border: 1px solid var(--line-2); border-radius: var(--radius); background: var(--paper); cursor: pointer; } .choice span { color: var(--muted); font-size: var(--fs-sm); }
+.choice:hover { border-color: var(--accent); }
+.choice.on { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); background: var(--paper-2); }
+.row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 8px; } .seats { display: flex; flex-direction: column; gap: 6px; } .seat { display: flex; gap: 8px; align-items: center; } .seat-name { flex: 1; max-width: 240px; }
+.seg { display: inline-flex; border: 1px solid var(--line-2); border-radius: var(--radius); overflow: hidden; } .seg button { background: var(--paper); border: 0; padding: 4px 12px; cursor: pointer; } .seg button + button { border-left: 1px solid var(--line-2); } .seg button:hover:not(.on):not([disabled]) { background: var(--paper-3); } .seg button.on { background: var(--accent); color: var(--accent-ink); }
+.seed { width: 100px; } .setup-actions { display: flex; gap: 10px; flex-wrap: wrap; } .credit { text-align: center; } label.btn.file { cursor: pointer; }
+.gameover ol { padding-left: 20px; }
+
+/* ── modal host ── */
+.modal-backdrop { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; background: rgba(24, 15, 5, .6); padding: 16px; }
+.modal { position: relative; max-width: 600px; width: 100%; max-height: 90vh; overflow: auto; background: var(--paper-2); border: 1px solid var(--line-2); border-radius: var(--radius); padding: 18px 20px; box-shadow: inset 0 0 0 3px var(--paper-2), inset 0 0 0 4px var(--line), 0 18px 40px -16px rgba(0, 0, 0, .6); }
+.modal-close { position: absolute; top: 8px; right: 8px; }
+
+/* ── real art: global image treatment ──
+   Everything printed lies on the page like paper: a faint contact shadow that follows the alpha-cut outline of cards and tokens, no gloss, no border radius of our own.
+   Printed icons are ink-on-transparent line art; in dark mode they sit on a small parchment tile so they stay legible and look deliberate. */
+.art { filter: var(--lift-sm); image-rendering: auto; }
+.art.card, .art.card-art, img.art[src*="/cards/"], img.art[src*="/mats/"], img.art[src*="/tiles/"], img.art[src*="/board/prize"] { filter: var(--lift); }
+.art.icon, img.art[src*="/icons/"] { filter: none; }
+img.art[src*="/coins/"], img.art[src*="/tokens/"] { filter: var(--lift-sm); }
+.on-paper { background: var(--art-paper); color: var(--art-ink); border: 1px solid #b9a87c; border-radius: var(--radius); padding: var(--s2); --ink: var(--art-ink); --muted: #6b5e47; --line: #cdbd97; }
+.art-frame { background: var(--art-paper); border: 1px solid var(--line-2); border-radius: var(--radius); padding: var(--s2); display: block; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) img.art[src*="/icons/"] { background: var(--art-paper); border-radius: 3px; padding: 1px; box-sizing: content-box; }
+  :root:not([data-theme="light"]) img.art[src*="/board/track_"], :root:not([data-theme="light"]) img.art[src*="/board/power_tree"] { background: var(--art-paper); }
+}
+:root[data-theme="dark"] img.art[src*="/icons/"] { background: var(--art-paper); border-radius: 3px; padding: 1px; box-sizing: content-box; }
+:root[data-theme="dark"] img.art[src*="/board/track_"], :root[data-theme="dark"] img.art[src*="/board/power_tree"] { background: var(--art-paper); }
+img.art[src*="/icons/"][class~="icon-bare"] { background: none !important; padding: 0 !important; }
+@media (hover: hover) { img.art.zoomable, .art-zoom { cursor: zoom-in; } }
+
+/* ── integration patches (cross-file fixes found in review; they live here because base.css loads last) ── */
+/* long status tags ("Your own family: others must consent") must wrap inside their column instead of crushing the candidate's name */
+@media (min-width: 481px) {
+  .ev-cand-row { grid-template-columns: 46px minmax(0, 1fr) minmax(0, 9.5em); }
+  .ev-cand-row > .ev-tag { white-space: normal; text-align: right; }
+}
+/* small status badges stay rectangular (printed labels, not pills) */
+.rb-now, .ev-you, .pv-mk b { border-radius: var(--radius-sm); }
+
+/* Power tokens: the scans are portrait with the icon on its side; on the board the tokens lie landscape, icon upright */
+img.art.power-tok { transform: rotate(-90deg); }

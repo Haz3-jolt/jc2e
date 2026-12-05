@@ -1,0 +1,58 @@
+/* Ships on the table: real tokens, 1.6x the old size, each one a button that opens the ship card; the ship card itself (themed: it is an interface card, not a board piece). */
+
+/* ── on the board (board pieces keep their physical colours in both themes) ── */
+.tm-ship-hit { position: relative; display: block; margin: 0; padding: 0; border: 0; background: none; font: inherit; color: inherit; line-height: 0; cursor: pointer; border-radius: 14px; transition: transform .16s ease; }
+.tm-ship-hit img.art { display: block; filter: drop-shadow(0 2px 2px rgba(40, 25, 10, .5)); }
+.tm-ship-hit:hover { transform: translateY(-2px) scale(1.07); }
+.tm-ship-hit:focus-visible { outline: 3px solid #b22a1e; outline-offset: 3px; }
+.tm-ship-mark { position: absolute; right: -4px; bottom: -3px; line-height: 0; pointer-events: none; }
+/* the open ship / the ships of the open sea: a brass ring; the ships the pending decision is about: the red pulse the other hotspots use */
+.tm-ship.hl .tm-ship-hit::before, .tm-ship.cand .tm-ship-hit::before { content: ''; position: absolute; inset: -9px -8px; border-radius: 50%; pointer-events: none; }
+.tm-ship.hl .tm-ship-hit::before { border: 3px solid #c9962b; box-shadow: 0 0 0 3px rgba(201, 150, 43, .28), 0 0 16px rgba(201, 150, 43, .7); }
+.tm-ship.cand .tm-ship-hit::before { border: 3px solid #b22a1e; background: rgba(178, 42, 30, .12); animation: tm-ship-pulse 1.6s ease-in-out infinite; }
+@keyframes tm-ship-pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(178, 42, 30, .5); } 50% { box-shadow: 0 0 0 9px rgba(178, 42, 30, 0); } }
+/* the sea itself: invisible until you point at it, then its tray shows as a ruled box (nothing is printed there) */
+.tm-zone-box { pointer-events: none; }
+.tm-zone-btn { display: block; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; border-radius: 12px; background: transparent; cursor: pointer; pointer-events: auto; }
+.tm-zone-btn:hover, .tm-zone-btn:focus-visible { background: rgba(255, 250, 235, .2); box-shadow: inset 0 0 0 2px rgba(90, 62, 40, .5); outline: none; }
+.tm-zone-box.open .tm-zone-btn { background: rgba(201, 150, 43, .12); box-shadow: inset 0 0 0 3px rgba(201, 150, 43, .85); }
+.tm-storm-btn { display: block; margin: 0; padding: 0; border: 0; background: none; line-height: 0; cursor: pointer; border-radius: 8px; }
+.tm-storm-btn:focus-visible { outline: 3px solid #b22a1e; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .tm-ship.cand .tm-ship-hit::before { animation: none; } .tm-ship-hit { transition: none; } }
+
+/* ── the ship card ── */
+.shipcard { position: fixed; z-index: 90; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px; max-height: calc(100vh - 16px); overflow: auto; padding: 14px 16px 12px; background: var(--paper); color: var(--ink); border: 1px solid var(--line-2); border-radius: 10px; box-shadow: 0 14px 40px -10px rgba(0, 0, 0, .6), 0 2px 6px rgba(0, 0, 0, .3); font-family: var(--serif); outline: none; animation: shipcard-in .18s cubic-bezier(.3, .7, .2, 1); }
+.shipcard.pop::before { content: ''; position: absolute; top: 50%; left: -7px; width: 12px; height: 12px; margin-top: -6px; background: var(--paper); border-left: 1px solid var(--line-2); border-bottom: 1px solid var(--line-2); transform: rotate(45deg); }
+.shipcard.pop.left::before { left: auto; right: -7px; transform: rotate(225deg); }
+.shipcard.sheet { left: 0; right: 0; bottom: 0; width: auto; max-width: 560px; margin: 0 auto; max-height: 72vh; border-radius: 14px 14px 0 0; border-bottom: 0; padding-bottom: calc(14px + env(safe-area-inset-bottom, 0px)); animation-name: shipcard-up; }
+.shipcard-backdrop { position: fixed; inset: 0; z-index: 89; background: rgba(24, 15, 5, .35); }
+@keyframes shipcard-in { from { opacity: 0; transform: translateY(4px) scale(.98); } to { opacity: 1; transform: none; } }
+@keyframes shipcard-up { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+.shipcard-x { position: absolute; top: 6px; right: 8px; width: 30px; height: 30px; padding: 0; border: 0; border-radius: 6px; background: transparent; color: var(--muted); font: 22px/1 var(--sans); cursor: pointer; }
+.shipcard-x:hover { color: var(--ink); background: var(--paper-3); }
+.shipcard-x:focus-visible, .shipcard-foot button:focus-visible, .shipcard-list button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.shipcard-head { display: flex; gap: 14px; align-items: center; padding-right: 26px; }
+.shipcard-art { flex: none; display: block; filter: drop-shadow(0 3px 3px rgba(40, 25, 10, .45)); }
+.shipcard-title { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.shipcard-title h3 { margin: 0; font: 600 21px/1.15 var(--serif); }
+.shipcard-kind, .shipcard-where { margin: 0; font: 13px/1.3 var(--sans); color: var(--muted); }
+.shipcard-owner { display: flex; align-items: center; gap: 7px; margin: 2px 0 0; font: 600 14px/1.2 var(--sans); }
+.shipcard-owner .pc-fam { flex: none; }
+.shipcard-facts { display: flex; flex-direction: column; gap: 8px; margin: 0; padding-top: 8px; border-top: 1px solid var(--line); }
+.shipcard-facts > div { display: flex; flex-direction: column; gap: 1px; }
+.shipcard-facts dt { font: 600 11px/1.2 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.shipcard-facts dd { margin: 0; font: 14px/1.4 var(--serif); }
+.shipcard-foot { display: flex; flex-wrap: wrap; gap: 8px; }
+.shipcard-foot:empty { display: none; }
+.shipcard-foot button { padding: 6px 12px; border: 1px solid var(--line-2); border-radius: 6px; background: var(--paper-2); color: var(--ink); font: 600 13px/1.2 var(--sans); cursor: pointer; }
+.shipcard-foot button:hover { border-color: var(--accent); }
+.shipcard-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); gap: 6px; margin: 0; padding: 0; list-style: none; }
+.shipcard-list button { display: flex; flex-direction: column; align-items: center; gap: 2px; width: 100%; padding: 6px 2px 4px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper-2); color: var(--ink); font: 12px/1.2 var(--sans); cursor: pointer; }
+.shipcard-list button:hover { border-color: var(--accent); }
+.shipcard-list img { display: block; filter: drop-shadow(0 1px 1.5px rgba(40, 25, 10, .45)); }
+@media (prefers-reduced-motion: reduce) { .shipcard { animation: none; } }
+.shipcard.sheet .shipcard-foot { position: sticky; bottom: calc(-12px - env(safe-area-inset-bottom, 0px)); margin: 0 -16px -12px; padding: 8px 16px 10px; background: var(--paper); border-top: 1px solid var(--line); }
+.shipcard.sheet .shipcard-facts dd { font-size: 13.5px; }
+/* Round 13: the ships a decision is about are lit like every other pickable piece (gold line, warm glow), no red ring */
+.tm-ship.cand .tm-ship-hit::before { border: 2px solid rgb(255 226 150 / .95); background: transparent; animation: t-glow 2.4s ease-in-out infinite; }
+.tm-ship-hit:focus-visible, .tm-storm-btn:focus-visible { outline: 2px solid #ffe296; }

@@ -1,0 +1,11 @@
+/* Spend guard in the game menu (components/TableTalkSetting.tsx): meter, soft budget, Windows model. Tokens only. */
+.ag-spend { display: flex; flex-direction: column; gap: 6px; }
+.ag-spend .menu-row { flex-wrap: wrap; gap: 4px 10px; }
+.ag-spend select { min-height: 30px; background: var(--paper-2); color: var(--ink); border: 1px solid var(--line-2); border-radius: 4px; font: 400 14px var(--sans); }
+.ag-meter { height: 6px; border-radius: 999px; background: var(--line); overflow: hidden; }
+.ag-meter > span { display: block; height: 100%; background: var(--ok); border-radius: 999px; transition: width 0.3s ease; }
+.ag-spend.soft .ag-meter > span { background: var(--warn); }
+.ag-spend.hard .ag-meter > span { background: var(--bad); }
+.ag-spend.soft .ag-costline { color: var(--warn); }
+.ag-spend.hard .ag-costline { color: var(--bad); }
+.ag-windows-model .seg { flex-wrap: wrap; }

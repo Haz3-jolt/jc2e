@@ -1,0 +1,70 @@
+=== PAGE 1 ===
+[119,145] Piece Shape
+[294,319] Colors (background, design)
+[30,12] Family Pieces (108 Total, 18 per color) | John Company Wood (1 of 3)
+[339,365] 2635C
+[224,110] TOP
+[269,145] SIDE | 23.425mm | 6mm thick
+[217,210] 20mm
+[61,292] Each color uses these 18 designs.
+[454,365] 2425C
+[339,438] 304C | 315C
+[339,511] 176C | 7635C
+[339,584] Cool Gray 1C | Black 6 C
+[339,657] 1205C | 1395C
+[339,730] 358C | 350C
+=== PAGE 2 ===
+[35,12] John Company Wood (2 of 3)
+[40,44] Victory Point Markers (6 Total)
+[40,587] Firm Cubes (12 Total, 2 per color)
+[172,199] Colors (background, design)
+[430,622] Colors
+[218,245] 2635C | 2425C
+[218,298] 304C | 315C
+[218,351] 176C | 7635C
+[218,404] Cool Gray 1C | Black 6 C
+[218,457] 1205C | 1395C
+[218,510] 358C
+[347,647] 2635C
+[347,685] 304C
+[437,647] 176C
+[437,685] Cool Gray 1C
+[557,646] 1205C
+[557,685] 358C
+[332,510] 350C
+[44,106] Piece Shape
+[149,72] Each color uses one design | TOP
+[269,97] SIDE
+[194,113] 15mm | 6mm thick
+[142,172] 15mm
+[97,656] Piece Shape
+[175,627] SIDE
+[223,653] 12mm
+=== PAGE 3 ===
+[31,12] John Company Wood (3 of 3)
+[33,70] 30 Uprising Cubes
+[33,174] 12 Crown Promise Cubes
+[428,497] Black 6 C
+[364,129] 471C
+[428,372] 200C
+[117,130] Piece Shape
+[40,277] 6 Wooden Pawns (3 red, 2 black, 1 silver)
+[41,340] Piece should  | be rounded  | like a chess  | piece.
+[254,324] Bottom
+[135,421] 15mm | 15mm
+[311,370] 15mm
+[195,102] SIDE
+[242,127] 10mm
+[117,231] 12mm | 200C | Piece Shape
+[195,203] SIDE
+[191,328] 28mm
+[428,605] Metallic Silver
+=== PAGE 4 ===
+[31,84] 1 Storm Die (16mm)
+[31,325] 10 Regular Six-Sided Dice (16mm)
+[31,459] 1 Rivet (for dial)
+[31,565] 6 Clear Glass Beads
+[134,381] Red/Black marbeling with  | white pipes (not gold as  | pictured)
+[134,630] 15mm in diameter, similar to the  | riverfolk glass beads but can be  | transparent (not colored).
+[63,160] Light Blue/ Dark Blue  | marbeling with white  | design as pictured below:
+[31,12] John Company Plastic and Glass

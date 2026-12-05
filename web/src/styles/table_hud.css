@@ -1,0 +1,114 @@
+/* The table's HUD: ONE z-index scale and the layout tokens of its five zones (NOTES/ux_layout.md). Every cluster of table chrome carries data-hud="<zone>"
+   so the layout audit (test/table_layout*.test.tsx, and the snippet in the notes) can find it.
+
+   Z1 topbar    the slim 44 px bar: brand, turn, playback (Step | Auto, Playback, Confirm), Undo, Menu
+   Z2 strip     the family strip along the bottom: chips, "last said", Chat, Parliament  (narrow screens: along the top, under the bar)
+   Z3 dock      the decision / Guide / Log / Trade panel on the right (a bottom sheet on narrow screens)
+   Z4 zoom      + / - / Fit at the bottom-right corner of the part of the board the dock leaves free
+   Z5 ticker    one transient line under the top bar
+   chat         the messenger popover (bottom-right, left of the zoom corner), pop playback-pop: popovers, only while open  */
+
+:root {
+  --z-board: 1;
+  --z-pieces: 10;
+  --z-hotspot: 20;
+  --z-hud: 40;
+  --z-dock: 50;
+  --z-popover: 60;
+  --z-modal: 80;
+  /* zone sizes */
+  --hud-gap: 12px;
+  --hud-btn: 40px;
+  --hud-tbar: 44px;
+  --hud-strip: 48px;
+}
+@media (pointer: coarse), (max-width: 760px) { :root { --hud-btn: 44px; } }
+/* the agents' error banner (a portal into the body) starts under OUR slim bar, whatever the classic page's --topbar-h is */
+:root:has(.tshell) .ag-top { top: calc(var(--hud-tbar) + 6px); z-index: var(--z-modal); }
+
+/* ── the scale, applied (the table's own stylesheets use the tokens directly: table_shell / table_dock / table_mats / table_spectate / pace) ── */
+.tshell .topbar.compact { z-index: var(--z-popover); }   /* its popovers (Playback, Menu) must pass over the dock */
+.tshell .matpanel.hot { z-index: calc(var(--z-popover) + 1); } /* a mat the open decision needs is clicked on: the chat popover must not cover it */
+.tshell .modal-backdrop { z-index: var(--z-modal); }
+
+/* ── the chat popover: defaults for whoever mounts it (zero specificity: its own stylesheet wins). 360 x 440, bottom-right of the board, LEFT of the dock and of the zoom corner,
+   above the strip, so it never covers the dock or the family strip. Narrow screens: a card above the sheet. ── */
+:where(.tshell [data-hud="chat"]) {
+  position: fixed;
+  z-index: var(--z-popover);
+  right: calc(var(--hud-pad-r, 0px) + var(--hud-btn) + var(--hud-gap) * 2);
+  bottom: calc(var(--hud-strip) + var(--hud-gap));
+  width: min(360px, calc(100vw - 24px));
+  height: min(440px, calc(100svh - var(--hud-tbar) - var(--hud-strip) - 28px));
+}
+:where(.tshell.narrow [data-hud="chat"]) {
+  left: 8px;
+  right: 8px;
+  width: auto;
+  bottom: calc(var(--hud-pad-b, 0px) + 8px);
+  height: min(440px, calc(100svh - var(--hud-tbar) - var(--hud-pad-b, 0px) - 70px));
+}
+/* while the chat is open on a phone, the zoom corner and the ticker under it are out of the way */
+.tshell.narrow.chat-open .table-ctl, .tshell.narrow.chat-open .table-cam, .tshell.narrow.chat-open .spec-tick { visibility: hidden; }
+
+/* ── Z4: the board corner: + / - / Fit, one vertical column ── */
+.tshell .table-ctl, .tshell .table-cam { z-index: var(--z-hud); }
+.tshell .table-ctl { right: calc(var(--pad-r, 0px) + var(--hud-gap)); bottom: calc(var(--pad-b, 0px) + var(--hud-gap) + var(--hud-btn) + 4px); gap: 4px; }
+.tshell .table-cam { right: calc(var(--pad-r, 0px) + var(--hud-gap)); bottom: calc(var(--pad-b, 0px) + var(--hud-gap)); }
+.tshell .table-ctl button, .tshell .table-cam button { width: var(--hud-btn); min-height: var(--hud-btn); padding: 0; font: 600 13px var(--sans); box-shadow: 0 2px 8px -3px rgba(0, 0, 0, .55); }
+.tshell .table-ctl button { font-size: 18px; line-height: 1; }
+/* "Follow decision" is the Playback popover's "Frame decision" now (one camera menu, not a second row of buttons) */
+.tshell .table-cam button:nth-child(2) { display: none; }
+.tshell .table-ctl button:hover, .tshell .table-cam button:hover:not(:disabled) { background: var(--paper-2); border-color: var(--ink); }
+
+/* ── what the agents add to the board that no longer lives on it: the speech bubbles (their words are in the strip's preview and in the chat), the Talk button and the cost chip (the cost is in the Menu) ── */
+.tshell .ag-bubbles, .tshell .ag-br { display: none !important; }
+/* "X is thinking" stays for screen readers; the dot on the family chip is the sighted indicator (Doherty) */
+.tshell .ag-status, .tshell .ag-status.on { position: absolute; display: block; width: 1px; height: 1px; padding: 0; margin: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; background: transparent; }
+/* an error banner is the one thing that may take the top: the ticker steps aside */
+body:has(.ag-banner) .spec-tick { visibility: hidden; }
+
+/* ── Z5: the ticker ── */
+.tshell .spec-tick { position: absolute; left: 14px; top: 10px; max-width: min(460px, calc(100% - 28px)); pointer-events: none; }
+.tshell .spec-tick:empty { display: none; }
+.tshell .spec-tick { transition: opacity .2s; }
+.tshell.narrow .spec-tick { top: 56px; left: 8px; max-width: calc(100% - 16px); }
+/* a decision's ring under the ticker: the ticker fades and lets the click through (SpectateDock.tsx useClearOfHotspots) */
+.tshell .spec-tick.under { opacity: .16; }
+.tshell .spec-tick.under * { pointer-events: none; }
+
+/* ── keyboard: every control of the HUD shows where the focus is ── */
+.tshell [data-hud] button:focus-visible, .tshell [data-hud] select:focus-visible, .tshell [data-hud] a:focus-visible, .tshell .table-ctl button:focus-visible, .tshell .table-cam button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) { .tshell .spec-tick *, .tshell .pb-stop, .tshell .mini-said { animation: none !important; } }
+
+/* ── UX audit (NOTES/ux_audit.md, scripts/ux_audit.js) ── */
+/* Fitts: a 32 px floor for every control in the table's chrome (the chips, the guide's toggles, the menu, the mat's Pin / Close, the chat's thread chips), 44 px on touch (--hud-btn).
+   Inline glossary terms and the mat's own pieces are text, not chrome. */
+.tshell :is([data-hud], .menu-pop) :is(button, select, summary, .btn):not(.gd-term):not(.mat-it):not(.sayp) { min-height: 32px; }
+.tshell [data-hud="chat"] .chp-compose label, .tshell .menu-pop label.check { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; }
+.tshell .mini-said, .tshell .mini-said .sayp { height: 32px; }
+.tshell .chp-threads button { min-height: 32px; }
+@media (pointer: coarse) { .tshell :is([data-hud], .menu-pop) :is(button, select, summary, .btn):not(.gd-term):not(.mat-it):not(.sayp) { min-height: 36px; } }
+
+/* Common region + Proximity: the decision sheet's grip and its "Parliament" arrow share a head without sitting on top of each other */
+.tshell .sheet-head .sheet-grip { width: calc(100% - 56px); padding-right: 8px; }
+
+/* Narrow: a raised mat is the whole width of the window and the + / - / Fit column would sit under it (and still look clickable): it steps aside until the mat goes down */
+.tshell.narrow:has(.matpanel.open, .dock.size-full) :is(.table-ctl, .table-cam, .spec-tick) { visibility: hidden; }
+
+/* Phone: the bar keeps its order of importance (Hick) and never runs into itself: the mode, the playback button, Confirm, then Undo / Menu */
+@media (max-width: 480px) {
+  .tshell .topbar.compact { gap: 4px; padding: 0 6px; }
+  .tshell .topbar.compact .turnctr { margin-right: 0; }
+  .tshell .topbar.compact .tb-mid { overflow: hidden; }
+  .tshell .pb { gap: 4px; }
+  .tshell .pb-seg button { padding: 0 8px; }
+  .tshell .pb-confirm { padding: 0 10px 0 8px; gap: 5px; font-size: 14px; }
+  .tshell .topbar.compact .topbar-actions { gap: 2px; }
+  .tshell .topbar.compact .topbar-actions .btn { min-width: 36px; padding-left: 6px; padding-right: 6px; }
+}
+/* Phone: the chips scroll sideways under the bar; the right edge fades so you can tell there are more */
+.tshell .mini.compact .matchips { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 20px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 20px), transparent); }
+/* flow_verify: a native range slider in the dock (Dividends, Allocate, Amount to spend) is 16 px tall: give it a 32 px touch row (the UX audit's minimum target) */
+.tshell .dock input[type="range"] { min-height: 32px; cursor: pointer; }

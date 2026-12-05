@@ -1,0 +1,49 @@
+/* Decision ink: the inside of every decision written like the lifted card (owner, round 8: the boxed decision was "boxy" and looked machine-made).
+   No boxes, no pills, no tracked capitals: Caslon words with a hairline underline, the one action underlined in Company red, plain text for hints.
+   Scoped to decisions on the table (front sheet, board note, narrow sheet); the views keep their own layout. */
+
+.tshell :is(.fd, .dock) .decision {
+  --ink-word: 400 18px / 1.2 var(--font-display);
+}
+
+/* no tracked capitals anywhere in a decision (DESIGN.md banned list) */
+.tshell :is(.fd, .dock) .decision :where(*) { text-transform: none; font-variant-caps: normal; letter-spacing: normal; }
+.tshell :is(.fd, .dock) .decision :is(.vsection-title, .ak-rule, .ak-fig-l, summary) { font: 400 16px / 1.3 var(--font-display); color: var(--text-2); }
+.tshell :is(.fd, .dock) .decision :is(.vsection-title, .ak-rule) { border: 0; padding: 0; margin: 18px 0 8px; }
+.tshell :is(.fd, .dock) .decision :is(h3, .atk-head-t > b, .atk-head-t > strong) { font: 400 19px / 1.25 var(--font-display); color: var(--text); }
+
+/* who decides: a quiet line, not a badge */
+.tshell :is(.fd, .dock) .decision .chip.player-chip { padding: 0; border: 0; background: none; font: italic 400 15px / 1.3 var(--font-text); color: var(--text-3); }
+.tshell :is(.fd, .dock) .decision .chip:not(.player-chip) { padding: 0 0 2px; border: 0; border-bottom: 1px dotted var(--line-brass); border-radius: 0; background: none; color: var(--text); cursor: pointer; }
+
+/* buttons are words */
+.tshell :is(.fd, .dock) .decision .btn { min-height: 0; padding: 6px 2px; gap: 8px; border: 0; border-bottom: 1px solid var(--line-brass); border-radius: 0; background: none; box-shadow: none; color: var(--text); font: var(--ink-word); transition: color 160ms, border-color 160ms, transform 120ms; }
+.tshell :is(.fd, .dock) .decision .btn:hover:not(:disabled) { background: none; color: var(--brass); border-color: var(--brass); }
+.tshell :is(.fd, .dock) .decision .btn:active:not(:disabled) { background: none; transform: scale(.97); }
+.tshell :is(.fd, .dock) .decision .btn:disabled { opacity: 1; color: var(--text-3); border-bottom-color: var(--line); cursor: default; }
+.tshell :is(.fd, .dock) .decision .btn.primary { background: none; border-color: transparent; border-bottom: 2px solid var(--accent); color: var(--text); font-size: 21px; }
+.tshell :is(.fd, .dock) .decision .btn.primary:hover:not(:disabled) { background: none; color: var(--brass); border-bottom-color: var(--accent-hover); }
+.tshell :is(.fd, .dock) .decision .btn.ghost { color: var(--text-2); border-bottom-color: var(--line); }
+.tshell :is(.fd, .dock) .decision .btn.danger { color: var(--text); border-bottom-color: var(--bad, var(--accent)); }
+.tshell :is(.fd, .dock) .decision .btn:focus-visible { outline: 2px solid var(--brass); outline-offset: 4px; }
+
+/* choices and pieces: the thing itself, no card round it; chosen = brass */
+.tshell :is(.fd, .dock) .decision :is(.choicecard, .piece) { padding: 6px 4px; border: 0; border-bottom: 1px solid transparent; border-radius: 0; background: none; box-shadow: none; transform: none; }
+.tshell :is(.fd, .dock) .decision :is(.choicecard, .piece):hover:not(:disabled) { background: none; border-bottom-color: var(--line-brass); }
+.tshell :is(.fd, .dock) .decision :is(.choicecard, .piece).on { background: none; box-shadow: none; border-bottom: 2px solid var(--brass); }
+.tshell :is(.fd, .dock) .decision :is(.choicecard, .piece).on :is(.pn, b, strong) { color: var(--brass); }
+.tshell :is(.fd, .dock) .decision :is(.choicecard, .piece):disabled { opacity: .45; border-style: none; }
+.tshell :is(.fd, .dock) .decision .choicecard.primary { background: none; color: var(--text); border-bottom: 2px solid var(--accent); }
+.tshell :is(.fd, .dock) .decision .piece .pn { font: 400 16px / 1.2 var(--font-display); }
+
+/* hints, callouts, verdicts and outcomes are text */
+.tshell :is(.fd, .dock) .decision :is(.callout, .verdict, .warn:not(.btn)) { padding: 0; border: 0; border-radius: 0; background: none; font: italic 400 15px / 1.45 var(--font-text); color: var(--text-2); }
+.tshell :is(.fd, .dock) .decision .outcome { padding: 0; border: 0; border-radius: 0; background: none; font-size: 14.5px; color: var(--text-2); }
+.tshell :is(.fd, .dock) .decision .outcome h4 { margin: 0 0 4px; font: 400 17px / 1.25 var(--font-display); color: var(--text); }
+.tshell :is(.fd, .dock) .decision .meter { height: 3px; border: 0; border-radius: 0; background: var(--line); }
+
+/* a strength or a count is a number in the margin, not a badge */
+.tshell :is(.fd, .dock) .decision .strength { padding: 0; border-radius: 0; background: none; color: var(--text); font: 400 30px / 1 var(--font-display); }
+.tshell :is(.fd, .dock) .decision .strength small { font: italic 400 14px / 1 var(--font-text); color: var(--text-3); opacity: 1; }
+/* containers inside a view (a firm's sheet, a charter): no frame round them */
+.tshell :is(.fd, .dock) .decision :is(.fcc-firm, .fcc-charter) { padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }

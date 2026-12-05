@@ -1,0 +1,80 @@
+/* The table game screen (TableShell): a slim bar, the board full-bleed, the Tray below. The dock and the mini-bar are in table_dock.css. Tokens only (light and dark follow base.css); pieces keep their physical colours. */
+.tshell { --tbar: 44px; --mini-h: 48px; min-height: 100vh; background: #110b07; }
+
+/* ── Z1, the slim top bar (data-hud="topbar"): brand + turn on the left, the playback group beside them, Undo and Menu on the right. Nothing else floats at the top. ── */
+.tshell .topbar.compact { position: sticky; top: 0; display: flex; flex-wrap: nowrap; align-items: center; gap: 4px 14px; height: var(--hud-tbar, 44px); min-height: var(--hud-tbar, 44px); padding: 0 12px; border-bottom: 1px solid var(--line-2); background: var(--paper); }
+.tshell .topbar.compact .tb-mid { flex: 1 1 auto; min-width: 0; display: flex; align-items: center; }
+.tshell .topbar.compact .topbar-actions { flex: none; margin-left: auto; flex-wrap: nowrap; gap: 4px; }
+.tshell .topbar.compact .brand, .tshell .topbar.compact .turnctr { flex: none; }
+.tshell .topbar.compact .btn { min-height: 34px; padding-top: 2px; padding-bottom: 2px; }
+.tshell .topbar.compact .brand-seal { width: 26px; height: 26px; }
+.tshell .topbar.compact .brand-txt { flex-direction: row; align-items: baseline; gap: 8px; }
+.tshell .topbar.compact .brand b { font-size: 17px; }
+.tshell .topbar.compact .turnctr b { font-size: 16px; }
+.tshell .topbar.compact .co-cubes { flex: none; }
+.tshell .topbar.compact .btn:focus-visible, .tshell .topbar.compact .co-cubes:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+/* ── the stage: the board takes the whole window width and the rest of its height ── */
+.tshell-stage { position: relative; height: calc(100vh - var(--tbar)); height: calc(100svh - var(--tbar)); min-height: 360px; overflow: hidden; background: var(--table-top); }
+.tshell { --table-top: #110b07; } /* the dark desk the board lies on (DESIGN.md, dark only) */
+.tshell-stage .table, .tshell-stage .table-vp { width: 100%; height: 100%; }
+.tshell .table-vp { aspect-ratio: auto; max-height: none; border: 0; border-radius: 0; background: radial-gradient(ellipse at 50% 45%, color-mix(in srgb, var(--table-top) 88%, #fff) 0%, var(--table-top) 70%); }
+.tshell .table-img { box-shadow: 0 14px 40px -8px rgba(0, 0, 0, .65), 0 2px 6px rgba(0, 0, 0, .45); }
+.tshell .table-stage.glide { transition: transform .5s cubic-bezier(.3, .7, .2, 1); }
+@media (prefers-reduced-motion: reduce) { .tshell .table-stage.glide { transition: none; } }
+
+/* the camera buttons (Fit, zoom) are the board-corner cluster Z4: see table_hud.css */
+.tshell .table-ctl, .tshell .table-cam { transition: right .28s ease, bottom .28s ease; }
+.table-cam { position: absolute; display: flex; gap: 4px; }
+.table-cam button { border: 1px solid #8c703f; background: #1c140f; color: #f0e7d3; border-radius: 2px; cursor: pointer; font: 600 14px "Source Serif 4", Georgia, serif; transition: background-color 160ms, border-color 160ms; }
+.table-cam button:hover:not(:disabled) { background: #322820; border-color: #d9b165; }
+.table-cam button:disabled { opacity: .5; cursor: default; }
+
+/* ── below the board: the Tray, reached by scrolling ── */
+.tshell-tray { scroll-margin-top: calc(var(--tbar) + 4px); width: 100%; max-width: 1700px; margin: 0 auto; padding: var(--s5) var(--s4) calc(var(--mini-h) + var(--s6)); min-width: 0; }
+.tshell.narrow .tshell-tray { padding: var(--s3) var(--s2) 140px; }
+.tshell-tray::before { content: 'On the table'; display: block; margin: 0 0 var(--s3); font: 600 var(--fs-sm) var(--serif); font-variant-caps: all-small-caps; letter-spacing: .16em; color: var(--muted); }
+
+/* "Your decision" pill: only while a decision is pending and the page is scrolled down to the Tray */
+.tshell-pill { position: fixed; z-index: var(--z-hud, 40); left: 50%; bottom: calc(var(--mini-h) + 14px); transform: translateX(-50%); display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 20px; border: 1px solid var(--accent); border-radius: 999px; background: var(--accent); color: var(--accent-ink); font: 700 var(--fs-md) var(--serif); letter-spacing: .04em; cursor: pointer; box-shadow: 0 4px 14px -4px rgba(0, 0, 0, .5); }
+.tshell.narrow .tshell-pill { bottom: 110px; }
+.tshell-pill:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+
+/* ── the Tray ── */
+.tray { display: flex; flex-direction: column; gap: var(--s3); min-width: 0; }
+.tray .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.tray-parl { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: flex-start; padding: 12px 14px; background: var(--paper-2); border: 1px solid var(--line-2); border-radius: var(--radius); box-shadow: inset 0 0 0 2px var(--paper-2), inset 0 0 0 3px var(--line); }
+.tray-dial { position: relative; margin: 0; flex: 0 0 auto; width: min(100%, 270px); }
+.tray-dial-wheel { width: 100%; }
+.tray-dial .dw-wrap, .tray-dial .dw { max-width: none; width: 100%; }
+.tray-seat { position: absolute; left: -2px; top: -4px; display: flex; flex-direction: column; align-items: center; gap: 1px; line-height: 1; }
+.tray-cap { font: 700 11px/1 var(--serif); letter-spacing: .08em; color: var(--ink); text-shadow: 0 0 3px var(--paper-2), 0 0 3px var(--paper-2); }
+.tray-parl-r { flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
+.tray-row { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: flex-start; }
+.tray-opp { position: relative; margin: 0; width: 170px; flex: 0 0 auto; line-height: 0; }
+.tray-opp .art { width: 100%; height: auto; border-radius: 10px; box-shadow: 0 2px 4px rgba(0, 0, 0, .35); }
+.tray-opp.vacant .art { opacity: .45; filter: grayscale(.5); }
+.tray-opp-piece { position: absolute; right: 8px; bottom: -14px; filter: drop-shadow(0 3px 2px rgba(0, 0, 0, .4)); }
+.tray-floor { display: flex; gap: 14px; align-items: flex-end; }
+.tray-slot { display: block; width: 118px; aspect-ratio: 520 / 813; border: 2px dashed var(--line-2); border-radius: 8px; opacity: .6; }
+.tray-slot.small { width: 64px; }
+.tray-laws { display: flex; flex-wrap: wrap; gap: 8px 10px; list-style: none; margin: 0; padding: 0 0 4px; }
+.tray-law { position: relative; line-height: 0; }
+.tray-law .tray-law-tok { position: absolute; right: -8px; bottom: -8px; pointer-events: none; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .45)); }
+.tray-mats .mats { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 8px; align-items: start; }
+.tray-mats .mats > h2 { grid-column: 1 / -1; margin-bottom: 0; }
+.tray-mats .mats .mat { margin-bottom: 0; }
+@media (max-width: 900px) { .tray-parl { justify-content: center; } .tray-mats .mats { grid-template-columns: minmax(0, 1fr); } }
+
+/* ── narrower windows: the bar keeps what matters, in the order of Hick: the playback group and Confirm, then Undo / Menu ── */
+@media (max-width: 1100px) { .tshell .topbar.compact .pips, .tshell .topbar.compact .brand-txt .muted { display: none; } .tshell .topbar.compact { gap: 4px 10px; } }
+@media (max-width: 760px) {
+  .tshell .topbar.compact { padding: 0 8px; gap: 4px 6px; }
+  .tshell .topbar.compact .brand-txt { display: none; }
+  .tshell .topbar.compact .topbar-actions .btn { padding-left: 8px; padding-right: 8px; min-width: 40px; }
+}
+@media (max-width: 480px) { .tshell .topbar.compact .brand-seal { display: none; } .tshell .topbar.compact .turnctr .muted.small { display: none; } .tshell .topbar.compact .co-cubes { display: none; } }
+/* narrow screens: a smaller dial and Opposition tile, so the Tray is not three screens of parchment */
+.tshell.narrow .tray-dial { width: min(100%, 230px); }
+.tshell.narrow .tray-opp { width: 140px; }
+.tshell.narrow .tray-floor { gap: 10px; }

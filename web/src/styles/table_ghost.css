@@ -1,0 +1,6 @@
+/* Ghost pieces: the not-yet-committed result of a money decision, drawn on the board next to the real pieces (components/table/ghost.ts). */
+.t-at.t-ghost { opacity: .5; filter: saturate(.85); pointer-events: none; }
+.t-at.t-ghost-coin { opacity: .62; pointer-events: none; }
+.t-at.t-spent-coin { opacity: .92; pointer-events: none; }
+.t-lifted { opacity: .35; transform: translateY(-10px); transition: opacity .25s, transform .25s; }
+@media (prefers-reduced-motion: reduce) { .t-lifted { transition: none; } }

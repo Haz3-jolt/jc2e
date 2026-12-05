@@ -1,0 +1,95 @@
+/* Real card art: thumbnails, rows, overlapping hands, deck piles (components/CardParts.tsx). The art is light, so on dark themes it sits on its own printed card stock. */
+.cthumb { --stock: #e7dec3; position: relative; display: inline-block; flex: none; margin: 0; padding: 0; border: 0; background: transparent; border-radius: 3.2% / 2.2%; color: #2a2118; line-height: 0; vertical-align: top; }
+button.cthumb { cursor: zoom-in; transition: transform .12s ease, filter .12s; }
+button.cthumb:hover { transform: translateY(-2px); }
+.cthumb:not(.ready) { background: var(--stock); opacity: .9; }
+.cthumb-img { display: block; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 1px 1.5px rgba(30, 20, 5, .45)); -webkit-user-drag: none; user-select: none; }
+.cthumb.sel { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cthumb.dim .cthumb-img { opacity: .55; filter: grayscale(.6) drop-shadow(0 1px 1.5px rgba(30, 20, 5, .45)); }
+.cthumb:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* a plain printed-style placeholder when an image is missing */
+.cthumb-paper { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 8%; text-align: center; background: var(--stock); border: 1px solid #8c1d18; outline: 1px solid #b08a2e; outline-offset: -4px; border-radius: inherit; font: 600 10px/1.15 var(--serif); letter-spacing: .02em; overflow: hidden; }
+.cthumb-stamp { position: absolute; left: 6%; right: 6%; bottom: 4%; padding: 1px 3px; text-align: center; font: 700 9.5px/1.3 var(--serif); letter-spacing: .12em; text-transform: uppercase; color: #8c1d18; background: rgba(239, 230, 207, .93); border-top: 1px solid #8c1d18; border-bottom: 1px solid #8c1d18; }
+
+.crow { display: flex; flex-wrap: wrap; gap: 6px; align-items: flex-end; }
+
+/* overlapping hand: cards shrink their visible slice before the row overflows; the hovered card comes to the front */
+.cstack { display: flex; align-items: flex-end; min-width: 0; max-width: 100%; padding-top: 9px; }
+.cstack-item { position: relative; flex: 0 1 calc(var(--iw) * (1 - var(--ov, .55))); min-width: calc(var(--iw) * .17); height: var(--ih); }
+.cstack-item.p { --iw: var(--cw); --ih: calc(var(--cw) * 1.5635); }
+.cstack-item.l { --iw: calc(var(--cw) * 1.42); --ih: calc(var(--cw) * 1.42 * .6558); }
+.cstack-item:last-child { flex: 0 0 var(--iw); }
+.cstack-item > .cthumb { position: absolute; left: 0; bottom: 0; }
+.cstack-item:hover, .cstack-item:focus-within { z-index: 6; }
+.cstack-item:hover > button.cthumb, .cstack-item:focus-within > button.cthumb { transform: translateY(-9px); }
+.cstack-item:hover > .cthumb-img, .cstack-item:hover > .cthumb { filter: drop-shadow(0 6px 8px rgba(30, 20, 5, .4)); }
+.cstack-item > .cthumb:not(button) { cursor: default; }
+
+/* face-down pile */
+.deck { display: inline-flex; align-items: flex-end; gap: 8px; line-height: 1; }
+.deck-pile { position: relative; display: inline-block; flex: none; }
+.deck-layer, .deck-top { position: absolute; inset: 0; border-radius: 3.2% / 2.2%; }
+.deck-layer { background: #c9bd9c; border: 1px solid #8f825f; }
+.deck-top { display: block; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 1px 1.5px rgba(30, 20, 5, .45)); }
+.deck-top.paper { background: #d9cfb0; border: 1px solid #8c1d18; }
+.deck-empty { position: absolute; inset: 0; border: 1px dashed var(--line-2); border-radius: 3.2% / 2.2%; }
+.deck-n { display: flex; flex-direction: column; gap: 1px; font: 11px/1.25 var(--serif); color: var(--muted); }
+.deck-n b { font: 700 20px/1 var(--serif); color: var(--ink); font-variant-numeric: lining-nums; }
+
+/* CardView (face + optional rules caption) and the card modal */
+.cview { display: inline-flex; flex-direction: column; gap: 4px; align-items: flex-start; max-width: 100%; }
+.cview-cap { max-width: 240px; font: 12px/1.35 var(--serif); color: var(--muted); }
+.cview-note { font: italic 11.5px var(--serif); color: var(--accent); }
+.cardmodal .cm-title { font: 600 22px/1.15 var(--serif); margin: 0 28px 10px 0; }
+.cm-body { display: grid; grid-template-columns: auto 1fr; gap: 14px 20px; align-items: start; }
+.cm-art { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+.cm-art .cm-more { font: 12px var(--serif); }
+.cm-text { margin: 0 0 8px; font: 14px/1.5 var(--serif); }
+.cm-facts { margin: 0 0 8px; padding-left: 18px; font-size: 13px; } .cm-facts li { margin: 2px 0; }
+.cm-chips { list-style: none; padding: 0; margin: 0 0 8px; } .cm-chips li { display: flex; gap: 7px; align-items: center; padding: 3px 0; border-bottom: 1px dotted var(--line-2); font-size: 13px; }
+.cm-where { padding-top: 6px; border-top: 1px dashed var(--line-2); }
+@media (max-width: 520px) { .cm-body { grid-template-columns: 1fr; } }
+
+/* Company panel: the law on the floor next to the deck, the London Season Display next to its deck */
+.lawtable { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: flex-end; margin-top: 6px; }
+.lawtable .floor { margin: 0; display: flex; gap: 6px; align-items: flex-end; }
+.floor-n { display: flex; flex-direction: column; gap: 1px; font: 12px/1.25 var(--serif); }
+.floor-n b { font: 700 13px var(--serif); }
+
+/* Family mats: enterprises, spouses, blackmail and promises as hands of real cards */
+.mat .ents.ents { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: flex-end; }
+.ents-note { margin-top: 4px; font-family: var(--serif); }
+.mat .promises.promises { display: flex; flex-direction: row; flex-wrap: wrap; gap: 8px 18px; align-items: flex-end; }
+.prom-grp { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.prom-cap { font-family: var(--serif); }
+
+/* Blackmail / spouse offers: the printed card beside its rules */
+.fcc-face { display: flex; gap: 14px; align-items: flex-start; padding: 4px 0 6px; }
+.fcc-face .fcc-face-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; padding-top: 2px; }
+.fcc-face .fcc-card-kind { font: 700 10.5px var(--serif); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.fcc-face .fcc-card-name { font: 600 19px/1.15 var(--serif); }
+.fcc-face .fcc-card-text { font: 14px/1.45 var(--serif); margin: 2px 0 0; }
+.fcc-zoom { font-family: var(--serif); font-style: italic; margin-top: 4px; }
+.fcc-face.back { align-items: center; }
+@media (max-width: 420px) { .fcc-face { flex-direction: column; align-items: center; } .fcc-face .fcc-face-txt { align-items: stretch; } }
+.fcc-promise { display: flex; gap: 10px; align-items: center; }
+.fcc-promise > .choicecard { flex: 1; min-width: 0; }
+.fcc-itemcard { display: flex; gap: 10px; align-items: center; }
+.fcc-itemcard > .choicecard { flex: 1; min-width: 0; }
+
+.cart-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Parliament: the laws the Prime Minister has drawn, as real printed cards side by side */
+.pv-laws.pv-laws-art { display: grid; grid-template-columns: repeat(auto-fill, minmax(176px, 1fr)); gap: 16px 12px; align-items: start; justify-items: center; }
+.pv-laws-art > .pv-draw { grid-column: 1 / -1; justify-self: stretch; }
+.pv-lawart { display: flex; flex-direction: column; align-items: stretch; gap: 6px; width: 176px; max-width: 100%; }
+.pv-lawart > .cthumb { align-self: center; }
+.pv-lawart .pv-policyline { font-size: 12px; gap: 4px 8px; }
+.pv-lawart .pv-tag.dilemma { align-self: center; }
+.pv-lawart-row .pv-lawart-head { display: flex; gap: 12px; align-items: flex-start; }
+
+/* Parliament panel: the law on the floor as a real card beside its name and support */
+.pv-panel-top.art { display: flex; gap: 12px; align-items: flex-start; }
+.pv-panel-top.art .pv-panel-main { flex: 1; min-width: 0; }
+.pv-panel-top.art .pv-panel-head { flex-wrap: wrap; }
+.lawtable .lawtable-laws { flex: 0 1 auto; min-width: 0; max-width: 100%; }

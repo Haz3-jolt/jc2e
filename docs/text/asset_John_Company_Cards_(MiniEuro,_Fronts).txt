@@ -1,0 +1,882 @@
+=== PAGE 1 ===
+[12,22] Mini European Cards (Fronts)
+[591,763] 23
+[468,630] £1
+[446,617] Recovery
+[487,598] R
+[524,601] SHIPYARD | £2
+[343,630] £1
+[316,616] Queen  | Charlotte
+[362,598] Q
+[399,601] SHIPYARD | £2
+[219,630] £1
+[197,613] Obra Dinn
+[237,598] O
+[275,601] SHIPYARD | £2
+[94,630] £1
+[72,618] Neptune
+[113,598] N
+[150,601] SHIPYARD | £2
+[468,440] £1
+[446,423] Lady Flora
+[487,408] L
+[524,411] SHIPYARD | £2
+[343,440] £1
+[322,418] King George
+[362,408] K
+[399,411] SHIPYARD | £2
+[219,440] £1
+[197,434] James
+[237,408] J
+[275,411] SHIPYARD | £2
+[94,440] £1
+[72,417] Indefatigable
+[113,408] I
+[150,411] SHIPYARD | £2
+[468,250] £1
+[446,232] Hampshire
+[487,218] H
+[524,221] SHIPYARD | £2
+[343,250] £1
+[322,241] Ganges
+[362,218] G
+[399,221] SHIPYARD | £2
+[219,250] £1
+[197,237] Fortitude
+[237,218] F
+[275,221] SHIPYARD | £2
+[94,250] £1
+[72,246] Eliza
+[113,218] E
+[150,221] SHIPYARD | £2
+[468,60] £1
+[446,46] Diligence
+[487,29] D
+[524,31] SHIPYARD | £2
+[343,60] £1
+[316,47] Constant  | Friend
+[362,29] C
+[399,31] SHIPYARD | £2
+[219,60] £1
+[197,47] Britannia
+[237,29] B
+[275,31] SHIPYARD | £2
+[94,60] £1
+[72,57] Atlas
+[113,29] A
+[150,31] SHIPYARD | £2
+=== PAGE 2 ===
+[12,22] Mini European Cards (Fronts)
+[591,763] 24
+[524,601] LUXURY | £4
+[441,745] 2
+[399,601] LUXURY | £4
+[316,745] 2
+[275,601] LUXURY | £4
+[192,745] 2
+[150,601] LUXURY | £4
+[67,745] 2
+[524,411] LUXURY | £4
+[441,555] 2
+[399,411] LUXURY | £4
+[316,555] 2
+[275,411] LUXURY | £4
+[192,555] 2
+[150,411] LUXURY | £4
+[67,555] 2
+[524,221] LUXURY | £4
+[441,365] 2
+[399,221] LUXURY | £4
+[316,365] 2
+[219,250] £1
+[197,239] Zenobia
+[237,218] Z
+[275,221] SHIPYARD | £2
+[94,250] £1
+[72,247] York
+[113,218] Y
+[150,221] SHIPYARD | £2
+[468,60] £1
+[446,49] Walpole
+[487,29] W
+[524,31] SHIPYARD | £2
+[343,60] £1
+[322,53] Union
+[362,29] U
+[399,31] SHIPYARD | £2
+[219,60] £1
+[197,39] Th istleworth
+[237,29] T
+[275,31] SHIPYARD | £2
+[94,60] £1
+[72,45] Samaritan
+[113,29] S
+[150,31] SHIPYARD | £2
+=== PAGE 3 ===
+[12,22] Mini European Cards (Fronts)
+[591,763] 25
+[527,633] WORKSHOP
+[471,736] IF FAIL
+[443,603] £1
+[524,601] £5
+[441,745] 1
+[402,633] WORKSHOP
+[347,736] IF FAIL
+[318,603] £1
+[399,601] £5
+[316,745] 1
+[277,633] WORKSHOP
+[222,736] IF FAIL
+[194,603] £1
+[275,601] £5
+[192,745] 1
+[152,633] WORKSHOP
+[97,736] IF FAIL
+[69,603] £1
+[150,601] £5
+[67,745] 1
+[527,443] WORKSHOP
+[471,546] IF FAIL
+[443,413] £1
+[524,411] £5
+[441,555] 1
+[402,443] WORKSHOP
+[347,546] IF FAIL
+[318,413] £1
+[399,411] £5
+[316,555] 1
+[277,443] WORKSHOP
+[222,546] IF FAIL
+[194,413] £1
+[275,411] £5
+[192,555] 1
+[152,443] WORKSHOP
+[97,546] IF FAIL
+[69,413] £1
+[150,411] £5
+[67,555] 1
+[527,253] WORKSHOP
+[471,356] IF FAIL
+[443,223] £1
+[524,221] £5
+[441,365] 1
+[402,253] WORKSHOP
+[347,356] IF FAIL
+[318,223] £1
+[399,221] £5
+[316,365] 1
+[275,221] LUXURY | £4
+[192,365] 2
+[150,221] LUXURY | £4
+[67,365] 2
+[524,31] LUXURY | £4
+[441,175] 2
+[399,31] LUXURY | £4
+[316,175] 2
+[275,31] LUXURY | £4
+[192,175] 2
+[150,31] LUXURY | £4
+[67,175] 2
+=== PAGE 4 ===
+[12,22] Mini European Cards (Fronts)
+[591,763] 26
+[455,616] Hastings Family
+[480,640] GUARANTEED BY THE
+[504,610] My consent for nepotism.
+[331,619] GUARANTEED BY THE | Larkins Family
+[372,613] Vote with my enterprises  | as if you owned them.
+[206,619] GUARANTEED BY THE | Larkins Family
+[247,623] Take my  | officeholder’s bonus.
+[81,619] GUARANTEED BY THE | Larkins Family
+[127,614] Take £2 or less from me.
+[455,429] GUARANTEED BY THE | Larkins Family
+[497,424] Take my card from the  | London Season Display.
+[331,429] GUARANTEED BY THE | Larkins Family
+[380,420] My consent for nepotism.
+[277,443] WORKSHOP
+[222,546] IF FAIL
+[194,413] £1
+[275,411] £5
+[192,555] 1
+[152,443] WORKSHOP
+[97,546] IF FAIL
+[69,413] £1
+[150,411] £5
+[67,555] 1
+[527,253] WORKSHOP
+[471,356] IF FAIL
+[443,223] £1
+[524,221] £5
+[441,365] 1
+[402,253] WORKSHOP
+[347,356] IF FAIL
+[318,223] £1
+[399,221] £5
+[316,365] 1
+[277,253] WORKSHOP
+[222,356] IF FAIL
+[194,223] £1
+[275,221] £5
+[192,365] 1
+[152,253] WORKSHOP
+[97,356] IF FAIL
+[69,223] £1
+[150,221] £5
+[67,365] 1
+[527,63] WORKSHOP
+[471,166] IF FAIL
+[443,33] £1
+[524,31] £5
+[441,175] 1
+[402,63] WORKSHOP
+[347,166] IF FAIL
+[318,33] £1
+[399,31] £5
+[316,175] 1
+[277,63] WORKSHOP
+[222,166] IF FAIL
+[194,33] £1
+[275,31] £5
+[192,175] 1
+[152,63] WORKSHOP
+[97,166] IF FAIL
+[69,33] £1
+[150,31] £5
+[67,175] 1
+=== PAGE 5 ===
+[12,22] Mini European Cards (Fronts)
+[591,763] 27
+[455,628] Sykes Family
+[480,640] GUARANTEED BY THE
+[497,614] Take my card from the  | London Season Display.
+[331,628] Sykes Family
+[355,640] GUARANTEED BY THE
+[380,610] My consent for nepotism.
+[206,618] Benyon Family
+[231,640] GUARANTEED BY THE
+[248,613] Vote with my enterprises  | as if you owned them.
+[81,618] Benyon Family
+[106,640] GUARANTEED BY THE
+[122,623] Take my  | officeholder’s bonus.
+[455,428] Benyon Family
+[480,450] GUARANTEED BY THE
+[501,424] Take £2 or less from me.
+[331,428] Benyon Family
+[355,450] GUARANTEED BY THE
+[372,424] Take my card from the  | London Season Display.
+[206,428] Benyon Family
+[231,450] GUARANTEED BY THE
+[255,420] My consent for nepotism.
+[81,438] Walsh Family
+[106,450] GUARANTEED BY THE
+[123,423] Vote with my enterprises  | as if you owned them.
+[455,248] Walsh Family
+[480,260] GUARANTEED BY THE
+[496,243] Take my  | officeholder’s bonus.
+[331,248] Walsh Family
+[355,260] GUARANTEED BY THE
+[377,234] Take £2 or less from me.
+[206,248] Walsh Family
+[231,260] GUARANTEED BY THE
+[248,234] Take my card from the  | London Season Display.
+[81,248] Walsh Family
+[106,260] GUARANTEED BY THE
+[130,230] My consent for nepotism.
+[455,46] Hastings Family
+[480,70] GUARANTEED BY THE
+[497,43] Vote with my enterprises  | as if you owned them.
+[331,46] Hastings Family
+[355,70] GUARANTEED BY THE
+[372,53] Take my  | officeholder’s bonus.
+[206,46] Hastings Family
+[231,70] GUARANTEED BY THE
+[252,44] Take £2 or less from me.
+[81,46] Hastings Family
+[106,70] GUARANTEED BY THE
+[123,44] Take my card from the  | London Season Display.
+=== PAGE 6 ===
+[12,22] Mini European Cards (Fronts)
+[591,763] 28
+[459,561] 1710 | EARLY COMPANY
+[492,690] in Bombay  | Presidency
+[485,645] COMMANDER OF
+[490,652] THE ARMY OF
+[495,660] BOMBAY
+[485,732] £4
+[531,630] a
+[443,755] a
+[531,755] a
+[443,630] a
+[334,561] 1710 | EARLY COMPANY
+[369,653] & place  | ship in  | West Indian
+[360,720] £4
+[406,630] a
+[318,755] a
+[406,755] a
+[318,630] a
+[210,561] 1710 | EARLY COMPANY
+[205,717] RANDOM  | BLACKMAIL CARD
+[222,651] PRIME | MINISTER
+[281,630] a
+[194,755] a
+[281,755] a
+[194,630] a
+[85,561] 1710 | EARLY COMPANY
+[116,648] PRESIDENT OF
+[123,655] BOMBAY
+[111,732] £1
+[156,630] a
+[69,755] a
+[156,755] a
+[69,630] a
+[459,371] 1710 | EARLY COMPANY
+[490,458] PRESIDENT OF
+[497,466] MADRAS
+[485,542] £1
+[531,440] a
+[443,565] a
+[531,565] a
+[443,440] a
+[334,371] 1710 | EARLY COMPANY
+[366,467] PRESIDENT OF
+[373,475] BENGAL
+[406,440] a
+[318,565] a
+[406,565] a
+[318,440] a
+[210,371] 1710 | EARLY COMPANY
+[243,458] MANAGER OF
+[245,466] SHIPPING
+[236,542] £2
+[281,440] a
+[194,565] a
+[281,565] a
+[194,440] a
+[85,371] 1710 | EARLY COMPANY
+[120,461] CHAIRMAN
+[112,542] £1
+[156,440] a
+[69,565] a
+[156,565] a
+[69,440] a
+[455,242] GUARANTEED BY THE | Paxton Family
+[497,233] Vote with my enterprises  | as if you owned them.
+[331,242] GUARANTEED BY THE | Paxton Family
+[372,243] Take my  | officeholder’s bonus.
+[206,242] GUARANTEED BY THE | Paxton Family
+[252,234] Take £2 or less from me.
+[81,242] GUARANTEED BY THE | Paxton Family
+[123,234] Take my card from the  | London Season Display.
+[455,52] GUARANTEED BY THE | Paxton Family
+[504,40] My consent for nepotism.
+[331,58] Sykes Family
+[355,70] GUARANTEED BY THE
+[372,43] Vote with my enterprises  | as if you owned them.
+[206,58] Sykes Family
+[231,70] GUARANTEED BY THE
+[247,53] Take my  | officeholder’s bonus.
+[81,58] Sykes Family
+[106,70] GUARANTEED BY THE
+[127,44] Take £2 or less from me.
+=== PAGE 7 ===
+[12,22] Mini European Cards (Fronts)
+[591,763] 29
+[497,652] RANDOM  | BLACKMAIL
+[507,671] CARD
+[451,652] PRIME | MINISTER
+[444,561] 1758 | COMPANY UNDER SIEGE
+[456,744] (unﬁ tted)
+[511,718] £1
+[531,630] a
+[443,755] a
+[531,755] a
+[443,630] a
+[366,648] PRESIDENT OF
+[319,561] BOMBAY | 1758 | COMPANY UNDER SIEGE
+[361,732] £2
+[406,630] a
+[318,755] a
+[406,755] a
+[318,630] a
+[194,561] 1758 | COMPANY UNDER SIEGE
+[241,647] PRESIDENT OF
+[248,654] MADRAS
+[239,732] in the Army  | of Bengal
+[281,630] a
+[194,755] a
+[281,755] a
+[194,630] a
+[116,647] PRESIDENT OF
+[70,561] BENGAL | 1758 | COMPANY UNDER SIEGE
+[111,732] £2
+[156,630] a
+[69,755] a
+[156,755] a
+[69,630] a
+[448,491] MANAGER OF
+[450,499] SHIPPING
+[444,371] 1758 | COMPANY UNDER SIEGE
+[510,528] £2
+[453,550] & place  | ship in East
+[460,567] Indian
+[531,440] a
+[443,565] a
+[531,565] a
+[443,440] a
+[319,371] 1758 | COMPANY UNDER SIEGE
+[369,461] CHAIRMAN
+[361,542] £3
+[406,440] a
+[318,565] a
+[406,565] a
+[318,440] a
+[210,371] 1710 | EARLY COMPANY
+[279,405] Extra
+[205,464] RANDOM  | BLACKMAIL CARD
+[236,530] £3
+[281,440] a
+[194,565] a
+[281,565] a
+[194,440] a
+[85,371] 1710 | EARLY COMPANY
+[155,405] Extra
+[111,530] £2
+[156,440] a
+[69,565] a
+[156,565] a
+[69,440] a
+[459,181] 1710 | EARLY COMPANY
+[529,215] Extra
+[485,340] £3
+[531,250] a
+[443,375] a
+[531,375] a
+[443,250] a
+[334,181] 1710 | EARLY COMPANY
+[404,215] Extra
+[329,275] RANDOM  | BLACKMAIL CARD
+[360,340] £3
+[406,250] a
+[318,375] a
+[406,375] a
+[318,250] a
+[210,181] 1710 | EARLY COMPANY
+[279,215] Extra
+[220,336] (both unﬁ tted)
+[281,250] a
+[194,375] a
+[281,375] a
+[194,250] a
+[85,181] 1710 | EARLY COMPANY
+[155,215] Extra
+[111,340] £2
+[156,250] a
+[69,375] a
+[156,375] a
+[69,250] a
+[459,-9] 1710 | EARLY COMPANY
+[495,76] MILITARY
+[498,84] AFFAIRS
+[491,113] & place  | ship in East  | Indian
+[485,162] £1
+[531,60] a
+[443,185] a
+[531,185] a
+[443,60] a
+[334,-9] 1710 | EARLY COMPANY
+[367,78] DIRECTOR OF
+[376,86] TRADE
+[361,162] £1
+[366,113] & place  | ship in South  | Indian
+[406,60] a
+[318,185] a
+[406,185] a
+[318,60] a
+[210,-9] 1710 | EARLY COMPANY
+[242,120] in Bengal  | Presidency
+[236,75] COMMANDER OF
+[240,82] THE ARMY OF
+[246,90] BENGAL
+[236,162] £3
+[281,60] a
+[194,185] a
+[281,185] a
+[194,60] a
+[85,-9] 1710 | EARLY COMPANY
+[118,120] in Madras  | Presidency
+[111,75] COMMANDER OF
+[115,82] THE ARMY OF
+[121,90] MADRAS
+[111,162] £3
+[156,60] a
+[69,185] a
+[156,185] a
+[69,60] a
+=== PAGE 8 ===
+[12,22] Mini European Cards (Fronts)
+[591,763] 30
+[446,682] PRESIDENT OF
+[453,689] MADRAS
+[459,561] 1813 | POST MONOPOLY
+[447,718] £3 | COMMANDER  | OF THE ARMY
+[448,747] OF BENGAL
+[531,630] a
+[443,755] a
+[531,755] a
+[443,630] a
+[321,682] PRESIDENT OF
+[329,689] BENGAL
+[334,561] 1813 | POST MONOPOLY
+[325,736] in the Army
+[329,745] of Bengal
+[385,718] £3
+[406,630] a
+[318,755] a
+[406,755] a
+[318,630] a
+[209,561] 1813 | POST MONOPOLY
+[199,681] MANAGER OF
+[201,689] SHIPPING
+[261,718] £2
+[203,740] & place  | ship in East
+[210,757] Indian
+[281,630] a
+[194,755] a
+[281,755] a
+[194,630] a
+[85,561] 1813 | POST MONOPOLY
+[74,680] CHAIRMAN
+[80,740] Prize
+[91,712] £2 | 2
+[156,630] a
+[69,755] a
+[156,755] a
+[69,630] a
+[454,464] RANDOM  | BLACKMAIL CARD
+[444,371] 1758 | COMPANY UNDER SIEGE
+[529,405] Extra
+[485,530] £3
+[531,440] a
+[443,565] a
+[531,565] a
+[443,440] a
+[319,371] 1758 | COMPANY UNDER SIEGE
+[404,405] Extra
+[406,440] a
+[318,565] a
+[406,565] a
+[318,440] a
+[194,371] 1758 | COMPANY UNDER SIEGE
+[279,405] Extra
+[228,557] (unﬁ tted)
+[281,440] a
+[194,565] a
+[281,565] a
+[194,440] a
+[80,464] RANDOM  | BLACKMAIL CARD
+[70,371] 1758 | COMPANY UNDER SIEGE
+[155,405] Extra
+[111,530] £3
+[156,440] a
+[69,565] a
+[156,565] a
+[69,440] a
+[444,181] 1758 | COMPANY UNDER SIEGE
+[529,215] Extra
+[531,250] a
+[443,375] a
+[531,375] a
+[443,250] a
+[319,181] 1758 | COMPANY UNDER SIEGE
+[404,215] Extra
+[406,250] a
+[318,375] a
+[406,375] a
+[318,250] a
+[245,266] MILITARY
+[194,181] AFFAIRS | 1758 | COMPANY UNDER SIEGE
+[236,352] £2
+[241,303] & place  | ship in  | East Indian
+[281,250] a
+[194,375] a
+[281,375] a
+[194,250] a
+[118,268] DIRECTOR OF
+[70,181] TRADE | 1758 | COMPANY UNDER SIEGE
+[111,352] £2
+[117,303] & place  | ship in  | East Indian
+[156,250] a
+[69,375] a
+[156,375] a
+[69,250] a
+[447,104] COMMANDER  | OF THE ARMY
+[448,119] OF BENGAL
+[444,-9] 1758 | COMPANY UNDER SIEGE
+[451,154] TROPHY
+[499,107] in Bengal  | Presidency
+[510,148] £4
+[531,60] a
+[443,185] a
+[531,185] a
+[443,60] a
+[322,104] COMMANDER  | OF THE ARMY  | OF MADRAS
+[319,-9] 1758 | COMPANY UNDER SIEGE
+[374,107] in Madras
+[375,117] Presidency
+[326,148] £4 | TROPHY
+[406,60] a
+[318,185] a
+[406,185] a
+[318,60] a
+[249,107] in Bombay
+[250,117] Presidency
+[198,104] COMMANDER  | OF THE ARMY  | OF BOMBAY
+[194,-9] 1758 | COMPANY UNDER SIEGE
+[201,148] £4 | TROPHY
+[281,60] a
+[194,185] a
+[281,185] a
+[194,60] a
+[84,173] & place ships in West
+[92,182] & South Indian
+[70,-9] 1758 | COMPANY UNDER SIEGE
+[117,89] GOVERNOR OF
+[124,97] BENGAL
+[156,60] a
+[69,185] a
+[156,185] a
+[69,60] a
+=== PAGE 9 ===
+[12,22] Mini European Cards (Fronts)
+[591,763] 31
+[447,596] Hastings & Co.
+[441,713] Sailing in the East  | Indian Ocean and ﬁ lling
+[450,737] orders starting in the  | home port of Bengal.
+[441,617] Firm Strategy
+[322,596] Hastings & Co.
+[317,713] Sailing in the West  | Indian Ocean and ﬁ lling
+[323,737] orders starting in the  | home port of Bombay.
+[316,617] Firm Strategy
+[212,650] TWO RANDOM
+[218,662] BLACKMAIL
+[229,674] CARDS
+[209,561] 1813 | POST MONOPOLY
+[279,595] Extra
+[236,720] £2
+[281,630] a
+[194,755] a
+[281,755] a
+[194,630] a
+[85,561] 1813 | POST MONOPOLY
+[155,595] Extra
+[156,630] a
+[69,755] a
+[156,755] a
+[69,630] a
+[459,371] 1813 | POST MONOPOLY
+[529,405] Extra
+[485,530] £2
+[531,440] a
+[443,565] a
+[531,565] a
+[443,440] a
+[334,371] 1813 | POST MONOPOLY
+[404,405] Extra
+[360,530] £2
+[406,440] a
+[318,565] a
+[406,565] a
+[318,440] a
+[220,492] (both unﬁ tted)
+[209,371] 1813 | POST MONOPOLY
+[279,405] Extra
+[236,530] £4
+[281,440] a
+[194,565] a
+[281,565] a
+[194,440] a
+[85,371] 1813 | POST MONOPOLY
+[155,405] Extra
+[121,461] (unﬁ tted)
+[111,542] £3
+[156,440] a
+[69,565] a
+[156,565] a
+[69,440] a
+[495,264] S. OF TRADE
+[459,181] IN CHINA | 1813 | POST MONOPOLY
+[490,282] 1 Company Ship
+[494,303] & place  | ship in East  | Indian
+[531,250] a
+[443,375] a
+[531,375] a
+[443,250] a
+[334,181] 1813 | POST MONOPOLY
+[406,250] a
+[318,375] a
+[406,375] a
+[318,250] a
+[209,181] 1813 | POST MONOPOLY
+[249,297] in Bombay
+[250,306] Presidency
+[261,338] £4
+[198,294] COMMANDER  | OF THE ARMY  | OF BOMBAY
+[203,361] & place  | ship in West
+[210,377] Indian
+[281,250] a
+[194,375] a
+[281,375] a
+[194,250] a
+[85,181] 1813 | POST MONOPOLY
+[74,343] PRIVATE FIRM |  (1 share, £8 in treasury)
+[94,364] OR £3 if dealt |  to the Crown
+[121,308] in the Army
+[126,317] of Bengal
+[118,264] in Bengal | Presidency
+[156,250] a
+[69,375] a
+[156,375] a
+[69,250] a
+[459,-9] 1813 | POST MONOPOLY
+[499,107] in Madras
+[499,117] Presidency
+[499,151] TWO | TROPHIES
+[450,111] MILITARY
+[453,120] AFFAIRS
+[448,163] COMMANDER  | OF THE ARMY  | OF MADRAS
+[531,60] a
+[443,185] a
+[531,185] a
+[443,60] a
+[334,-9] 1813 | POST MONOPOLY
+[367,75] GOVERNOR
+[371,83] GENERAL
+[369,113] & place  | ship in South  | Indian
+[361,162] £1
+[406,60] a
+[318,185] a
+[406,185] a
+[318,60] a
+[205,118] RANDOM  | BLACKMAIL CARD
+[209,-9] PRIME | MINISTER | 1813 | POST MONOPOLY
+[244,158] & place  | ship in  | West Indian
+[281,60] a
+[194,185] a
+[281,185] a
+[194,60] a
+[72,110] PRESIDENT OF
+[79,117] BOMBAY
+[85,-9] 1813 | POST MONOPOLY
+[80,170] Prize
+[91,142] 2
+[127,176] (unﬁ tted)
+[156,60] a
+[69,185] a
+[156,185] a
+[69,60] a
+=== PAGE 10 ===
+[12,22] Mini European Cards (Fronts)
+[591,763] 32
+[455,596] Walsh & Co.
+[441,713] Sailing in the East  | Indian Ocean and ﬁ lling
+[450,737] orders starting in the  | home port of Bengal.
+[441,617] Firm Strategy
+[331,596] Walsh & Co.
+[317,713] Sailing in the West  | Indian Ocean and ﬁ lling
+[323,737] orders starting in the  | home port of Bombay.
+[316,617] Firm Strategy
+[202,596] Larkins & Co.
+[195,707] e ﬁ rm must still pay  | expenses a er any ﬁ rms
+[197,731] that trade but does not
+[204,743] alter the location of
+[207,755] its dividend cube.
+[191,617] HOBNOB | Firm Strategy
+[77,596] Larkins & Co.
+[67,713] Sailing in the South  | Indian Ocean and ﬁ lling
+[74,737] orders starting in the  | home port of Madras.
+[66,617] Firm Strategy
+[451,406] Larkins & Co.
+[441,523] Sailing in the East  | Indian Ocean and ﬁ lling
+[450,547] orders starting in the  | home port of Bengal.
+[441,427] Firm Strategy
+[326,406] Larkins & Co.
+[317,523] Sailing in the West  | Indian Ocean and ﬁ lling
+[323,547] orders starting in the  | home port of Bombay.
+[316,427] Firm Strategy
+[203,406] Paxton & Co.
+[195,517] e ﬁ rm must still pay  | expenses a er any ﬁ rms
+[197,541] that trade but does not
+[204,553] alter the location of
+[207,565] its dividend cube.
+[191,427] HOBNOB | Firm Strategy
+[78,406] Paxton & Co.
+[67,523] Sailing in the South  | Indian Ocean and ﬁ lling
+[74,547] orders starting in the  | home port of Madras.
+[66,427] Firm Strategy
+[452,216] Paxton & Co.
+[441,333] Sailing in the East  | Indian Ocean and ﬁ lling
+[450,357] orders starting in the  | home port of Bengal.
+[441,237] Firm Strategy
+[328,216] Paxton & Co.
+[317,333] Sailing in the West  | Indian Ocean and ﬁ lling
+[323,357] orders starting in the  | home port of Bombay.
+[316,237] Firm Strategy
+[201,216] Benyon & Co.
+[195,327] e ﬁ rm must still pay  | expenses a er any ﬁ rms
+[197,351] that trade but does not
+[204,363] alter the location of
+[207,375] its dividend cube.
+[191,237] HOBNOB | Firm Strategy
+[77,216] Benyon & Co.
+[67,333] Sailing in the South  | Indian Ocean and ﬁ lling
+[74,357] orders starting in the  | home port of Madras.
+[66,237] Firm Strategy
+[451,26] Benyon & Co.
+[441,143] Sailing in the East  | Indian Ocean and ﬁ lling
+[450,167] orders starting in the  | home port of Bengal.
+[441,47] Firm Strategy
+[326,26] Benyon & Co.
+[317,143] Sailing in the West  | Indian Ocean and ﬁ lling
+[323,167] orders starting in the  | home port of Bombay.
+[316,47] Firm Strategy
+[198,26] Hastings & Co.
+[195,137] e ﬁ rm must still pay  | expenses a er any ﬁ rms
+[197,161] that trade but does not
+[204,173] alter the location of
+[207,185] its dividend cube.
+[191,47] HOBNOB | Firm Strategy
+[73,26] Hastings & Co.
+[67,143] Sailing in the South  | Indian Ocean and ﬁ lling
+[74,167] orders starting in the  | home port of Madras.
+[66,47] Firm Strategy
+=== PAGE 11 ===
+[12,22] Mini European Cards (Fronts)
+[591,763] 33
+[207,216] Sykes & Co.
+[195,327] e ﬁ rm must still pay  | expenses a er any ﬁ rms
+[197,351] that trade but does not
+[204,363] alter the location of
+[207,375] its dividend cube.
+[191,237] HOBNOB | Firm Strategy
+[82,216] Sykes & Co.
+[67,333] Sailing in the South  | Indian Ocean and ﬁ lling
+[74,357] orders starting in the  | home port of Madras.
+[66,237] Firm Strategy
+[457,26] Sykes & Co.
+[441,143] Sailing in the East  | Indian Ocean and ﬁ lling
+[450,167] orders starting in the  | home port of Bengal.
+[441,47] Firm Strategy
+[332,26] Sykes & Co.
+[317,143] Sailing in the West  | Indian Ocean and ﬁ lling
+[323,167] orders starting in the  | home port of Bombay.
+[316,47] Firm Strategy
+[206,26] Walsh & Co.
+[195,137] e ﬁ rm must still pay  | expenses a er any ﬁ rms
+[197,161] that trade but does not
+[204,173] alter the location of
+[207,185] its dividend cube.
+[191,47] HOBNOB | Firm Strategy
+[81,26] Walsh & Co.
+[67,143] Sailing in the South  | Indian Ocean and ﬁ lling
+[74,167] orders starting in the  | home port of Madras.
+[66,47] Firm Strategy
